@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-11-28T02:00:41.141Z",
+  "lastScanned": "2026-11-28T12:00:38.699Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,30 @@
     "Storm Skiing Journal": 10
   },
   "items": [
+    {
+      "title": "Did Former Netflix CEO Reed Hastings Really Ruin Powder Mountain?",
+      "url": "https://www.powder.com/news/powder-mounain-reed-hastings-report",
+      "source": "POWDER",
+      "published": "2026-11-28T11:13:00.000Z"
+    },
+    {
+      "title": "Mount Bohemia, MI, Adds 13 New Runs, a Swim-Through Sauna, and a $99 Pass for 2026-27",
+      "url": "https://snowbrains.com/mount-bohemia-mi-new-runs-sauna-2026-27/",
+      "source": "SnowBrains",
+      "published": "2026-11-28T11:00:42.000Z"
+    },
+    {
+      "title": "Canadian Armed Forces to Continue Howitzer Avalanche Control in Rogers Pass, BC",
+      "url": "https://snowbrains.com/canadian-armed-forces-to-continue-howitzer-avalanche-control-in-rogers-pass-bc/",
+      "source": "SnowBrains",
+      "published": "2026-11-28T10:05:00.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Around 5 Inches for Utah’s Cottonwoods Saturday",
+      "url": "https://snowbrains.com/snowbrains-forecast-around-5-inches-for-utahs-cottonwoods-saturday/",
+      "source": "SnowBrains",
+      "published": "2026-11-28T08:04:05.000Z"
+    },
     {
       "title": "Fate of Controversial Gondola Above Canmore Now Rests With Alberta Government",
       "url": "https://unofficialnetworks.com/2026/11/27/silvertip-gondola-canmore-alberta-review/",
@@ -183,28 +207,10 @@
       "published": "2026-11-26T16:18:31.000Z"
     },
     {
-      "title": "Un-Denned Grizzly Bear Roams the Slopes at Nakiska, AB; Armed Wildlife Officer Responds",
-      "url": "https://snowbrains.com/grizzly-bear-nakiska-alberta/",
-      "source": "SnowBrains",
-      "published": "2026-11-26T16:00:57.000Z"
-    },
-    {
-      "title": "Six of North America’s Most Controversial Ski Resort Name Changes — and Whether They Stuck",
-      "url": "https://snowbrains.com/most-controversial-ski-resort-name-changes/",
-      "source": "SnowBrains",
-      "published": "2026-11-26T15:00:58.000Z"
-    },
-    {
       "title": "Utah Ski Resort Moves Up Opening Day After Receiving Two Feet Of Snow",
       "url": "https://unofficialnetworks.com/2026/11/26/powder-mountain-moves-opening-day/",
       "source": "Unofficial Networks",
       "published": "2026-11-26T14:17:00.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: About a Foot at Upper Crystal as Rain Soaks the Pacific Northwest",
-      "url": "https://snowbrains.com/snowbrains-forecast-about-a-foot-at-upper-crystal-as-rain-soaks-the-pacific-northwest/",
-      "source": "SnowBrains",
-      "published": "2026-11-26T14:03:48.000Z"
     },
     {
       "title": "The Killington World Cup Is Back. Here’s Why This Weekend Matters for the U.S. Women.",
@@ -337,12 +343,6 @@
       "url": "https://www.powder.com/news/best-photos-heavenly-northstar-opening-days",
       "source": "POWDER",
       "published": "2026-11-23T18:04:35.000Z"
-    },
-    {
-      "title": "Grizzly Bear on The Slopes Prompts Armed Wildlife Officer Response at Canadian Ski Area",
-      "url": "https://www.powder.com/news/grizzly-bear-nakiska-canada-video",
-      "source": "POWDER",
-      "published": "2026-11-23T16:49:39.000Z"
     },
     {
       "title": "Please Pardon Our Dust",
