@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2026-11-28T12:00:37.946Z",
-  "totalDeals": 60,
+  "lastScanned": "2026-11-28T18:00:36.275Z",
+  "totalDeals": 61,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 171,
+    "slickdeals": 173,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "SKIWARRIOR Ski/Snowboard Goggles with Push-Open Ventilation - $24.99 AC",
+      "url": "https://slickdeals.net/f/20427906-skiwarrior-ski-snowboard-goggles-with-push-open-ventilation-24-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "goggles",
+      "posted": "2026-11-28T15:19:41.000Z"
+    },
+    {
+      "title": "GXCROR Waterproof Ski Gloves for Men Women $7.49 - Winter Warm Touchscreen Gloves for Cold Weather, Windproof for Snowboarding, Cycling & Outdoor Work",
+      "url": "https://slickdeals.net/f/20426760-gxcror-waterproof-ski-gloves-for-men-women-7-49-winter-warm-touchscreen-gloves-for-cold-weather-windproof-for-snowboarding-cycling-outdoor-work?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-11-28T12:13:17.000Z"
+    },
     {
       "title": "GXCROR Men's/Women's Windproof Polar Fleece Ski Mask Balaclava $4.93 + Free Shipping w/ Prime or on 35+",
       "url": "https://slickdeals.net/f/20426709-gxcror-men-s-women-s-windproof-polar-fleece-ski-mask-balaclava-4-93-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -360,14 +376,6 @@
       "posted": "2026-11-05T18:50:24.000Z"
     },
     {
-      "title": "AstroAI Ski Mask Balaclava, Breathable Face Mask for Cold Weather $7.99",
-      "url": "https://slickdeals.net/f/20260695-astroai-ski-mask-balaclava-breathable-face-mask-for-cold-weather-7-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "accessories",
-      "posted": "2026-11-05T13:59:06.000Z"
-    },
-    {
       "title": "$9.88, FS, FIRM GRIP 2-Pack Performance Balaclava-One Size Fits Most",
       "url": "https://slickdeals.net/f/20257503-9-88-fs-firm-grip-2-pack-performance-balaclava-one-size-fits-most?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -397,7 +405,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -406,7 +414,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -415,7 +423,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -424,7 +432,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -433,7 +441,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -442,7 +450,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -451,7 +459,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -460,7 +468,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -469,7 +477,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -478,7 +486,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -487,7 +495,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     },
     {
@@ -496,7 +504,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-11-28T12:00:37.943Z",
+      "posted": "2026-11-28T18:00:36.271Z",
       "isAmazonSearch": true
     }
   ]
