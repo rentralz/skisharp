@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-11-28T20:05:20.158Z",
+  "lastScanned": "2026-11-28T22:00:43.666Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,12 @@
     "Storm Skiing Journal": 9
   },
   "items": [
+    {
+      "title": "SnowBrains Forecast: Pacific Northwest Upper Slopes Could See a Foot by Tuesday",
+      "url": "https://snowbrains.com/snowbrains-forecast-pacific-northwest-upper-slopes-could-see-a-foot-by-tuesday/",
+      "source": "SnowBrains",
+      "published": "2026-11-28T20:19:23.000Z"
+    },
     {
       "title": "SnowBrains Forecast: A Foot of Sierra Snow as California Storms Shift South",
       "url": "https://snowbrains.com/snowbrains-forecast-a-foot-of-sierra-snow-as-california-storms-shift-south/",
@@ -199,12 +205,6 @@
       "url": "https://snowbrains.com/california-avalanche-control-blasting-rules/",
       "source": "SnowBrains",
       "published": "2026-11-27T09:13:42.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Up to 15 Inches for the Tetons in a Northern Rockies (MT/WY/ID) Reload",
-      "url": "https://snowbrains.com/snowbrains-forecast-up-to-15-inches-for-the-tetons-in-a-northern-rockies-mt-wy-id-reload/",
-      "source": "SnowBrains",
-      "published": "2026-11-27T08:05:50.000Z"
     },
     {
       "title": "Thanks from Storm HQ + Ski Sales",

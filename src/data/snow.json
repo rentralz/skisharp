@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:05:20.280Z",
+  "updated": "2026-11-28T22:00:43.821Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -57,11 +57,11 @@
       "region": "Wyoming",
       "elevationM": 2384,
       "daily": [
-        1.8,
+        1.4,
         0,
         2.1
       ],
-      "next3": 3.9
+      "next3": 3.5
     },
     {
       "name": "Big Sky",
