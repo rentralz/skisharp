@@ -18,6 +18,7 @@ import mogulAbsorption from "./mogul-absorption";
 import parallelTurns from "./parallel-turns";
 import polePlanting from "./pole-planting";
 import powderFloating from "./powder-floating";
+import sideStepping from "./side-stepping";
 import sideslipping from "./sideslipping";
 import skiingInRain from "./skiing-in-rain";
 import snowboardAthleticStance from "./snowboard-athletic-stance";
@@ -57,6 +58,7 @@ const GUIDES: TechniqueGuide[] = [
   parallelTurns,
   polePlanting,
   powderFloating,
+  sideStepping,
   sideslipping,
   skiingInRain,
   snowboardAthleticStance,
