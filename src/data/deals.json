@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-11-29T12:00:42.689Z",
-  "totalDeals": 57,
+  "lastScanned": "2026-11-29T18:00:37.704Z",
+  "totalDeals": 58,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 164,
+    "slickdeals": 165,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "$7.13* | Hanes Women's Base Layer Warm Leggings (White) at Amazon",
+      "url": "https://slickdeals.net/f/20434902-7-13-hanes-women-s-base-layer-warm-leggings-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-11-29T16:42:56.000Z"
+    },
     {
       "title": "SKIWARRIOR Ski/Snowboard Goggles with Push-Open Ventilation - $24.99 AC",
       "url": "https://slickdeals.net/f/20427906-skiwarrior-ski-snowboard-goggles-with-push-open-ventilation-24-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -373,7 +381,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -382,7 +390,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -391,7 +399,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -400,7 +408,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -409,7 +417,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -418,7 +426,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -427,7 +435,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -436,7 +444,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -445,7 +453,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -454,7 +462,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -463,7 +471,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     },
     {
@@ -472,7 +480,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-11-29T12:00:42.686Z",
+      "posted": "2026-11-29T18:00:37.701Z",
       "isAmazonSearch": true
     }
   ]
