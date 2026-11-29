@@ -1,9 +1,9 @@
 {
-  "lastScanned": "2026-11-28T22:00:42.894Z",
-  "totalDeals": 61,
+  "lastScanned": "2026-11-29T02:00:40.122Z",
+  "totalDeals": 60,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 173,
+    "slickdeals": 172,
     "amazon": 12
   },
   "deals": [
@@ -142,14 +142,6 @@
       "sourceIcon": "💰",
       "category": "snowboards",
       "posted": "2026-11-23T06:16:09.000Z"
-    },
-    {
-      "title": "$7.13 | Hanes Women's Base Layer Leggings, Warm Leggings for Women, Moisture-Wicking, Odor Protection at Amazon",
-      "url": "https://slickdeals.net/f/20364522-7-13-hanes-women-s-base-layer-leggings-warm-leggings-for-women-moisture-wicking-odor-protection-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "baselayers",
-      "posted": "2026-11-21T17:24:23.000Z"
     },
     {
       "title": "MEALNET Adult 3-Finger Waterproof Ski Mittens w/ Fleece Lining (4 colors) $8.99 + Free Shipping w/ Prime or on $35+",
@@ -405,7 +397,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -414,7 +406,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -423,7 +415,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -432,7 +424,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -441,7 +433,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -450,7 +442,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -459,7 +451,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -468,7 +460,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -477,7 +469,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -486,7 +478,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -495,7 +487,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     },
     {
@@ -504,7 +496,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-11-28T22:00:42.890Z",
+      "posted": "2026-11-29T02:00:40.119Z",
       "isAmazonSearch": true
     }
   ]

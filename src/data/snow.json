@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:00:43.821Z",
+  "updated": "2026-11-29T02:00:41.202Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -35,44 +35,44 @@
       "region": "Colorado",
       "elevationM": 3005,
       "daily": [
-        5.9,
+        2.4,
         0,
         0
       ],
-      "next3": 5.9
+      "next3": 2.4
     },
     {
       "name": "Breckenridge",
       "region": "Colorado",
       "elevationM": 3291,
       "daily": [
-        7,
+        4.8,
         0,
         0
       ],
-      "next3": 7
+      "next3": 4.8
     },
     {
       "name": "Jackson Hole",
       "region": "Wyoming",
       "elevationM": 2384,
       "daily": [
-        1.4,
+        0,
         0,
         2.1
       ],
-      "next3": 3.5
+      "next3": 2.1
     },
     {
       "name": "Big Sky",
       "region": "Montana",
       "elevationM": 2819,
       "daily": [
-        1,
+        0.2,
         0,
         0.7
       ],
-      "next3": 1.7
+      "next3": 0.9
     },
     {
       "name": "Palisades Tahoe",
