@@ -3548,13 +3548,13 @@ export const techniques: Technique[] = [
     rating: "green" as DifficultyRating,
     terrain: ["Groomed"] as string[],
     description:
-      "Learning when the board should stay flat and when it should gently roll to an edge so you stop surprise edge catches before they start.",
+      "Learn when a short straight glide may use a flat base and when you need an engaged uphill edge.",
     promise:
-      "You'll understand why edge catches happen and how to move across easy terrain with much less tension and random slamming.",
+      "After establishing reliable stopping skills, you can practice distinguishing short straight glides from edged traverses; edge catches can still happen.",
     timestamps: [
-      { time: "0:30", label: "What causes edge catches", detail: "See how tiny unwanted edge angles grab the snow when the board should still be flatter." },
+      { time: "0:30", label: "What causes edge catches", detail: "When you slide sideways, lowering the downhill edge can cause a catch; keep that edge clear and control the slide with your uphill edge." },
       { time: "1:20", label: "Center over the board", detail: "Keep your mass over the board instead of throwing it ahead of you during transitions." },
-      { time: "2:35", label: "Roll, do not jerk", detail: "Move gradually from flat base to edge instead of snapping suddenly onto one side." },
+      { time: "2:35", label: "Roll, do not jerk", detail: "Practice gentle edge tips while stationary on level snow; do not repeatedly flatten or switch edges during a traverse." },
     ],
     feels: [
       "Like the board is gliding quietly instead of twitching underneath you",
@@ -3564,15 +3564,15 @@ export const techniques: Technique[] = [
     mistakes: [
       { mistake: "Leaning uphill or downhill suddenly", fix: "Stay centered and let the ankles start the edge change gradually." },
       { mistake: "Trying to twist the shoulders to save balance", fix: "Use a smaller, calmer movement and keep the upper body quieter." },
-      { mistake: "Rushing flat sections", fix: "Accept a little glide time and stay patient through the transition." },
+      { mistake: "Rushing flat sections", fix: "Allow only a short straight glide on your gentle downhill practice line, and use your practiced stop before speed builds or available space narrows." },
     ],
     drills: [
-      "Flat-glide drill: traverse a gentle slope while focusing on keeping the board flatter and your body centered.",
-      "Slow-motion edge rolls: repeatedly move from flat to a tiny heel edge and back, then flat to a tiny toe edge and back.",
-      "Quiet shoulders: ride easy terrain keeping the shoulders nearly still while the legs do the edge work.",
+      "Flat-glide drill: after you can stop reliably, practice a short straight glide pointing gently downhill toward a clear flat runout, then use your practiced stop before speed builds; keep the uphill edge engaged whenever traversing.",
+      "Slow-motion edge rolls: while stationary on level snow, use instructor support if needed to tip gently toward one edge and return to the base, then reset before trying the other edge.",
+      "Quiet shoulders: on a gentle edged traverse, keep your upper body calm and your uphill edge engaged; do not flatten the board across the hill.",
     ],
-    prerequisites: ["snowboard-athletic-stance"] as string[],
-    nextSteps: ["snowboard-side-slipping", "snowboard-heelside-turns"] as string[],
+    prerequisites: ["snowboard-athletic-stance", "snowboard-side-slipping"] as string[],
+    nextSteps: ["snowboard-heelside-turns"] as string[],
     youtubeVideos: [
       {
         videoId: "sVUnwWhz1x0",
@@ -3617,7 +3617,7 @@ export const techniques: Technique[] = [
       "Heel and toe alternation: practice the same side-slip control on both edges in the same session.",
       "Feather ladder: aim for three speeds—very slow, medium, and faster—using only edge pressure adjustments.",
     ],
-    prerequisites: ["snowboard-athletic-stance", "snowboard-flat-base-awareness"] as string[],
+    prerequisites: ["snowboard-athletic-stance"] as string[],
     nextSteps: ["snowboard-falling-leaf", "snowboard-garlands"] as string[],
     youtubeVideos: [
       {

@@ -33,7 +33,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] linked-turns: 2026-11-24
 - [x] snowboard-one-foot-riding: 2026-11-25
 - [x] side-stepping: 2026-11-28
-- [ ] snowboard-flat-base-awareness
+- [x] snowboard-flat-base-awareness: 2026-11-29
 - [ ] pizza-to-french-fries
 - [ ] traverse-technique
 - [ ] skating-on-skis
