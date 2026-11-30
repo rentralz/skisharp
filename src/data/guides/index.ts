@@ -16,6 +16,7 @@ import kickTurn from "./kick-turn";
 import linkedTurns from "./linked-turns";
 import mogulAbsorption from "./mogul-absorption";
 import parallelTurns from "./parallel-turns";
+import pizzaToFrenchFries from "./pizza-to-french-fries";
 import polePlanting from "./pole-planting";
 import powderFloating from "./powder-floating";
 import sideStepping from "./side-stepping";
@@ -57,6 +58,7 @@ const GUIDES: TechniqueGuide[] = [
   linkedTurns,
   mogulAbsorption,
   parallelTurns,
+  pizzaToFrenchFries,
   polePlanting,
   powderFloating,
   sideStepping,
