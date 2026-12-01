@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:00:52.260Z",
+  "updated": "2026-12-01T18:00:52.420Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -36,10 +36,10 @@
       "elevationM": 3005,
       "daily": [
         0,
-        0.7,
-        1.2
+        2.8,
+        2.7
       ],
-      "next3": 1.9
+      "next3": 5.5
     },
     {
       "name": "Breckenridge",
