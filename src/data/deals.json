@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-01T02:07:44.136Z",
-  "totalDeals": 56,
+  "lastScanned": "2026-12-01T12:00:51.211Z",
+  "totalDeals": 53,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 159,
+    "slickdeals": 148,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Ikon Pass Season Pass Discount $100 off until December 10, 2026 - Good on Base Pass, Full Pass or Session Pass",
+      "url": "https://slickdeals.net/f/20451090-ikon-pass-season-pass-discount-100-off-until-december-10-2026-good-on-base-pass-full-pass-or-session-pass?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "passes",
+      "posted": "2026-12-01T02:38:17.000Z"
+    },
     {
       "title": "$7.13* | Hanes Women's Base Layer Warm Leggings (White) at Amazon",
       "url": "https://slickdeals.net/f/20434902-7-13-hanes-women-s-base-layer-warm-leggings-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -208,14 +216,6 @@
       "posted": "2026-11-17T16:33:17.000Z"
     },
     {
-      "title": "GXCROR Waterproof Ski Gloves for Men Women - Winter Warm Touchscreen Gloves $9.49 AC",
-      "url": "https://slickdeals.net/f/20324019-gxcror-waterproof-ski-gloves-for-men-women-winter-warm-touchscreen-gloves-9-49-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-11-17T02:15:53.000Z"
-    },
-    {
       "title": "AstroAI Ski Mask Balaclava, Dual-Layer Breathable Fleece Face Mask for $7.79 (Reg. $19.99) + Free Shipping w/ Prime or on $35+ w/ Promo Code",
       "url": "https://slickdeals.net/f/20319504-astroai-ski-mask-balaclava-dual-layer-breathable-fleece-face-mask-for-7-79-reg-19-99-free-shipping-w-prime-or-on-35-w-promo-code?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -312,36 +312,12 @@
       "posted": "2026-11-09T23:16:23.000Z"
     },
     {
-      "title": "Pixel Panda Ski Mittens for Men Women, Waterproof Snowboard Mittens $8.99",
-      "url": "https://slickdeals.net/f/20275320-pixel-panda-ski-mittens-for-men-women-waterproof-snowboard-mittens-8-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-11-08T15:56:03.000Z"
-    },
-    {
       "title": "Tec-One Men’s Colorblock Ski Snowboard Hooded Jacket, Heavyweight, Sizes S-2XL (2 options) - $17.25",
       "url": "https://slickdeals.net/f/20268636-tec-one-men-s-colorblock-ski-snowboard-hooded-jacket-heavyweight-sizes-s-2xl-2-options-17-25?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
       "sourceIcon": "💰",
       "category": "jackets",
       "posted": "2026-11-06T19:29:36.000Z"
-    },
-    {
-      "title": "Odoland Kids Ski Helmet, Snow Helmet with Ski Goggles Set for Boys & Girls $29.74 - $31.49",
-      "url": "https://slickdeals.net/f/20264289-odoland-kids-ski-helmet-snow-helmet-with-ski-goggles-set-for-boys-girls-29-74-31-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "goggles",
-      "posted": "2026-11-06T01:10:45.000Z"
-    },
-    {
-      "title": "Thermal Underwear for Men - Long Johns Bottom Fleece Lined Base Layer Pants for just $5.99–$8.99 (regularly $19.99)",
-      "url": "https://slickdeals.net/f/20262432-thermal-underwear-for-men-long-johns-bottom-fleece-lined-base-layer-pants-for-just-5-99-8-99-regularly-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "pants",
-      "posted": "2026-11-05T18:50:24.000Z"
     },
     {
       "title": "$9.88, FS, FIRM GRIP 2-Pack Performance Balaclava-One Size Fits Most",
@@ -365,7 +341,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -374,7 +350,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -383,7 +359,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -392,7 +368,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -401,7 +377,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -410,7 +386,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -419,7 +395,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -428,7 +404,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -437,7 +413,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -446,7 +422,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -455,7 +431,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     },
     {
@@ -464,7 +440,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-01T02:07:44.133Z",
+      "posted": "2026-12-01T12:00:51.208Z",
       "isAmazonSearch": true
     }
   ]

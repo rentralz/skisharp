@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-01T02:07:44.627Z",
+  "lastScanned": "2026-12-01T12:00:52.133Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,60 @@
     "Storm Skiing Journal": 10
   },
   "items": [
+    {
+      "title": "Quiz: How Well Do You Know Mammoth Mountain, California?",
+      "url": "https://www.powder.com/news/quiz-mammoth-mountain-california",
+      "source": "POWDER",
+      "published": "2026-12-01T11:04:00.000Z"
+    },
+    {
+      "title": "The 12 Pieces of Family Ski Gear That Actually Save Money and Sanity",
+      "url": "https://www.skimag.com/gear/best-family-ski-gear/",
+      "source": "SKI Magazine",
+      "published": "2026-12-01T10:56:55.000Z"
+    },
+    {
+      "title": "Stoke Mountain, WA, Becomes the First Indoor Ski Area on the Indy Pass",
+      "url": "https://snowbrains.com/stoke-mountain-indy-pass-first-indoor-ski-area/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T08:55:20.000Z"
+    },
+    {
+      "title": "Japan Records Lowest Avalanche Fatalities in 35 Years Despite Backcountry Skiing Boom",
+      "url": "https://snowbrains.com/japan-avalanche-deaths-35-year-low/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T06:24:21.000Z"
+    },
+    {
+      "title": "Canada’s Eli Bouchard and Japan’s Kokomo Murase Win Opening Park and Pipe Big Air World Cup in Innsbruck, Austria",
+      "url": "https://snowbrains.com/canadas-eli-bouchard-and-japans-kokomo-murase-win-opening-park-and-pipe-big-air-world-cup-in-innsbruck-austria/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T04:20:45.000Z"
+    },
+    {
+      "title": "U.S. Ski & Snowboard Renews Partnership with U.S. Army for 2026-27 Season",
+      "url": "https://snowbrains.com/u-s-ski-snowboard-renews-partnership-with-u-s-army-for-2026-27-season/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T03:45:32.000Z"
+    },
+    {
+      "title": "Proxy Adviser Backs Vail Resorts as Shareholder Showdown Nears",
+      "url": "https://snowbrains.com/proxy-adviser-backs-vail-resorts-as-shareholder-showdown-nears/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T03:35:07.000Z"
+    },
+    {
+      "title": "Powder King, BC, Delays Opening Day Again — Now Set for Latest Start in Over a Decade",
+      "url": "https://snowbrains.com/powder-king-delays-opening-day-december-10/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T02:22:22.000Z"
+    },
+    {
+      "title": "Alta, UT Report: 4 of the Best Runs at Alta — High Rustler, Stonecrusher, Christmas Tree and Jitterbug",
+      "url": "https://snowbrains.com/skiing-alta-report-nov-29-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T02:18:15.000Z"
+    },
     {
       "title": "SnowBrains Forecast: Up to 10 Inches at Wolf Creek as Colorado’s First Storm Favors the South",
       "url": "https://snowbrains.com/snowbrains-forecast-up-to-10-inches-at-wolf-creek-as-colorados-first-storm-favors-the-south/",
@@ -135,12 +189,6 @@
       "published": "2026-11-30T17:51:15.000Z"
     },
     {
-      "title": "First Chair Before December: 5 Mountains That Dominate Early-Season Skiing in the East",
-      "url": "https://snowbrains.com/best-ski-resorts-for-early-season-skiing-and-riding-in-the-east/",
-      "source": "SnowBrains",
-      "published": "2026-11-30T16:55:56.000Z"
-    },
-    {
       "title": "Drivers Ignoring Colorado Chain Laws Contribute to I-70 Weekend Chaos",
       "url": "https://unofficialnetworks.com/2026/11/30/chain-law-colorado-i-70-closures/",
       "source": "Unofficial Networks",
@@ -183,12 +231,6 @@
       "published": "2026-11-30T14:46:09.000Z"
     },
     {
-      "title": "Ikon Pass Deadline Is December 10 as Nearly 20 Destinations Open Early",
-      "url": "https://snowbrains.com/ikon-pass-deadline-december-10-2026-27/",
-      "source": "SnowBrains",
-      "published": "2026-11-30T14:37:16.000Z"
-    },
-    {
       "title": "The 10 Ski Resorts Expected to Get the Most Snow During the First Week of December",
       "url": "https://unofficialnetworks.com/2026/11/30/ski-resort-snow-forecast-december-2026/",
       "source": "Unofficial Networks",
@@ -213,40 +255,10 @@
       "published": "2026-11-30T13:00:03.000Z"
     },
     {
-      "title": "Whiteface and Gore, NY, Are New York’s First Ski Areas to Open for 2026-27",
-      "url": "https://snowbrains.com/whiteface-gore-first-new-york-ski-areas-open-2026-27/",
-      "source": "SnowBrains",
-      "published": "2026-11-30T12:56:06.000Z"
-    },
-    {
       "title": "Ski Movies Changed My Life. Can the Next Generation Say the Same?",
       "url": "https://www.powder.com/skiers/ski-movies-op-ed",
       "source": "POWDER",
       "published": "2026-11-30T12:48:33.000Z"
-    },
-    {
-      "title": "Paraglider Hits a Chairlift Near Chamonix, France, and Is Left Hanging From Its Cables",
-      "url": "https://snowbrains.com/paraglider-hits-chairlift-chamonix-brevent/",
-      "source": "SnowBrains",
-      "published": "2026-11-30T12:28:22.000Z"
-    },
-    {
-      "title": "Black Mountain, NH, Commits to Opening 7 Days a Week All Season",
-      "url": "https://snowbrains.com/black-mountain-nh-seven-days-a-week/",
-      "source": "SnowBrains",
-      "published": "2026-11-30T12:19:36.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Up to 10 Inches for Utah’s Cottonwoods and Brian Head",
-      "url": "https://snowbrains.com/snowbrains-forecast-up-to-10-inches-for-utahs-cottonwoods-and-brian-head/",
-      "source": "SnowBrains",
-      "published": "2026-11-30T08:03:37.000Z"
-    },
-    {
-      "title": "Cody Laplante and Mathilde Gremaud Win First Freeski Park and Pipe World Cup of the 2026-27 Season in Innsbruck, Austria",
-      "url": "https://snowbrains.com/cody-laplante-and-mathilde-gremaud-win-first-freeski-park-and-pipe-world-cup-of-the-2026-27-season-in-innsbruck-austria/",
-      "source": "SnowBrains",
-      "published": "2026-11-30T04:07:15.000Z"
     },
     {
       "title": "Assessing Snow Triple Play’s 2026-27 Roster Additions",
@@ -327,12 +339,6 @@
       "published": "2026-11-25T18:17:08.000Z"
     },
     {
-      "title": "New Whistler Blackcomb Trail Map Shows 105 Acre Closure on Popular Ski Lift",
-      "url": "https://www.powder.com/news/new-whistler-trail-map-peak-express-closure",
-      "source": "POWDER",
-      "published": "2026-11-25T17:08:44.000Z"
-    },
-    {
       "title": "The Top 10 Most Family-Friendly Resorts in the West (2027)",
       "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/top-10-family-friendly-west/",
       "source": "SKI Magazine",
@@ -349,12 +355,6 @@
       "url": "https://www.skimag.com/gear/ski-boot-reviews/ski-boots-that-fit-bootfitter-search/",
       "source": "SKI Magazine",
       "published": "2026-11-25T13:00:02.000Z"
-    },
-    {
-      "title": "11 Deals at Evo’s Black Friday Sale That Seem Too Good to be True",
-      "url": "https://www.skimag.com/gear/evo-ski-deals/",
-      "source": "SKI Magazine",
-      "published": "2026-11-24T20:14:43.000Z"
     },
     {
       "title": "Please Pardon Our Dust",
