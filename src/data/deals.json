@@ -1,12 +1,44 @@
 {
-  "lastScanned": "2026-12-01T18:00:51.132Z",
-  "totalDeals": 53,
+  "lastScanned": "2026-12-01T22:00:39.352Z",
+  "totalDeals": 57,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 148,
+    "slickdeals": 154,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Obermeyer Men's A.M.F. Insulated Ski Jacket (2 Colors) $199.49 + Free Shipping w/ REI Membership or on $100+",
+      "url": "https://slickdeals.net/f/20456820-obermeyer-men-s-a-m-f-insulated-ski-jacket-2-colors-199-49-free-shipping-w-rei-membership-or-on-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "jackets",
+      "posted": "2026-12-01T21:40:44.000Z"
+    },
+    {
+      "title": "Smartwool Men's Intraknit Thermal Merino Base Layer Quarter-Zip Top (Black) $62.99 at REI w/ Free Store Pickup or Free S&H on $100+",
+      "url": "https://slickdeals.net/f/20456271-smartwool-men-s-intraknit-thermal-merino-base-layer-quarter-zip-top-black-62-99-at-rei-w-free-store-pickup-or-free-s-h-on-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-12-01T19:42:56.000Z"
+    },
+    {
+      "title": "SURGOAL Men's 4-Zone Heated Waterproof Ski Shell Jacket w/ 7.4V 10000mAh Battery (Black) $49.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20456241-surgoal-men-s-4-zone-heated-waterproof-ski-shell-jacket-w-7-4v-10000mah-battery-black-49-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "jackets",
+      "posted": "2026-12-01T19:40:10.000Z"
+    },
+    {
+      "title": "Smartwool Women's Classic Thermal Merino Mock Neck Base Layer Top (2 Colors) $62.99",
+      "url": "https://slickdeals.net/f/20455986-smartwool-women-s-classic-thermal-merino-mock-neck-base-layer-top-2-colors-62-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-12-01T19:04:36.000Z"
+    },
     {
       "title": "Ikon Pass Season Pass Discount $100 off until December 10, 2026 - Good on Base Pass, Full Pass or Session Pass",
       "url": "https://slickdeals.net/f/20451090-ikon-pass-season-pass-discount-100-off-until-december-10-2026-good-on-base-pass-full-pass-or-session-pass?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -336,21 +368,12 @@
       "posted": "2026-11-03T20:50:54.000Z"
     },
     {
-      "title": "🔍 Ski Jackets on Sale",
-      "url": "https://www.amazon.com/s?k=ski+jacket+deal&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "jackets",
-      "posted": "2026-12-01T18:00:51.129Z",
-      "isAmazonSearch": true
-    },
-    {
       "title": "🔍 Ski Pants Clearance",
       "url": "https://www.amazon.com/s?k=ski+pants+clearance&tag=turnlab-20",
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -359,7 +382,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -368,7 +391,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -377,7 +400,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -386,7 +409,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -395,7 +418,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -404,7 +427,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -413,7 +436,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -422,7 +445,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -431,7 +454,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
       "isAmazonSearch": true
     },
     {
@@ -440,7 +463,16 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-01T18:00:51.129Z",
+      "posted": "2026-12-01T22:00:39.350Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Ski Jackets on Sale",
+      "url": "https://www.amazon.com/s?k=ski+jacket+deal&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "jackets",
+      "posted": "2026-12-01T22:00:39.349Z",
       "isAmazonSearch": true
     }
   ]

@@ -1,13 +1,73 @@
 {
-  "lastScanned": "2026-12-01T18:00:52.268Z",
+  "lastScanned": "2026-12-01T22:00:39.958Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
     "SnowBrains": 15,
     "Unofficial Networks": 15,
-    "Storm Skiing Journal": 11
+    "Storm Skiing Journal": 10
   },
   "items": [
+    {
+      "title": "Washington’s North Cascades Highway Closes for Winter 2026-27",
+      "url": "https://snowbrains.com/north-cascades-highway-sr-20-closes-winter-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T21:52:58.000Z"
+    },
+    {
+      "title": "Growing Utah Ski Resort Unveils New Trail Map",
+      "url": "https://unofficialnetworks.com/2026/12/01/sundance-new-trail-map/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-01T21:35:13.000Z"
+    },
+    {
+      "title": "Skiing the French Alps Could Cost Hundreds Less Than Vail Over Presidents’ Day Weekend",
+      "url": "https://unofficialnetworks.com/2026/12/01/french-alps-vs-vail-presidents-day-ski-trip-cost/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-01T20:35:05.000Z"
+    },
+    {
+      "title": "Stevens Pass, WA, Delays Planned December 4 Opening Day",
+      "url": "https://snowbrains.com/stevens-pass-delays-december-4-opening-day/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T19:57:11.000Z"
+    },
+    {
+      "title": "California Enters December With Nearly 200% of Its Normal Snowpack While Washington and Oregon Struggle",
+      "url": "https://unofficialnetworks.com/2026/12/01/california-snowpack-december-2026-washington-oregon/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-01T19:36:25.000Z"
+    },
+    {
+      "title": "Parents Sue Vail Resorts Over Son’s Tree Well Death at Northstar, CA, During Blizzard",
+      "url": "https://snowbrains.com/northstar-tree-well-lawsuit/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T19:15:15.000Z"
+    },
+    {
+      "title": "Free Avalanche Forecast App Gets Major Update With Favorites and Expanded Weather Info",
+      "url": "https://www.powder.com/news/free-avalanche-forecast-app-major-update",
+      "source": "POWDER",
+      "published": "2026-12-01T19:12:42.000Z"
+    },
+    {
+      "title": "Lift Lines Optional? North America’s 6 Least Crowded Ski Resorts, by the Numbers",
+      "url": "https://snowbrains.com/least-crowded-ski-resorts-north-america/",
+      "source": "SnowBrains",
+      "published": "2026-12-01T18:48:39.000Z"
+    },
+    {
+      "title": "The 2026 Ikon and Epic Ski Pass Deadlines Are Almost Here, This Is When You Need To Buy",
+      "url": "https://www.powder.com/news/2026-ikon-epic-pass-deadlines",
+      "source": "POWDER",
+      "published": "2026-12-01T18:38:27.000Z"
+    },
+    {
+      "title": "Quiksilver's \"King of the Groms\" Competition Will Find Skiing's Next Superstar, and Give Them $10k",
+      "url": "https://www.powder.com/news/quiksilver-king-of-the-groms-2026-skiing-snowboarding",
+      "source": "POWDER",
+      "published": "2026-12-01T18:03:12.000Z"
+    },
     {
       "title": "Mount Bohemia, MI, Opens North America’s First Swim-In Swedish Sauna at Its Nordic Spa",
       "url": "https://snowbrains.com/mount-bohemia-nordic-spa-swedish-sauna-beach-club/",
@@ -147,12 +207,6 @@
       "published": "2026-12-01T14:04:16.000Z"
     },
     {
-      "title": "Michigan’s Mount Bohemia Has Some of the Best Inbounds Tree Skiing in North America",
-      "url": "https://unofficialnetworks.com/2026/12/01/mount-bohemia-tree-skiing-glades-guide/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-01T14:03:10.000Z"
-    },
-    {
       "title": "Is Youth Ski Racing Broken? This Ski Club Thinks It Has a Fix.",
       "url": "https://www.skimag.com/performance/competitions-and-events/racing/park-city-ski-snowboard-new-approach-to-racing/",
       "source": "SKI Magazine",
@@ -211,42 +265,6 @@
       "url": "https://snowbrains.com/proxy-adviser-backs-vail-resorts-as-shareholder-showdown-nears/",
       "source": "SnowBrains",
       "published": "2026-12-01T03:35:07.000Z"
-    },
-    {
-      "title": "Powder King, BC, Delays Opening Day Again — Now Set for Latest Start in Over a Decade",
-      "url": "https://snowbrains.com/powder-king-delays-opening-day-december-10/",
-      "source": "SnowBrains",
-      "published": "2026-12-01T02:22:22.000Z"
-    },
-    {
-      "title": "Alta, UT Report: 4 of the Best Runs at Alta — High Rustler, Stonecrusher, Christmas Tree and Jitterbug",
-      "url": "https://snowbrains.com/skiing-alta-report-nov-29-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-01T02:18:15.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Up to 10 Inches at Wolf Creek as Colorado’s First Storm Favors the South",
-      "url": "https://snowbrains.com/snowbrains-forecast-up-to-10-inches-at-wolf-creek-as-colorados-first-storm-favors-the-south/",
-      "source": "SnowBrains",
-      "published": "2026-12-01T02:06:56.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: BC/Alberta Storm Adds Around 15 cm at Revelstoke",
-      "url": "https://snowbrains.com/snowbrains-forecast-bc-alberta-storm-adds-around-15-cm-at-revelstoke/",
-      "source": "SnowBrains",
-      "published": "2026-12-01T02:03:27.000Z"
-    },
-    {
-      "title": "How Alberta Ski Resorts Have Been Impacted By Permanent Daylight Time",
-      "url": "https://unofficialnetworks.com/2026/11/30/alberta-daylight-savings-change/",
-      "source": "Unofficial Networks",
-      "published": "2026-11-30T21:36:18.000Z"
-    },
-    {
-      "title": "Northeast’s Largest Ski Resort Opens New $7.5 Million Chairlift",
-      "url": "https://unofficialnetworks.com/2026/11/30/killington-new-snowdon-chairlift/",
-      "source": "Unofficial Networks",
-      "published": "2026-11-30T21:34:23.000Z"
     },
     {
       "title": "Canadian Ski Area Won't Open Due to Flood Damage",
@@ -313,24 +331,6 @@
       "url": "https://www.stormskiing.com/p/assessing-snow-triple-plays-2026",
       "source": "Storm Skiing Journal",
       "published": "2026-11-29T14:08:51.000Z"
-    },
-    {
-      "title": "The POWDER Staff Debates: Has the Internet Made Powder Days Better or Worse?",
-      "url": "https://www.powder.com/news/internet-powder-days-better-worse",
-      "source": "POWDER",
-      "published": "2026-11-29T12:08:00.000Z"
-    },
-    {
-      "title": "Is Training Before Ski Season Worth It, or Have We Lost the Plot?",
-      "url": "https://www.powder.com/news/pre-season-training-skiing-op-ed",
-      "source": "POWDER",
-      "published": "2026-11-29T09:33:00.000Z"
-    },
-    {
-      "title": "Did Former Netflix CEO Reed Hastings Really Ruin Powder Mountain?",
-      "url": "https://www.powder.com/news/powder-mounain-reed-hastings-report",
-      "source": "POWDER",
-      "published": "2026-11-28T11:13:00.000Z"
     },
     {
       "title": "These Ski Resorts Let You Ski for Free on the Day You Arrive",
