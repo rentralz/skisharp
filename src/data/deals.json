@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-02T02:00:37.908Z",
-  "totalDeals": 56,
+  "lastScanned": "2026-12-02T10:55:06.621Z",
+  "totalDeals": 54,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 152,
+    "slickdeals": 147,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Gxror Waterproof Ski Gloves for Men Women $7.49",
+      "url": "https://slickdeals.net/f/20458371-gxror-waterproof-ski-gloves-for-men-women-7-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-12-02T03:46:01.000Z"
+    },
     {
       "title": "Obermeyer Men's A.M.F. Insulated Ski Jacket (2 Colors) $199.49 + Free Shipping w/ REI Membership or on $100+",
       "url": "https://slickdeals.net/f/20456820-obermeyer-men-s-a-m-f-insulated-ski-jacket-2-colors-199-49-free-shipping-w-rei-membership-or-on-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -184,28 +192,12 @@
       "posted": "2026-11-23T06:16:09.000Z"
     },
     {
-      "title": "MEALNET Adult 3-Finger Waterproof Ski Mittens w/ Fleece Lining (4 colors) $8.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20359590-mealnet-adult-3-finger-waterproof-ski-mittens-w-fleece-lining-4-colors-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-11-20T21:41:04.000Z"
-    },
-    {
       "title": "YANIKY Men's or Women's Balaclava Ski Mask w/ UPF 50+ (Black) $5.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20357316-yaniky-men-s-or-women-s-balaclava-ski-mask-w-upf-50-black-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
       "sourceIcon": "💰",
       "category": "accessories",
       "posted": "2026-11-20T15:54:08.000Z"
-    },
-    {
-      "title": "Gordini Men's Gore-Tex Storm Trooper II Ski Gloves (Gunmetal Black, Small) $22.30 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20353275-gordini-men-s-gore-tex-storm-trooper-ii-ski-gloves-gunmetal-black-small-22-30-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-11-20T04:13:35.000Z"
     },
     {
       "title": "Odoland Toric Ski Goggles, OTG Interchangeable Snow Goggles for Men Women $22.99",
@@ -262,14 +254,6 @@
       "sourceIcon": "💰",
       "category": "jackets",
       "posted": "2026-11-13T22:31:22.000Z"
-    },
-    {
-      "title": "CVLIFE Magnetic Ski Goggles Over Glasses - $23.99 after coupon",
-      "url": "https://slickdeals.net/f/20303820-cvlife-magnetic-ski-goggles-over-glasses-23-99-after-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "goggles",
-      "posted": "2026-11-13T15:19:33.000Z"
     },
     {
       "title": "CVLIFE Ski/Snow/Snowboard Goggles - $23.99 After coupon",
@@ -365,7 +349,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -374,7 +358,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -383,7 +367,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -392,7 +376,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -401,7 +385,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -410,7 +394,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -419,7 +403,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -428,7 +412,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -437,7 +421,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -446,7 +430,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -455,7 +439,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     },
     {
@@ -464,7 +448,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-02T02:00:37.905Z",
+      "posted": "2026-12-02T10:55:06.619Z",
       "isAmazonSearch": true
     }
   ]
