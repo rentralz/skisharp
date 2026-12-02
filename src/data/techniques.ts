@@ -1593,14 +1593,14 @@ export const techniques: Technique[] = [
     rating: "green",
     terrain: ["Groomed"],
     description:
-      "Skiing diagonally across the slope in a controlled line — using your uphill edges to hold your position and regulate speed without turning.",
+      "Skiing diagonally across a suitable groomed slope — using your uphill edges to limit sideways drift while managing forward speed through your travel line and a stop you already know.",
     promise:
-      "A strong traverse gives you a critical tool for crossing any slope safely and sets up better turn initiation from a stable starting position.",
+      "You can use a controlled traverse to cross a short, clear section of a suitable groomed slope and prepare for a familiar turn, provided you can already stop reliably there.",
     timestamps: [
       { time: "0:30", label: "Body position in traverse", detail: "Hip-width stance, uphill hip slightly forward, weight on uphill edges" },
-      { time: "1:15", label: "Edge engagement", detail: "Tip both skis onto their uphill edges — more angle equals more grip across the slope" },
+      { time: "1:15", label: "Edge engagement", detail: "Tip both skis progressively onto their uphill edges while staying balanced over the downhill ski; grip also depends on snow conditions and usable edges" },
       { time: "2:20", label: "Looking ahead", detail: "Eyes across the slope in the direction of travel — not down at your skis" },
-      { time: "3:30", label: "Adjusting speed", detail: "Increase edge angle to slow the traverse, decrease it to allow more sliding" },
+      { time: "3:30", label: "Adjusting speed", detail: "Manage forward speed through your travel line and a practiced stop; edge angle mainly changes grip and sideways drift" },
     ],
     feels: [
       "Like walking a tightrope across the slope — the uphill edge is your balancing wire",
@@ -1613,9 +1613,9 @@ export const techniques: Technique[] = [
       { mistake: "Looking down at ski tips while traversing", fix: "Eyes across the slope in the direction you are heading — forward gaze improves balance" },
     ],
     drills: [
-      "Full-width traverse: ski from one edge of the run all the way to the other without any turning — builds the endurance to hold a clean traverse line",
-      "Edge-bite check: stop mid-traverse and see if you are holding your position without sliding — if you slide, add more edge angle",
-      "Traverse to turn: ski a full traverse, then initiate a turn from that stable position — connects traverse skill directly to turn setup",
+      "Short traverse: look uphill and yield before starting on a quiet, gentle groomed slope, then finish with a practiced stop at a visible place that leaves room for others",
+      "Edge-bite check: stop at a visible place with room for others; if you drift, try a small, progressive edge adjustment while balanced over the downhill ski, and move to easier terrain with instructor help if grip remains unreliable",
+      "Traverse to turn: after short traverses and stops feel controlled in both directions, connect one to a familiar wedge turn in a clear practice area",
     ],
     prerequisites: ["wedge-turns"],
     nextSteps: ["sideslipping", "fall-line-awareness"],

@@ -38,6 +38,7 @@ import speedControl from "./speed-control";
 import springCornSnow from "./spring-corn-snow";
 import steepTerrain from "./steep-terrain";
 import switchSkiing from "./switch-skiing";
+import traverseTechnique from "./traverse-technique";
 import treeSkiing from "./tree-skiing";
 import wedgeTurns from "./wedge-turns";
 
@@ -80,6 +81,7 @@ const GUIDES: TechniqueGuide[] = [
   springCornSnow,
   steepTerrain,
   switchSkiing,
+  traverseTechnique,
   treeSkiing,
   wedgeTurns,
 ];
