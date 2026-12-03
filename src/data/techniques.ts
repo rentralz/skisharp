@@ -2298,13 +2298,8 @@ export const techniques: Technique[] = [
     description:
       "Propelling yourself across flat terrain by pushing off alternating skis in a V-shape — an essential skill for navigating runouts and lift lines without poles.",
     promise:
-      "Flat sections will no longer strand you — you will glide efficiently and arrive at the lift without embarrassing pole-pushing or walking.",
-    timestamps: [
-      { time: "0:25", label: "The V position", detail: "Open your ski tips into a V with heels together — like the opposite of a snowplow" },
-      { time: "1:10", label: "Push and glide", detail: "Push off the inside edge of one ski and glide on the other — alternate left and right" },
-      { time: "2:15", label: "Upper body swing", detail: "Let your arms swing opposite to your pushing leg — the natural cross-body movement adds propulsion" },
-      { time: "3:30", label: "Using a slope", detail: "A tiny downhill grade makes skating much easier — find a gentle slope to practice before flat terrain" },
-    ],
+      "Skating can help you cross open, flat sections; pole use or small steps may be more practical in limited space. Meet each next-step lesson's prerequisites before progressing.",
+    timestamps: [],
     feels: [
       "Like ice skating or rollerblade skating — the push-off and glide rhythm is nearly identical",
       "Your weight shifting fully onto the gliding ski with each push — committed, not tentative",
@@ -2312,32 +2307,24 @@ export const techniques: Technique[] = [
     ],
     mistakes: [
       { mistake: "Pushing with the flat ski instead of the edge", fix: "Angle the pushing ski so its inside edge grips the snow — without edge, there is nothing to push from" },
-      { mistake: "Short, choppy strokes with no glide phase", fix: "Let yourself glide on the weighted ski for a full count before pushing again — slow strokes go further" },
+      { mistake: "Short, choppy strokes with no glide phase", fix: "Allow a brief, comfortable glide over the receiving foot, then push again before your balance or momentum fades" },
       { mistake: "Looking down at your skis while skating", fix: "Eyes forward toward your destination — looking down causes a cascade of balance problems" },
     ],
     drills: [
-      "One-foot glide contest: push once and see how far you can glide on a single ski before touching down — longer glides mean better balance and technique",
-      "No-pole lap: skate an entire flat section with poles under your arm — forces proper leg-driven technique rather than leaning on poles",
-      "Cadence build: start skating at a slow, deliberate pace then gradually increase stroke frequency — feel how rhythm affects speed more than raw power",
+      "On clear, level snow, make one small push, balance briefly over the receiving ski, then set the other ski down and stop before you lose control",
+      "Practice a few short skating pushes with your poles left safely out of traffic, then make a planned stop",
+      "Once your weight transfers and planned stops are reliable, vary your cadence slightly on clear, level snow while staying at walking pace",
     ],
-    prerequisites: ["athletic-stance"],
+    prerequisites: ["athletic-stance", "snowplow-stop"],
     nextSteps: ["parallel-turns", "balance-drills"],
     youtubeVideos: [
       {
         videoId: "0RDRpjPNTN4",
-        channel: "SkiBro",
-        channelUrl: "",
-        title: "How to Skate While Skiing",
+        channel: "Jasonleftwrightleft",
+        channelUrl: "https://www.youtube.com/@jasonleftwrightleft",
+        title: "Quick ski tip, how to skate while skiing",
         isPrimary: true,
-        teachingStyle: "Practical flat-terrain technique with step-by-step cues",
-      },
-      {
-        videoId: "T1BsQPFdt7w",
-        channel: "Snowboard Addiction",
-        channelUrl: "https://www.youtube.com/@snowboardaddiction",
-        title: "Beginners Lesson 3.0 Snowplow Wedge Turns",
-        isPrimary: false,
-        teachingStyle: "High-energy, beginner-friendly breakdown",
+        teachingStyle: "Short video on skating while skiing",
       },
     ],
   },

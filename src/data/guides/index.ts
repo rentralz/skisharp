@@ -21,6 +21,7 @@ import polePlanting from "./pole-planting";
 import powderFloating from "./powder-floating";
 import sideStepping from "./side-stepping";
 import sideslipping from "./sideslipping";
+import skatingOnSkis from "./skating-on-skis";
 import skiingInRain from "./skiing-in-rain";
 import snowboardAthleticStance from "./snowboard-athletic-stance";
 import snowboardChairliftBasics from "./snowboard-chairlift-basics";
@@ -64,6 +65,7 @@ const GUIDES: TechniqueGuide[] = [
   powderFloating,
   sideStepping,
   sideslipping,
+  skatingOnSkis,
   skiingInRain,
   snowboardAthleticStance,
   snowboardChairliftBasics,

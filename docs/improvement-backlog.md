@@ -36,7 +36,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] snowboard-flat-base-awareness: 2026-11-29
 - [x] pizza-to-french-fries: 2026-11-30
 - [x] traverse-technique: 2026-12-02
-- [ ] skating-on-skis
+- [x] skating-on-skis: 2026-12-03
 - [ ] j-turn
 - [ ] balance-drills
 - [ ] snowplow-to-parallel
