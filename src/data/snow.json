@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:00:49.116Z",
+  "updated": "2026-12-03T15:04:32.404Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -46,11 +46,11 @@
       "region": "Colorado",
       "elevationM": 3291,
       "daily": [
-        4.2,
+        4,
         0,
         1.7
       ],
-      "next3": 5.9
+      "next3": 5.7
     },
     {
       "name": "Jackson Hole",

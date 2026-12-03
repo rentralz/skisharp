@@ -1,13 +1,31 @@
 {
-  "lastScanned": "2026-12-03T12:00:48.962Z",
+  "lastScanned": "2026-12-03T15:04:32.243Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
     "SnowBrains": 15,
     "Unofficial Networks": 15,
-    "Storm Skiing Journal": 9
+    "Storm Skiing Journal": 8
   },
   "items": [
+    {
+      "title": "Winter Storm Watch Issued for Utah’s Ski Country With More Than 20 Inches of Snow Possible",
+      "url": "https://unofficialnetworks.com/2026/12/03/utah-winter-storm-watch-cottonwood-canyons-20-inches/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-03T14:37:56.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Up to 20 cm More for Japan’s Hokkaido by Saturday",
+      "url": "https://snowbrains.com/snowbrains-forecast-up-to-20-cm-more-for-japans-hokkaido-by-saturday/",
+      "source": "SnowBrains",
+      "published": "2026-12-03T14:04:48.000Z"
+    },
+    {
+      "title": "Mikaela Shiffrin, Breezy Johnson, and a Stacked U.S. Team Head to Beaver Creek",
+      "url": "https://www.skimag.com/performance/competitions-and-events/racing/birds-of-prey-2026-who-to-watch/",
+      "source": "SKI Magazine",
+      "published": "2026-12-03T12:00:52.000Z"
+    },
     {
       "title": "We Can All Agree That Last Winter Sucked—Except In Banff, It Didn't",
       "url": "https://www.powder.com/ski-resorts/meanwhile-up-north",
@@ -195,12 +213,6 @@
       "published": "2026-12-02T15:21:19.000Z"
     },
     {
-      "title": "Telluride Ski Resort Delays Opening Day For Second Time, Now Targeting December 11",
-      "url": "https://unofficialnetworks.com/2026/12/02/telluride-delays-opening-day-again/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-02T15:11:44.000Z"
-    },
-    {
       "title": "New Winter Forecast Map Predicts Historic El Niño Snow and Bone-Chilling Temperatures",
       "url": "https://www.powder.com/news/winter-26-27-forecast-map",
       "source": "POWDER",
@@ -247,12 +259,6 @@
       "url": "https://snowbrains.com/kitzsteinhorn-glacier-an-epic-snow-sure-ski-trip/",
       "source": "SnowBrains",
       "published": "2026-12-02T10:00:43.000Z"
-    },
-    {
-      "title": "Big White, BC, Confirms December 3 Opening Day After Fresh Snow Lifts Base to 70cm",
-      "url": "https://snowbrains.com/big-white-opening-day-december-3-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-02T09:17:09.000Z"
     },
     {
       "title": "Free Avalanche Forecast App Gets Major Update With Favorites and Expanded Weather Info",
@@ -361,12 +367,6 @@
       "url": "https://www.skimag.com/performance/competitions-and-events/racing/killington-world-cup-who-to-watch/",
       "source": "SKI Magazine",
       "published": "2026-11-26T14:00:31.000Z"
-    },
-    {
-      "title": "World Cup Ski Racing Is Back in Colorado. Here’s Who—and How—to Watch.",
-      "url": "https://www.skimag.com/performance/competitions-and-events/racing/stifel-copper-cup-who-to-watch-2026/",
-      "source": "SKI Magazine",
-      "published": "2026-11-26T14:00:18.000Z"
     }
   ]
 }
