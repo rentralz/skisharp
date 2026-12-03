@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2026-12-02T12:00:47.670Z",
+  "lastScanned": "2026-12-03T12:00:47.834Z",
   "totalDeals": 54,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 147,
+    "slickdeals": 149,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Odtmger Ski Gloves,Snow Gloves Waterproof Winter Warm Cold Weather Touchscreen Gloves for Parent& Child Kids Skiing,Snowboarding $8.49",
+      "url": "https://slickdeals.net/f/20464983-odtmger-ski-gloves-snow-gloves-waterproof-winter-warm-cold-weather-touchscreen-gloves-for-parent-child-kids-skiing-snowboarding-8-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-12-03T03:03:44.000Z"
+    },
+    {
+      "title": "[Prime] Freela Kid's Snowboarding Anti Fog Ski Goggles $11.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20462646-prime-freela-kid-s-snowboarding-anti-fog-ski-goggles-11-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "goggles",
+      "posted": "2026-12-02T18:36:40.000Z"
+    },
     {
       "title": "Gxror Waterproof Ski Gloves for Men Women $7.49",
       "url": "https://slickdeals.net/f/20458371-gxror-waterproof-ski-gloves-for-men-women-7-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -126,14 +142,6 @@
       "sourceIcon": "💰",
       "category": "snowboards",
       "posted": "2026-11-26T14:51:21.000Z"
-    },
-    {
-      "title": "BALEAF Women's Fleece-Lined Thermal Base Layer Shirt w/ Built-in Face Mask & Thumbholes - $11.99 at Amazon",
-      "url": "https://slickdeals.net/f/20402934-baleaf-women-s-fleece-lined-thermal-base-layer-shirt-w-built-in-face-mask-thumbholes-11-99-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "baselayers",
-      "posted": "2026-11-26T09:28:17.000Z"
     },
     {
       "title": "Pixel Panda Winter Gloves Men & Women with 3M Thinsulate, Waterproof Ski Gloves $9.79",
@@ -312,14 +320,6 @@
       "posted": "2026-11-11T20:18:55.000Z"
     },
     {
-      "title": "YANIKY Balaclava Ski Mask for Men & Women Thermal Winter Face Mask for Cold Weather $7.42 AC",
-      "url": "https://slickdeals.net/f/20281524-yaniky-balaclava-ski-mask-for-men-women-thermal-winter-face-mask-for-cold-weather-7-42-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "baselayers",
-      "posted": "2026-11-09T23:16:23.000Z"
-    },
-    {
       "title": "Tec-One Men’s Colorblock Ski Snowboard Hooded Jacket, Heavyweight, Sizes S-2XL (2 options) - $17.25",
       "url": "https://slickdeals.net/f/20268636-tec-one-men-s-colorblock-ski-snowboard-hooded-jacket-heavyweight-sizes-s-2xl-2-options-17-25?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -349,7 +349,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -358,7 +358,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -367,7 +367,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -376,7 +376,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -385,7 +385,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -394,7 +394,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -403,7 +403,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -412,7 +412,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -421,7 +421,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -430,7 +430,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -439,7 +439,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     },
     {
@@ -448,7 +448,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-02T12:00:47.665Z",
+      "posted": "2026-12-03T12:00:47.831Z",
       "isAmazonSearch": true
     }
   ]
