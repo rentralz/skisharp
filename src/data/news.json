@@ -1,13 +1,175 @@
 {
-  "lastScanned": "2026-12-04T12:00:47.019Z",
+  "lastScanned": "2026-12-04T20:52:26.420Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
     "SnowBrains": 15,
     "Unofficial Networks": 15,
-    "Storm Skiing Journal": 8
+    "Storm Skiing Journal": 9
   },
   "items": [
+    {
+      "title": "Submerged Snowcat Recovered at Colorado Ski Area",
+      "url": "https://www.powder.com/news/submerged-snowcat-recovered-colorado-ski-area",
+      "source": "POWDER",
+      "published": "2026-12-04T20:35:03.000Z"
+    },
+    {
+      "title": "Aspen Replaces Two Historic Chairlifts With a Single High-Speed Quad Offering 2,656 Feet of Vertical",
+      "url": "https://unofficialnetworks.com/2026/12/04/aspen-mountain-nell-bell-chairlift/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T19:59:28.000Z"
+    },
+    {
+      "title": "Why Motionless UFO-Shaped Clouds Frequently Appear Above America’s Mountains",
+      "url": "https://unofficialnetworks.com/2026/12/04/lenticular-clouds-ufo-shaped-mountains/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T19:29:34.000Z"
+    },
+    {
+      "title": "This Vermont Ski Area Still Operating a Rope Tow Built With Model A Ford Parts",
+      "url": "https://unofficialnetworks.com/2026/12/04/northeast-slopes-vermont-rope-tow-model-a-ford/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T19:19:08.000Z"
+    },
+    {
+      "title": "More Than a Foot of Snow Refreshes California Ski Resorts",
+      "url": "https://www.powder.com/news/more-than-foot-snow-refreshes-california-ski-resorts",
+      "source": "POWDER",
+      "published": "2026-12-04T19:18:34.000Z"
+    },
+    {
+      "title": "J.Crew Launches Second Ski Collection With U.S. Ski & Snowboard",
+      "url": "https://unofficialnetworks.com/2026/12/04/jcrew-ski-collection-us-ski-snowboard/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T18:52:54.000Z"
+    },
+    {
+      "title": "After Fire, Montana Ski Area To Reopen Next Winter, Build New Chairlift",
+      "url": "https://www.powder.com/news/wildfire-affected-maverick-mountain-to-reopen-next-winter-with-a-new-chairlift",
+      "source": "POWDER",
+      "published": "2026-12-04T18:10:32.000Z"
+    },
+    {
+      "title": "Whistler Blackcomb, BC, Ends Its 60-Year Volunteer Ski Patrol as Vail Resorts Expands Paid Patrol",
+      "url": "https://snowbrains.com/whistler-volunteer-ski-patrol-ends/",
+      "source": "SnowBrains",
+      "published": "2026-12-04T18:05:26.000Z"
+    },
+    {
+      "title": "Final Week to Buy an Ikon Pass as Alaska Airlines and Starlink Join Peak Perks",
+      "url": "https://snowbrains.com/ikon-pass-peak-perks-december-10-2026-27/",
+      "source": "SnowBrains",
+      "published": "2026-12-04T18:02:29.000Z"
+    },
+    {
+      "title": "Skiers Reveal Their Most Expensive Mistakes on the Slopes",
+      "url": "https://unofficialnetworks.com/2026/12/04/most-expensive-ski-mistakes/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T18:02:05.000Z"
+    },
+    {
+      "title": "Palisades Tahoe, CA, Gets 8 Inches Overnight and Now Has the Most Open Terrain in the US",
+      "url": "https://snowbrains.com/palisades-tahoe-new-snow-8-inches-most-open-terrain/",
+      "source": "SnowBrains",
+      "published": "2026-12-04T17:53:22.000Z"
+    },
+    {
+      "title": "Mt. Baldy, CA, Reopens for Skiing after Major Storm, but its Hiking Trails are Closed until May",
+      "url": "https://snowbrains.com/mt-baldy-reopens-skiing-hiking-trails-stay-closed/",
+      "source": "SnowBrains",
+      "published": "2026-12-04T17:48:38.000Z"
+    },
+    {
+      "title": "Vail Expands Epic Pass Access to all 5 Zillertal Resorts in Austria",
+      "url": "https://www.stormskiing.com/p/vail-expands-epic-pass-access-to",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-04T17:38:18.000Z"
+    },
+    {
+      "title": "J. Crew and U.S. Ski & Snowboard Unveil Second Après-Ski Collection",
+      "url": "https://snowbrains.com/j-crew-and-u-s-ski-snowboard-unveil-second-apres-ski-collection/",
+      "source": "SnowBrains",
+      "published": "2026-12-04T17:00:34.000Z"
+    },
+    {
+      "title": "The 5 Best Resorts To Ski This Weekend: December 5-6, 2026",
+      "url": "https://www.powder.com/news/the-5-best-resorts-to-ski-december-5-6-2026",
+      "source": "POWDER",
+      "published": "2026-12-04T16:49:35.000Z"
+    },
+    {
+      "title": "Major Snowstorm Targets Western Ski Resorts With Feet of Snow Through Mid-December",
+      "url": "https://unofficialnetworks.com/2026/12/04/major-snowstorm-targets-western-ski-resorts-with-feet-of-snow-through-mid-december/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T16:28:36.000Z"
+    },
+    {
+      "title": "Why the Kingdom of Breck Rules Winter",
+      "url": "https://www.skimag.com/ski-resort-life/why-the-kingdom-of-breck-rules-winter/",
+      "source": "SKI Magazine",
+      "published": "2026-12-04T16:04:53.000Z"
+    },
+    {
+      "title": "Kyrgyzstan Opens First Phase of $1.3 Billion Ala-Too Resort",
+      "url": "https://snowbrains.com/kyrgyzstan-opens-first-phase-of-1-3-billion-ala-too-resort/",
+      "source": "SnowBrains",
+      "published": "2026-12-04T15:50:18.000Z"
+    },
+    {
+      "title": "Cow Steals The Show During Alpine Ski Training In Italy",
+      "url": "https://unofficialnetworks.com/2026/12/04/cow-on-ski-trail-italy/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T15:47:00.000Z"
+    },
+    {
+      "title": "Thanks To 2 Feet of Snow and More on the Way, Utah’s Powder Mountain Opens Today for Passholders",
+      "url": "https://snowbrains.com/thanks-to-2-feet-of-snow-and-more-on-the-way-utahs-powder-mountain-opens-today-for-passholders/",
+      "source": "SnowBrains",
+      "published": "2026-12-04T15:38:55.000Z"
+    },
+    {
+      "title": "Canada Ski Resort Debuts New Beginner Area For Opening Weekend",
+      "url": "https://unofficialnetworks.com/2026/12/04/big-white-debuts-beginner-area/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T15:29:33.000Z"
+    },
+    {
+      "title": "Utah Expands Ski Bus Service to Major Resorts With Free Rides for Eligible Ikon Pass Holders",
+      "url": "https://unofficialnetworks.com/2026/12/04/utah-ski-bus-free-ikon-pass-2026-27/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T14:36:46.000Z"
+    },
+    {
+      "title": "The Best Skis for Ice and Hardpack, According to SKI Test Scores",
+      "url": "https://www.skimag.com/gear/ski-reviews/best-skis-for-ice/",
+      "source": "SKI Magazine",
+      "published": "2026-12-04T14:28:48.000Z"
+    },
+    {
+      "title": "J.Crew Goes Vintage With Charming Retro Skiwear Collection",
+      "url": "https://www.powder.com/gear/j-crew-goes-vintage-charming-retro-skiwear-collection",
+      "source": "POWDER",
+      "published": "2026-12-04T14:00:00.000Z"
+    },
+    {
+      "title": "California Has the Terrain, Utah Has the Powder: Where to Find the Best Skiing in North America This Weekend",
+      "url": "https://unofficialnetworks.com/2026/12/04/best-skiing-this-weekend-utah-california-colorado/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T13:46:12.000Z"
+    },
+    {
+      "title": "German Skier Gets a Suspended Sentence for a Fatal High-Speed Collision in Austria’s Zillertal Arena",
+      "url": "https://snowbrains.com/fatal-ski-collision-zillertal-arena-suspended-sentence/",
+      "source": "SnowBrains",
+      "published": "2026-12-04T13:19:28.000Z"
+    },
+    {
+      "title": "Canada’s Scariest Ski Run Will Not Let You Through the Gate Without a Partner",
+      "url": "https://unofficialnetworks.com/canadas-scariest-ski-run-delirium-dive/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-04T13:00:00.000Z"
+    },
     {
       "title": "Mount Bohemia’s $99 Season Pass Now Includes Free Snowcat Skiing at Voodoo Mountain",
       "url": "https://snowbrains.com/mount-bohemia-season-pass-free-cat-skiing/",
@@ -51,52 +213,16 @@
       "published": "2026-12-04T07:50:33.000Z"
     },
     {
-      "title": "Security Patrols Enforce Uphill Ban at This Austrian Ski Resort",
-      "url": "https://snowbrains.com/security-patrols-enforce-uphill-ban-at-this-austrian-ski-resort/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T06:22:41.000Z"
-    },
-    {
-      "title": "Mammoth Mountain, CA, Opens Eagle Lodge a Week Earlier than Planned",
-      "url": "https://snowbrains.com/mammoth-mountain-ca-opens-eagle-lodge/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T05:25:58.000Z"
-    },
-    {
-      "title": "Rockstar Energy Releases Rider List for 2026 Open at Breckenridge, CO",
-      "url": "https://snowbrains.com/rockstar-energy-releases-rider-list-for-2026-open-at-breckenridge-co/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T05:15:15.000Z"
-    },
-    {
       "title": "Storm News 12/3/2026: Loon GM Norton on Expansion, Traffic, & Boyne’s Relentless Growth",
       "url": "https://www.stormskiing.com/p/storm-news-1232026-loon-gm-norton",
       "source": "Storm Skiing Journal",
       "published": "2026-12-04T02:45:33.000Z"
     },
     {
-      "title": "Top 7 European Ski Resorts With the Deepest Snow Right Now — Week 1, 2026-27 Season",
-      "url": "https://snowbrains.com/top-7-european-ski-resorts-with-the-deepest-snow-right-now-week-1-2026-27-season/",
-      "source": "SnowBrains",
-      "published": "2026-12-03T23:58:56.000Z"
-    },
-    {
-      "title": "Revelstoke, BC, Postpones December 5 Opening Day Due to Lack of Snow",
-      "url": "https://snowbrains.com/revelstoke-opening-day-postponed-december/",
-      "source": "SnowBrains",
-      "published": "2026-12-03T23:50:32.000Z"
-    },
-    {
       "title": "AI-Powered Cameras Are Coming to 10 Ski Resorts, Delivering Personalized Ski Videos Straight to Your Phone",
       "url": "https://unofficialnetworks.com/2026/12/03/ai-ski-cameras-snow-eye-10-resorts/",
       "source": "Unofficial Networks",
       "published": "2026-12-03T23:19:26.000Z"
-    },
-    {
-      "title": "Why Fewer Japanese People Are Skiing Than Ever, Even as Ski Tourism to Japan Hits All-Time Highs",
-      "url": "https://snowbrains.com/fewer-japanese-people-skiing/",
-      "source": "SnowBrains",
-      "published": "2026-12-03T22:15:59.000Z"
     },
     {
       "title": "“Poor Man’s Japan” How Mount Bohemia Can Save You A Trip Overseas For That Japow Experience",
@@ -111,12 +237,6 @@
       "published": "2026-12-03T21:33:39.000Z"
     },
     {
-      "title": "Snow Eye Expands to 10 Ski Resorts for the 2026-27 Winter Season",
-      "url": "https://snowbrains.com/ai-videos-coming-to-10-ski-resorts-for-the-2026-27-winter-season/",
-      "source": "SnowBrains",
-      "published": "2026-12-03T21:29:32.000Z"
-    },
-    {
       "title": "Jackson Hole Sets Opening Date for Iconic Aerial Tram, Lift Tickets Are Discounted",
       "url": "https://www.powder.com/news/jackson-hole-aerial-tram-opening-date",
       "source": "POWDER",
@@ -129,12 +249,6 @@
       "published": "2026-12-03T20:19:05.000Z"
     },
     {
-      "title": "Fresh Snow Cancels Thursday’s World Cup Men’s Downhill Race at Colorado’s Beaver Creek",
-      "url": "https://snowbrains.com/fresh-snow-cancels-thursdays-world-cup-mens-downhill-race-at-colorados-beaver-creek/",
-      "source": "SnowBrains",
-      "published": "2026-12-03T20:03:30.000Z"
-    },
-    {
       "title": "I Tested Freeride Champion Marcus Goguen’s Ski-Training App. Then a Physical Therapist Weighed In.",
       "url": "https://www.skimag.com/performance/fitness/adrenaline-performance-app-expert-review/",
       "source": "SKI Magazine",
@@ -145,72 +259,6 @@
       "url": "https://unofficialnetworks.com/2026/12/03/children-fire-airsoft-gun-ski-resort/",
       "source": "Unofficial Networks",
       "published": "2026-12-03T18:11:36.000Z"
-    },
-    {
-      "title": "8 American Ski Resorts Where You Can Ski Down a Volcano",
-      "url": "https://unofficialnetworks.com/2026/12/03/american-ski-resorts-ski-down-volcano/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T18:10:27.000Z"
-    },
-    {
-      "title": "Forget Senior Discounts, These 9 American Ski Resorts Offer Free Season Passes to Skiers 75 and Older",
-      "url": "https://unofficialnetworks.com/2026/12/03/free-season-pass-skiers-75-older-9-ski-resorts/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T17:30:17.000Z"
-    },
-    {
-      "title": "Quebec Ski Resort Has Mountain Full Of Debt",
-      "url": "https://unofficialnetworks.com/2026/12/03/mont-ste-marie-creditor-protection/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T17:24:00.000Z"
-    },
-    {
-      "title": "These Are the Ski Towns North American Skiers Love Most",
-      "url": "https://unofficialnetworks.com/2026/12/03/best-north-american-ski-towns/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T17:12:39.000Z"
-    },
-    {
-      "title": "Ski Critic Ranks the 10 Best New Ski Lifts Opening In North America This Winter",
-      "url": "https://unofficialnetworks.com/2026/12/03/new-ski-lifts-north-america/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T16:53:31.000Z"
-    },
-    {
-      "title": "Several Colorado Ski Resorts Receive 6+ Inches of Fresh Snow",
-      "url": "https://unofficialnetworks.com/2026/12/03/colrado-ski-resorts-6-inches-fresh-snow/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T16:26:07.000Z"
-    },
-    {
-      "title": "How Much of a Ski Day Do You Actually Spend Skiing?",
-      "url": "https://unofficialnetworks.com/2026/12/03/how-much-ski-day-actually-spend-skiing/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T16:22:42.000Z"
-    },
-    {
-      "title": "Landowner’s Lawsuit To Close Two Chairlifts At Park City Mountain Resort Drags On",
-      "url": "https://unofficialnetworks.com/2026/12/03/landowners-lawsuit-to-close-two-chairlifts-at-park-city-mountain-resort-drags-on/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T15:55:52.000Z"
-    },
-    {
-      "title": "Temperature Inversions Create Snowmaking Problems at West Virginia Ski Resort",
-      "url": "https://unofficialnetworks.com/2026/12/03/snowshoe-mountain-delays-opening-day/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T15:52:33.000Z"
-    },
-    {
-      "title": "Famous French Ski Resort Aprés Bar Hit With 10,000 Euro Fine for Refusing to Serve Free Drinking Water",
-      "url": "https://unofficialnetworks.com/2026/12/03/la-folie-douce-meribel-fined-free-drinking-water/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T15:37:01.000Z"
-    },
-    {
-      "title": "Winter Storm Watch Issued for Utah’s Ski Country With More Than 20 Inches of Snow Possible",
-      "url": "https://unofficialnetworks.com/2026/12/03/utah-winter-storm-watch-cottonwood-canyons-20-inches/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T14:37:56.000Z"
     },
     {
       "title": "Mikaela Shiffrin, Breezy Johnson, and a Stacked U.S. Team Head to Beaver Creek",
@@ -279,30 +327,6 @@
       "published": "2026-12-02T13:27:00.000Z"
     },
     {
-      "title": "Klaus Obermeyer Celebrates 107th Birthday With Donations to Nonprofit",
-      "url": "https://www.powder.com/news/klaus-obermeyer-107th-birthday-donations",
-      "source": "POWDER",
-      "published": "2026-12-02T11:25:00.000Z"
-    },
-    {
-      "title": "Free Avalanche Forecast App Gets Major Update With Favorites and Expanded Weather Info",
-      "url": "https://www.powder.com/news/free-avalanche-forecast-app-major-update",
-      "source": "POWDER",
-      "published": "2026-12-01T19:12:42.000Z"
-    },
-    {
-      "title": "The 2026 Ikon and Epic Ski Pass Deadlines Are Almost Here, This Is When You Need To Buy",
-      "url": "https://www.powder.com/news/2026-ikon-epic-pass-deadlines",
-      "source": "POWDER",
-      "published": "2026-12-01T18:38:27.000Z"
-    },
-    {
-      "title": "Quiksilver's \"King of the Groms\" Competition Will Find Skiing's Next Superstar, and Give Them $10k",
-      "url": "https://www.powder.com/news/quiksilver-king-of-the-groms-2026-skiing-snowboarding",
-      "source": "POWDER",
-      "published": "2026-12-01T18:03:12.000Z"
-    },
-    {
       "title": "The Ultimate Kit for the Whole Ski Season",
       "url": "https://www.skimag.com/gear/ski-apparel/the-ultimate-kit-for-the-whole-ski-season/",
       "source": "SKI Magazine",
@@ -313,12 +337,6 @@
       "url": "https://www.stormskiing.com/p/reimagining-midwest-skiing-as-caberfae",
       "source": "Storm Skiing Journal",
       "published": "2026-12-01T15:50:29.000Z"
-    },
-    {
-      "title": "Fresh Snow Is Falling, but Stevens Pass Delays Opening Day",
-      "url": "https://www.powder.com/news/stevens-pass-opening-day-delayed",
-      "source": "POWDER",
-      "published": "2026-12-01T15:16:07.000Z"
     },
     {
       "title": "The 5 Best Avalanche Transceivers of 2027",
@@ -349,24 +367,6 @@
       "url": "https://www.skimag.com/ski-resort-life/the-case-for-visiting-solitude-utah/",
       "source": "SKI Magazine",
       "published": "2026-11-30T14:00:57.000Z"
-    },
-    {
-      "title": "The Best Ski Brands of 2027, Scored by Test Results",
-      "url": "https://www.skimag.com/gear/ski-reviews/best-ski-brands-test-scores/",
-      "source": "SKI Magazine",
-      "published": "2026-11-30T13:00:03.000Z"
-    },
-    {
-      "title": "Assessing Snow Triple Play’s 2026-27 Roster Additions",
-      "url": "https://www.stormskiing.com/p/assessing-snow-triple-plays-2026",
-      "source": "Storm Skiing Journal",
-      "published": "2026-11-29T14:08:51.000Z"
-    },
-    {
-      "title": "These Ski Resorts Let You Ski for Free on the Day You Arrive",
-      "url": "https://www.skimag.com/ski-resort-life/ski-free-travel-hacks/",
-      "source": "SKI Magazine",
-      "published": "2026-11-27T16:00:05.000Z"
     }
   ]
 }

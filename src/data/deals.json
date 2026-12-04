@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2026-12-04T12:00:45.950Z",
-  "totalDeals": 55,
+  "lastScanned": "2026-12-04T20:52:25.795Z",
+  "totalDeals": 57,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 159,
+    "slickdeals": 158,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Odoland OTG Anti Fog Magnetic Ski Goggles Set for Men & Women w/ 2 Interchangeable Toric Lens $21.99 AC w/ FREE Shipping",
+      "url": "https://slickdeals.net/f/20475162-odoland-otg-anti-fog-magnetic-ski-goggles-set-for-men-women-w-2-interchangeable-toric-lens-21-99-ac-w-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "goggles",
+      "posted": "2026-12-04T15:47:52.000Z"
+    },
+    {
+      "title": "Roxy Women's Jetty 3-in-1 Ski Jacket (Sea, Large) $96.50 w/ Coupon",
+      "url": "https://slickdeals.net/f/20474718-roxy-women-s-jetty-3-in-1-ski-jacket-sea-large-96-50-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "jackets",
+      "posted": "2026-12-04T14:26:14.000Z"
+    },
     {
       "title": "Women's Heated Vest with 16000mAh Battery Pack Included Electric Vests | 15 Heating Zones,3 Heat Levels, Machine Washable, Lightweight, for Winter Hiking Cycling & Skiing $47.99",
       "url": "https://slickdeals.net/f/20470929-women-s-heated-vest-with-16000mah-battery-pack-included-electric-vests-15-heating-zones-3-heat-levels-machine-washable-lightweight-for-winter-hiking-cycling-skiing-47-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -357,7 +373,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -366,7 +382,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -375,7 +391,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -384,7 +400,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -393,7 +409,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -402,7 +418,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -411,7 +427,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -420,7 +436,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -429,7 +445,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -438,7 +454,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -447,7 +463,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     },
     {
@@ -456,7 +472,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-04T12:00:45.947Z",
+      "posted": "2026-12-04T20:52:25.792Z",
       "isAmazonSearch": true
     }
   ]
