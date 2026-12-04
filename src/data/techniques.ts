@@ -56,7 +56,7 @@ export const techniques: Technique[] = [
     description:
       "The foundation of learning to ski — pushing your tails out into a pizza shape to create drag, then steering with weight shifts to turn left and right.",
     promise:
-      "You'll have your first reliable way to steer and slow down, giving you the confidence to safely navigate any beginner slope.",
+      "You can develop a dependable way to steer and slow down on suitable gentle terrain while staying within your ability to control speed and stop.",
     timestamps: [
       { time: "0:30", label: "The pizza position", detail: "Tips together, tails apart — stand in this wedge shape on flat ground first" },
       { time: "1:15", label: "Steering by weighting", detail: "Press on right foot to turn left, press on left foot to turn right" },
@@ -76,7 +76,7 @@ export const techniques: Technique[] = [
     drills: [
       "Straight run and stop: point straight downhill, build a little speed, then use a full wedge to stop — repeat until stopping feels automatic",
       "Linked turn count: connect turns down the slope and count how many you can chain together — aim for 10 clean ones in a row",
-      "Traverse and turn: ski diagonally across the full width of the run before each turn — it slows you down and lets you focus on steering",
+      "Traverse and turn: after checking traffic, use a clear turning corridor on suitable gentle terrain rather than automatically crossing the full run",
     ],
     prerequisites: [],
     nextSteps: ["hockey-stop", "speed-control"],
@@ -839,7 +839,7 @@ export const techniques: Technique[] = [
     description:
       "Using the pizza wedge shape to create friction and slow to a complete stop — the first braking technique every new skier needs.",
     promise:
-      "You'll have a reliable, always-available emergency brake from day one, letting you ski with confidence instead of fear.",
+      "You can develop a dependable low-speed wedge stop on suitable gentle terrain, but you should not rely on it to stop from every speed or on every surface.",
     timestamps: [
       { time: "0:20", label: "The wedge shape", detail: "Push your heels out and tips together to form the classic pizza triangle" },
       { time: "1:05", label: "Applying pressure", detail: "Press outward on both heels equally to increase friction and slow down" },
@@ -1918,48 +1918,43 @@ export const techniques: Technique[] = [
     rating: "green",
     terrain: ["Groomed"],
     description:
-      "A single turn from a straight run into a stop across the slope — shaped like the letter J — the foundational movement for understanding how a ski actually turns.",
+      "A single rounded turn from a short, slow glide toward a stop across the slope, using gentle ski guidance and a wedge backup on suitable beginner terrain.",
     promise:
-      "You will feel for the first time how tipping and weighting a ski creates a turn without any twisting or pushing — the aha moment for beginner skiers.",
-    timestamps: [
-      { time: "0:25", label: "Start from a straight run", detail: "Point downhill and build a small amount of speed — you need momentum for the ski to arc" },
-      { time: "1:10", label: "Tip the ski to initiate", detail: "Roll your ankle inward — the ski will start to curve on its own with no steering input" },
-      { time: "2:20", label: "Follow the arc to a stop", detail: "Let the ski complete the J shape and bring you across the fall line until you slow to a halt" },
-      { time: "3:30", label: "Both directions equally", detail: "Practice your J-turn to the left and right equally — most beginners prefer one side" },
-    ],
+      "You can explore how gentle leg steering, progressive edging, and outside-ski support work together to shape a controlled turn.",
+    timestamps: [],
     feels: [
-      "The ski pulling you around the curve without you muscling it — almost magical the first time",
-      "Weight pressing down through the outside ski as the arc tightens near the end",
+      "Both skis following your planned curve with gentle leg guidance rather than forceful twisting",
+      "Support building through the outside ski while you stay centered over your feet",
       "A gentle, progressive curve rather than a sudden change of direction",
     ],
     mistakes: [
-      { mistake: "Twisting the feet to make the turn happen", fix: "Just tip the ankle — rotation fights the ski's natural arc and causes skidding instead" },
-      { mistake: "Not enough speed to initiate", fix: "You need a small amount of momentum — too slow and the ski cannot bend into its arc" },
-      { mistake: "Looking down at the ski tips", fix: "Eyes forward down the slope — where you look is where you go" },
+      { mistake: "Forcing the turn with a sudden twist", fix: "Gently guide both skis with your legs and allow progressive tipping — a controlled skid is normal, and you don't need a carved arc" },
+      { mistake: "Adding speed when the turn does not develop", fix: "Use your practiced wedge stop, shorten the next attempt on very gentle terrain with a clear runout, and ask an instructor for help rather than accelerating" },
+      { mistake: "Looking down at the ski tips", fix: "Look along your planned turn toward your stopping area, keep checking traffic, and guide the skis with your legs rather than relying on your gaze to turn them" },
     ],
     drills: [
-      "Tip-and-follow: start moving and tip your ski without thinking about where you go — trust the arc and see where the ski takes you",
-      "J-left, J-right alternation: do a J-turn to the left, traverse back, J-turn to the right — builds equal familiarity with both directions",
-      "Compare to wedge: ski a J-turn then immediately a wedge turn — feel the difference between passive geometry and active steering",
+      "Planned-path turn: after demonstrating a wedge stop on the same very gentle slope, choose a clear corridor and nearly flat runout, make a brief slow glide, and guide both skis toward your stopping place — use your wedge promptly if you are not slowing",
+      "J-left, J-right alternation: complete one turn to a stop, check uphill and across your path, and reset for the other direction only when there is a clear, safe route",
+      "Compare versions with an instructor: try a small-wedge J-turn and a parallel version only when your control is ready, stopping completely and checking traffic between attempts",
     ],
     prerequisites: ["athletic-stance", "snowplow-stop"],
-    nextSteps: ["wedge-turns", "wedge-christie"],
+    nextSteps: ["wedge-turns"],
     youtubeVideos: [
       {
         videoId: "PwQYLuERrKw",
-        channel: "Stomp It Tutorials",
-        channelUrl: "https://www.youtube.com/@StompItTutorials",
-        title: "How to Turn on Skis Beginners",
+        channel: "SkiCoachingOnline",
+        channelUrl: "https://www.youtube.com/@skicoachingonline",
+        title: "Skiing Basics: How to turn on skis for beginners  #skiingtips",
         isPrimary: true,
-        teachingStyle: "Beginner-friendly with clear step-by-step cues",
+        teachingStyle: "Supplemental beginner turning resource; coverage of this J-turn progression has not been verified",
       },
       {
         videoId: "T1BsQPFdt7w",
-        channel: "Snowboard Addiction",
-        channelUrl: "https://www.youtube.com/@snowboardaddiction",
-        title: "Beginners Lesson 3.0 Snowplow Wedge Turns",
+        channel: "Dropinsnow",
+        channelUrl: "https://www.youtube.com/@dropinsnow",
+        title: "SKIING FOR BEGINNERS, LESSON 3.0 - Snowplow, wedge or snowplough turns",
         isPrimary: false,
-        teachingStyle: "High-energy, beginner-friendly breakdown",
+        teachingStyle: "Supplemental wedge-turn resource; coverage of this J-turn progression has not been verified",
       },
     ],
   },

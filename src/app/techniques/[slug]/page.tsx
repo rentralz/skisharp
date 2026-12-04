@@ -33,6 +33,8 @@ function getRelatedTechniques(current: typeof techniques[number], prevSlug: stri
     nextSlug,
     ...current.prerequisites,
     ...current.nextSteps,
+    // Keep the removed beginner recommendation out of derived cards too.
+    ...(current.slug === "j-turn" ? ["wedge-christie"] : []),
   ]);
 
   const scored = techniques

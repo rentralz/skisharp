@@ -12,6 +12,7 @@ import gettingUp from "./getting-up";
 import herringbone from "./herringbone";
 import hockeyStop from "./hockey-stop";
 import iceTechnique from "./ice-technique";
+import jTurn from "./j-turn";
 import kickTurn from "./kick-turn";
 import linkedTurns from "./linked-turns";
 import mogulAbsorption from "./mogul-absorption";
@@ -56,6 +57,7 @@ const GUIDES: TechniqueGuide[] = [
   herringbone,
   hockeyStop,
   iceTechnique,
+  jTurn,
   kickTurn,
   linkedTurns,
   mogulAbsorption,

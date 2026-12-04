@@ -37,7 +37,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] pizza-to-french-fries: 2026-11-30
 - [x] traverse-technique: 2026-12-02
 - [x] skating-on-skis: 2026-12-03
-- [ ] j-turn
+- [x] j-turn: 2026-12-04
 - [ ] balance-drills
 - [ ] snowplow-to-parallel
 - [ ] cat-track-skiing
