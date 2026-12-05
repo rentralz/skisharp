@@ -1,6 +1,7 @@
 import { getTechniqueBySlug } from "@/data/techniques";
 import type { TechniqueGuide } from "./types";
 import athleticStance from "./athletic-stance";
+import balanceDrills from "./balance-drills";
 import carvedTurns from "./carved-turns";
 import chairliftBasics from "./chairlift-basics";
 import chairliftUnloading from "./chairlift-unloading";
@@ -46,6 +47,7 @@ import wedgeTurns from "./wedge-turns";
 
 const GUIDES: TechniqueGuide[] = [
   athleticStance,
+  balanceDrills,
   carvedTurns,
   chairliftBasics,
   chairliftUnloading,

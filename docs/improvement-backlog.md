@@ -38,7 +38,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] traverse-technique: 2026-12-02
 - [x] skating-on-skis: 2026-12-03
 - [x] j-turn: 2026-12-04
-- [ ] balance-drills
+- [x] balance-drills: 2026-12-05
 - [ ] snowplow-to-parallel
 - [ ] cat-track-skiing
 - [ ] wedge-christie

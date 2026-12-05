@@ -35,6 +35,7 @@ function getRelatedTechniques(current: typeof techniques[number], prevSlug: stri
     ...current.nextSteps,
     // Keep the removed beginner recommendation out of derived cards too.
     ...(current.slug === "j-turn" ? ["wedge-christie"] : []),
+    ...(current.slug === "balance-drills" ? ["edge-control-basics"] : []),
   ]);
 
   const scored = techniques
@@ -114,7 +115,11 @@ export default async function TechniqueDetailPage({
   );
   const currentIndex = disciplineTechniques.findIndex((entry) => entry.slug === slug);
   const prev = currentIndex > 0 ? disciplineTechniques[currentIndex - 1] : null;
-  const next = currentIndex < disciplineTechniques.length - 1 ? disciplineTechniques[currentIndex + 1] : null;
+  // This beginner page should not send wedge-turn skiers directly to a lesson
+  // that requires parallel turns, including through the sequential navigation.
+  const next = slug === "balance-drills"
+    ? getTechniqueBySlug("hockey-stop")
+    : currentIndex < disciplineTechniques.length - 1 ? disciplineTechniques[currentIndex + 1] : null;
 
   const related = getRelatedTechniques(technique, prev?.slug ?? null, next?.slug ?? null);
   const primaryVideo = technique.youtubeVideos[0];
