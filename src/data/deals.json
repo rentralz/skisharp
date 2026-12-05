@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2026-12-05T12:00:43.567Z",
-  "totalDeals": 57,
+  "lastScanned": "2026-12-05T20:31:10.125Z",
+  "totalDeals": 58,
   "sourceStats": {
     "reddit": 0,
     "slickdeals": 157,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "JOYPICKS Men's & Women's Windproof Fleece-Lined Balaclava Ski Mask (Various Colors) $6.99 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20482023-joypicks-men-s-women-s-windproof-fleece-lined-balaclava-ski-mask-various-colors-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "accessories",
+      "posted": "2026-12-05T18:00:37.000Z"
+    },
+    {
+      "title": "AOPREL Kids Balaclava Ski Mask, Modal Wool Blend Face Mask for Boys Girls | Soft Windproof Fleece Full Face Cover $7.41",
+      "url": "https://slickdeals.net/f/20481798-aoprel-kids-balaclava-ski-mask-modal-wool-blend-face-mask-for-boys-girls-soft-windproof-fleece-full-face-cover-7-41?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "accessories",
+      "posted": "2026-12-05T17:10:31.000Z"
+    },
     {
       "title": "GXCROR Windproof Fleece Lined Hooded Balaclava (various colors) $10 @ Amazon",
       "url": "https://slickdeals.net/f/20475942-gxcror-windproof-fleece-lined-hooded-balaclava-various-colors-10-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -150,14 +166,6 @@
       "sourceIcon": "💰",
       "category": "accessories",
       "posted": "2026-11-28T11:57:12.000Z"
-    },
-    {
-      "title": "Carhartt Men's Force Midweight Micro-Grid Base Layer Pant (Various Sizes) $27.87 w/ Coupon",
-      "url": "https://slickdeals.net/f/20423292-carhartt-men-s-force-midweight-micro-grid-base-layer-pant-various-sizes-27-87-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "pants",
-      "posted": "2026-11-28T01:18:38.000Z"
     },
     {
       "title": "[Prime] GXCROR Men's or Women's Polar Fleece Ski Mask Balaclava (Black) $3.79 + Free Shipping",
@@ -373,7 +381,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -382,7 +390,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -391,7 +399,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -400,7 +408,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -409,7 +417,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -418,7 +426,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -427,7 +435,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -436,7 +444,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -445,7 +453,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -454,7 +462,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -463,7 +471,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     },
     {
@@ -472,7 +480,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-05T12:00:43.565Z",
+      "posted": "2026-12-05T20:31:10.123Z",
       "isAmazonSearch": true
     }
   ]

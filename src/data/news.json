@@ -1,13 +1,73 @@
 {
-  "lastScanned": "2026-12-05T12:00:44.297Z",
+  "lastScanned": "2026-12-05T20:31:10.880Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
     "SnowBrains": 15,
     "Unofficial Networks": 15,
-    "Storm Skiing Journal": 9
+    "Storm Skiing Journal": 11
   },
   "items": [
+    {
+      "title": "Ikon, Indy Drive U.S. Ski Pass Expansion Across Asia",
+      "url": "https://www.stormskiing.com/p/ikon-indy-drive-us-ski-pass-expansion",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-05T19:01:03.000Z"
+    },
+    {
+      "title": "Colorado College Acquires Defunct Ski Area to Train the Next Generation of Chairlift Mechanics",
+      "url": "https://unofficialnetworks.com/2026/12/05/colorado-mountain-college-dutch-henry-hill-ski-area-lift-mechanics/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-05T18:03:52.000Z"
+    },
+    {
+      "title": "Indy’s Tyrol Network Grows to 19 as U.S. Ski Passes Race to Claim Austria",
+      "url": "https://www.stormskiing.com/p/indys-tyrol-network-grows-to-19-as",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-05T16:54:24.000Z"
+    },
+    {
+      "title": "Where America’s Top Meteorologists Are Chasing Snow This El Niño Winter",
+      "url": "https://www.skimag.com/news/where-top-meteorologists-are-skiing-el-nino-winter/",
+      "source": "SKI Magazine",
+      "published": "2026-12-05T16:00:00.000Z"
+    },
+    {
+      "title": "Mount Bohemia, MI, $99 Season Pass Sale Ends at Midnight Tonight",
+      "url": "https://snowbrains.com/mount-bohemia-season-pass-sale-ends-tonight/",
+      "source": "SnowBrains",
+      "published": "2026-12-05T15:38:05.000Z"
+    },
+    {
+      "title": "Monarch Mountain, CO, Opens Steep New Terrain on Pano Ridge as Snowpack Hits 136% of Average",
+      "url": "https://snowbrains.com/monarch-new-terrain/",
+      "source": "SnowBrains",
+      "published": "2026-12-05T15:10:13.000Z"
+    },
+    {
+      "title": "Chile’s Valle Nevado Concludes Longest Ski Season in Its History",
+      "url": "https://snowbrains.com/chiles-valle-nevado-concludes-longest-ski-season-in-its-history/",
+      "source": "SnowBrains",
+      "published": "2026-12-05T14:56:16.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Pacific Northwest Storms Bring Up to 44 Inches to Whistler",
+      "url": "https://snowbrains.com/snowbrains-forecast-pacific-northwest-storms-bring-up-to-44-inches-to-whistler/",
+      "source": "SnowBrains",
+      "published": "2026-12-05T14:03:33.000Z"
+    },
+    {
+      "title": "How To Properly Layer For A Day Of Skiing",
+      "url": "https://unofficialnetworks.com/2026/12/05/how-to-properly-layer-for-a-day-of-skiing/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-05T13:03:00.000Z"
+    },
+    {
+      "title": "America’s Longest Continuous Ski Run, Top to Bottom Without Stopping",
+      "url": "https://unofficialnetworks.com/longest-continuous-ski-run-in-america/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-05T13:00:00.000Z"
+    },
     {
       "title": "Mount Bohemia’s $99 Season Pass Gets You Access to 45 Ski Areas Across Four Countries",
       "url": "https://unofficialnetworks.com/2026/12/05/mount-bohemia-season-pass-partner-ski-areas/",
@@ -183,12 +243,6 @@
       "published": "2026-12-04T17:38:18.000Z"
     },
     {
-      "title": "J. Crew and U.S. Ski & Snowboard Unveil Second Après-Ski Collection",
-      "url": "https://snowbrains.com/j-crew-and-u-s-ski-snowboard-unveil-second-apres-ski-collection/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T17:00:34.000Z"
-    },
-    {
       "title": "The 5 Best Resorts To Ski This Weekend: December 5-6, 2026",
       "url": "https://www.powder.com/news/the-5-best-resorts-to-ski-december-5-6-2026",
       "source": "POWDER",
@@ -207,22 +261,10 @@
       "published": "2026-12-04T16:04:53.000Z"
     },
     {
-      "title": "Kyrgyzstan Opens First Phase of $1.3 Billion Ala-Too Resort",
-      "url": "https://snowbrains.com/kyrgyzstan-opens-first-phase-of-1-3-billion-ala-too-resort/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T15:50:18.000Z"
-    },
-    {
       "title": "Cow Steals The Show During Alpine Ski Training In Italy",
       "url": "https://unofficialnetworks.com/2026/12/04/cow-on-ski-trail-italy/",
       "source": "Unofficial Networks",
       "published": "2026-12-04T15:47:00.000Z"
-    },
-    {
-      "title": "Thanks To 2 Feet of Snow and More on the Way, Utah’s Powder Mountain Opens Today for Passholders",
-      "url": "https://snowbrains.com/thanks-to-2-feet-of-snow-and-more-on-the-way-utahs-powder-mountain-opens-today-for-passholders/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T15:38:55.000Z"
     },
     {
       "title": "Canada Ski Resort Debuts New Beginner Area For Opening Weekend",
@@ -249,34 +291,10 @@
       "published": "2026-12-04T14:00:00.000Z"
     },
     {
-      "title": "California Has the Terrain, Utah Has the Powder: Where to Find the Best Skiing in North America This Weekend",
-      "url": "https://unofficialnetworks.com/2026/12/04/best-skiing-this-weekend-utah-california-colorado/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T13:46:12.000Z"
-    },
-    {
-      "title": "German Skier Gets a Suspended Sentence for a Fatal High-Speed Collision in Austria’s Zillertal Arena",
-      "url": "https://snowbrains.com/fatal-ski-collision-zillertal-arena-suspended-sentence/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T13:19:28.000Z"
-    },
-    {
-      "title": "Canada’s Scariest Ski Run Will Not Let You Through the Gate Without a Partner",
-      "url": "https://unofficialnetworks.com/canadas-scariest-ski-run-delirium-dive/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T13:00:00.000Z"
-    },
-    {
       "title": "Storm News 12/3/2026: Loon GM Norton on Expansion, Traffic, & Boyne’s Relentless Growth",
       "url": "https://www.stormskiing.com/p/storm-news-1232026-loon-gm-norton",
       "source": "Storm Skiing Journal",
       "published": "2026-12-04T02:45:33.000Z"
-    },
-    {
-      "title": "AI-Powered Cameras Are Coming to 10 Ski Resorts, Delivering Personalized Ski Videos Straight to Your Phone",
-      "url": "https://unofficialnetworks.com/2026/12/03/ai-ski-cameras-snow-eye-10-resorts/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-03T23:19:26.000Z"
     },
     {
       "title": "Jackson Hole Sets Opening Date for Iconic Aerial Tram, Lift Tickets Are Discounted",
@@ -349,24 +367,6 @@
       "url": "https://www.powder.com/news/winter-26-27-forecast-map",
       "source": "POWDER",
       "published": "2026-12-02T15:11:21.000Z"
-    },
-    {
-      "title": "The Ultimate Kit for the Whole Ski Season",
-      "url": "https://www.skimag.com/gear/ski-apparel/the-ultimate-kit-for-the-whole-ski-season/",
-      "source": "SKI Magazine",
-      "published": "2026-12-01T16:03:52.000Z"
-    },
-    {
-      "title": "Reimagining Midwest Skiing as Caberfae, Little Switzerland Shift from Indy to Ikon",
-      "url": "https://www.stormskiing.com/p/reimagining-midwest-skiing-as-caberfae",
-      "source": "Storm Skiing Journal",
-      "published": "2026-12-01T15:50:29.000Z"
-    },
-    {
-      "title": "The 5 Best Avalanche Transceivers of 2027",
-      "url": "https://www.skimag.com/gear/backcountry-ski-gear/best-avalanche-transceivers/",
-      "source": "SKI Magazine",
-      "published": "2026-12-01T14:44:49.000Z"
     }
   ]
 }
