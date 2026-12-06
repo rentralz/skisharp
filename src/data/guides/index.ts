@@ -37,6 +37,7 @@ import snowboardSideSlipping from "./snowboard-side-slipping";
 import snowboardSpeedControl from "./snowboard-speed-control";
 import snowboardToesideTurns from "./snowboard-toeside-turns";
 import snowplowStop from "./snowplow-stop";
+import snowplowToParallel from "./snowplow-to-parallel";
 import speedControl from "./speed-control";
 import springCornSnow from "./spring-corn-snow";
 import steepTerrain from "./steep-terrain";
@@ -83,6 +84,7 @@ const GUIDES: TechniqueGuide[] = [
   snowboardSpeedControl,
   snowboardToesideTurns,
   snowplowStop,
+  snowplowToParallel,
   speedControl,
   springCornSnow,
   steepTerrain,
