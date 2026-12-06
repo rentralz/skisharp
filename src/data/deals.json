@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2026-12-05T20:31:10.125Z",
-  "totalDeals": 58,
+  "lastScanned": "2026-12-06T12:00:39.571Z",
+  "totalDeals": 56,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 157,
+    "slickdeals": 143,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "MoKo Kids Skiing Mittens (B-Rosy Pink) $5.59",
+      "url": "https://slickdeals.net/f/20486109-moko-kids-skiing-mittens-b-rosy-pink-5-59?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-12-06T11:00:36.000Z"
+    },
+    {
+      "title": "MoKo Kids Winter Ski Mittens (Rose red, S Size (Fits 4-5 years)) $6.99",
+      "url": "https://slickdeals.net/f/20485305-moko-kids-winter-ski-mittens-rose-red-s-size-fits-4-5-years-6-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-12-06T06:53:50.000Z"
+    },
     {
       "title": "JOYPICKS Men's & Women's Windproof Fleece-Lined Balaclava Ski Mask (Various Colors) $6.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20482023-joypicks-men-s-women-s-windproof-fleece-lined-balaclava-ski-mask-various-colors-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -46,14 +62,6 @@
       "sourceIcon": "💰",
       "category": "jackets",
       "posted": "2026-12-04T14:26:14.000Z"
-    },
-    {
-      "title": "Women's Heated Vest with 16000mAh Battery Pack Included Electric Vests | 15 Heating Zones,3 Heat Levels, Machine Washable, Lightweight, for Winter Hiking Cycling & Skiing $47.99",
-      "url": "https://slickdeals.net/f/20470929-women-s-heated-vest-with-16000mah-battery-pack-included-electric-vests-15-heating-zones-3-heat-levels-machine-washable-lightweight-for-winter-hiking-cycling-skiing-47-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "other",
-      "posted": "2026-12-04T01:06:21.000Z"
     },
     {
       "title": "65L Odoland Ski Boot Bag Backpack w/ Detachable 20L Boots Bag (Grey or Black) $26.39 + Free Shipping w/ Prime or on $35+",
@@ -264,28 +272,12 @@
       "posted": "2026-11-20T15:54:08.000Z"
     },
     {
-      "title": "Odoland Toric Ski Goggles, OTG Interchangeable Snow Goggles for Men Women $22.99",
-      "url": "https://slickdeals.net/f/20343993-odoland-toric-ski-goggles-otg-interchangeable-snow-goggles-for-men-women-22-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "goggles",
-      "posted": "2026-11-19T13:07:15.000Z"
-    },
-    {
       "title": "Tec-One Men's and Bib Men's Ski and Snowboard Jacket with Hood, Sizes M-4XL $17.25",
       "url": "https://slickdeals.net/f/20337033-tec-one-men-s-and-bib-men-s-ski-and-snowboard-jacket-with-hood-sizes-m-4xl-17-25?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
       "sourceIcon": "💰",
       "category": "jackets",
       "posted": "2026-11-19T01:09:53.000Z"
-    },
-    {
-      "title": "SMOHTIW Men's or Women's Waterproof Ski & Snowboard Gloves w/ Zippered Pocket (Various) $8.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20328474-smohtiw-men-s-or-women-s-waterproof-ski-snowboard-gloves-w-zippered-pocket-various-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-11-17T18:03:30.000Z"
     },
     {
       "title": "Ski/Snowboard Goggles with Push-Open Ventilation for Men, Women & Youth $39.99",
@@ -352,14 +344,6 @@
       "posted": "2026-11-12T18:50:14.000Z"
     },
     {
-      "title": "Kids Anti-fog Ski/Snow Goggles, $11.99 w/ code",
-      "url": "https://slickdeals.net/f/20298063-kids-anti-fog-ski-snow-goggles-11-99-w-code?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "goggles",
-      "posted": "2026-11-12T16:46:41.000Z"
-    },
-    {
       "title": "48\" 4-Tier Kaneodot Freestanding Ski Rack w/ Wheels $28.49 + free shipping",
       "url": "https://slickdeals.net/f/20292783-48-4-tier-kaneodot-freestanding-ski-rack-w-wheels-28-49-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -381,7 +365,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -390,7 +374,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -399,7 +383,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -408,7 +392,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -417,7 +401,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -426,7 +410,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -435,7 +419,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -444,7 +428,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -453,7 +437,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -462,7 +446,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -471,7 +455,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     },
     {
@@ -480,7 +464,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-05T20:31:10.123Z",
+      "posted": "2026-12-06T12:00:39.569Z",
       "isAmazonSearch": true
     }
   ]

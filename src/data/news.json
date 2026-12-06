@@ -1,13 +1,55 @@
 {
-  "lastScanned": "2026-12-05T20:31:10.880Z",
+  "lastScanned": "2026-12-06T12:00:40.064Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
     "SnowBrains": 15,
     "Unofficial Networks": 15,
-    "Storm Skiing Journal": 11
+    "Storm Skiing Journal": 13
   },
   "items": [
+    {
+      "title": "German Ski Tourer Dies in Avalanche on the Hinterberg Near Gargellen, Austria",
+      "url": "https://snowbrains.com/gargellen-avalanche-ski-tourer-killed-austria/",
+      "source": "SnowBrains",
+      "published": "2026-12-06T11:44:54.000Z"
+    },
+    {
+      "title": "Ikon Hits 48 European Ski Areas with Galtür, Kappl, See Joining Ischgl/Samnaun",
+      "url": "https://www.stormskiing.com/p/ikon-hits-48-european-ski-areas-with",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-06T11:39:01.000Z"
+    },
+    {
+      "title": "Watch: Skiers Throw Down in Thrilling Competition at Alta Ski Area",
+      "url": "https://www.powder.com/news/alta-ski-area-slvsh-game",
+      "source": "POWDER",
+      "published": "2026-12-06T11:18:00.000Z"
+    },
+    {
+      "title": "Deer Valley To Host Over a Dozen World-Class DJs at Its \"Luxury Après Yurt\" Chute Eleven",
+      "url": "https://www.powder.com/news/deer-valley-chute-eleven-music-lineup",
+      "source": "POWDER",
+      "published": "2026-12-06T10:45:00.000Z"
+    },
+    {
+      "title": "Lake Tahoe, CA, Backcountry Report: Caves, Crashes, Cold Mist, & Hooky Powder",
+      "url": "https://snowbrains.com/lake-tahoe-backcountry-report-dec-4-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-06T03:38:06.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Japan’s Midweek Storm Could Bring Up to 33 cm to Kiroro",
+      "url": "https://snowbrains.com/snowbrains-forecast-japans-midweek-storm-could-bring-up-to-33-cm-to-kiroro/",
+      "source": "SnowBrains",
+      "published": "2026-12-06T02:03:09.000Z"
+    },
+    {
+      "title": "Epic Pass Drops Consecutive-Days Requirement for Austria’s Alpin Card Resorts",
+      "url": "https://www.stormskiing.com/p/epic-pass-drops-consecutive-days",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-05T20:53:54.000Z"
+    },
     {
       "title": "Ikon, Indy Drive U.S. Ski Pass Expansion Across Asia",
       "url": "https://www.stormskiing.com/p/ikon-indy-drive-us-ski-pass-expansion",
@@ -213,28 +255,10 @@
       "published": "2026-12-04T18:05:26.000Z"
     },
     {
-      "title": "Final Week to Buy an Ikon Pass as Alaska Airlines and Starlink Join Peak Perks",
-      "url": "https://snowbrains.com/ikon-pass-peak-perks-december-10-2026-27/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T18:02:29.000Z"
-    },
-    {
       "title": "Skiers Reveal Their Most Expensive Mistakes on the Slopes",
       "url": "https://unofficialnetworks.com/2026/12/04/most-expensive-ski-mistakes/",
       "source": "Unofficial Networks",
       "published": "2026-12-04T18:02:05.000Z"
-    },
-    {
-      "title": "Palisades Tahoe, CA, Gets 8 Inches Overnight and Now Has the Most Open Terrain in the US",
-      "url": "https://snowbrains.com/palisades-tahoe-new-snow-8-inches-most-open-terrain/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T17:53:22.000Z"
-    },
-    {
-      "title": "Mt. Baldy, CA, Reopens for Skiing after Major Storm, but its Hiking Trails are Closed until May",
-      "url": "https://snowbrains.com/mt-baldy-reopens-skiing-hiking-trails-stay-closed/",
-      "source": "SnowBrains",
-      "published": "2026-12-04T17:48:38.000Z"
     },
     {
       "title": "Vail Expands Epic Pass Access to all 5 Zillertal Resorts in Austria",
@@ -343,30 +367,6 @@
       "url": "https://www.powder.com/news/valle-nevado-record-winter-closing-december",
       "source": "POWDER",
       "published": "2026-12-02T20:10:25.000Z"
-    },
-    {
-      "title": "Watch: Sammy Carlson Blows Minds (Again) With One of the Year's Best Ski Videos",
-      "url": "https://www.powder.com/news/sammy-carlson-chapter-three-watch",
-      "source": "POWDER",
-      "published": "2026-12-02T18:43:32.000Z"
-    },
-    {
-      "title": "Popular Colorado Resort Eyes New Ski Trails, Glades, and More",
-      "url": "https://www.powder.com/news/aspen-snowmass-eyes-ski-trails-glades",
-      "source": "POWDER",
-      "published": "2026-12-02T17:36:41.000Z"
-    },
-    {
-      "title": "Klaus Obermeyer Celebrates 107 Years Young Today—A Look Into His Legacy",
-      "url": "https://www.skimag.com/athletes/profiles/klaus-obermeyer-107-years-old/",
-      "source": "SKI Magazine",
-      "published": "2026-12-02T16:32:37.000Z"
-    },
-    {
-      "title": "New Winter Forecast Map Predicts Historic El Niño Snow and Bone-Chilling Temperatures",
-      "url": "https://www.powder.com/news/winter-26-27-forecast-map",
-      "source": "POWDER",
-      "published": "2026-12-02T15:11:21.000Z"
     }
   ]
 }
