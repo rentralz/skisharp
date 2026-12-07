@@ -40,7 +40,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] j-turn: 2026-12-04
 - [x] balance-drills: 2026-12-05
 - [x] snowplow-to-parallel: 2026-12-06
-- [ ] cat-track-skiing
+- [x] cat-track-skiing: 2026-12-07
 - [ ] wedge-christie
 - [ ] stem-christie
 - [ ] fall-line-awareness

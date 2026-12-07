@@ -3,6 +3,7 @@ import type { TechniqueGuide } from "./types";
 import athleticStance from "./athletic-stance";
 import balanceDrills from "./balance-drills";
 import carvedTurns from "./carved-turns";
+import catTrackSkiing from "./cat-track-skiing";
 import chairliftBasics from "./chairlift-basics";
 import chairliftUnloading from "./chairlift-unloading";
 import counterRotation from "./counter-rotation";
@@ -50,6 +51,7 @@ const GUIDES: TechniqueGuide[] = [
   athleticStance,
   balanceDrills,
   carvedTurns,
+  catTrackSkiing,
   chairliftBasics,
   chairliftUnloading,
   counterRotation,

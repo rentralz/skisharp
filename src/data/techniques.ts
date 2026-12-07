@@ -176,7 +176,7 @@ export const techniques: Technique[] = [
       { mistake: "Picking lines that are too steep for current skills", fix: "Look one level easier and master it — green to blue is a big jump" },
     ],
     drills: [
-      "Constant-speed run: pick a speed target and use only turn shape to maintain it all the way down — no stopping allowed",
+      "Controlled-speed practice: on a suitable quiet groomed slope, use turn shape to maintain a manageable speed, while slowing or stopping whenever visibility, traffic, or control requires it",
       "Wide vs narrow turns: run the same slope with huge C-turns, then tighter turns — feel the direct relationship between shape and speed",
       "Count the seconds: time how long each turn takes — longer turns = lower speed, practice making each arc last 3+ seconds",
     ],
@@ -1158,11 +1158,11 @@ export const techniques: Technique[] = [
     description:
       "Descending the slope sideways by releasing your edge angle and letting both skis slide downhill in a controlled flat-ski drift.",
     promise:
-      "You'll gain a crucial escape tool for any slope that feels too steep — sideslipping gives you total speed control without committing to a full turn.",
+      "Learn sideslipping on suitable open terrain before considering it where space is restricted; it does not provide guaranteed control on every slope.",
     timestamps: [
       { time: "0:25", label: "The edge release concept", detail: "Flatten your skis slightly from the hill — they start to slide sideways" },
       { time: "1:10", label: "Controlling the slide rate", detail: "Tip the skis more uphill to slow the slide, flatten more to accelerate it" },
-      { time: "2:20", label: "Forward and backward sideslip", detail: "Shift weight toward your toe edge or heel edge to move diagonally" },
+      { time: "2:20", label: "Forward and backward sideslip", detail: "Practice small fore-aft pressure adjustments for forward and backward movement with an instructor, keeping your skis across the slope" },
       { time: "3:40", label: "Stopping from a sideslip", detail: "Increase edge angle sharply to dig in and arrest the slide completely" },
     ],
     feels: [
@@ -3280,46 +3280,41 @@ export const techniques: Technique[] = [
     description:
       "Navigating the narrow connecting trails between runs — managing momentum and position on tight paths where the usual skiing width is not available.",
     promise:
-      "Cat tracks will stop being stressful bottlenecks and start being comfortable transitions that connect your skiing day seamlessly.",
-    timestamps: [
-      { time: "0:25", label: "The cat track challenge", detail: "Narrow width, flat to slight grade, often icy and crowded — a completely different problem than open groomed runs" },
-      { time: "1:10", label: "Speed management on flats", detail: "Use skating or gentle poling to maintain momentum on flat sections — stopping is worse than moving slowly" },
-      { time: "2:20", label: "Managing downhill cat tracks", detail: "Keep speed controlled with small checking turns — wide turns are impossible, so use frequent small ones" },
-      { time: "3:30", label: "Awareness and positioning", detail: "Stay to the right, be visible around blind corners, give space to slower skiers ahead" },
-    ],
+      "You can make suitable cat tracks less stressful by controlling speed early and leaving space, but choose another route when conditions or available width exceed your skills.",
+    timestamps: [],
     feels: [
-      "Confined but manageable once you accept the narrowness — it's skiing, just with less room for error",
-      "The flat sections require active work to keep moving — momentum is precious on a cat track",
+      "A predictable line and a stopping margin matter more than squeezing through a track that exceeds your skills",
+      "On clear flats, preserve a controlled glide with gentle poling if needed, but slow or stop whenever traffic, visibility, or control requires it",
       "A gentle patience replaces the wide open focus of groomed runs — cat tracks reward efficiency, not power",
     ],
     mistakes: [
-      { mistake: "Going too fast and running out of room to turn on a narrow track", fix: "Enter cat tracks at 70% of your normal comfortable speed and control from there" },
-      { mistake: "Stopping in the middle of the track and blocking others", fix: "If you need to stop, get to the widest point and step as far to the side as possible" },
-      { mistake: "Pole-dragging that creates a wobble on confined paths", fix: "Hold poles tips-up and tight to your body on narrow sections — pole-catching on the bank is a common cause of falls" },
+      { mistake: "Going too fast and running out of room to turn on a narrow track", fix: "Slow before entering and proceed only at a speed that lets you stop within the visible clear space using movements that fit the track" },
+      { mistake: "Stopping in the middle of the track and blocking others", fix: "Plan to stop at a visible, safe wider spot that leaves room for traffic, stay clear of banks and drop-offs, and do not continue beyond your ability to stop safely" },
+      { mistake: "Dragging or swinging poles near people and banks", fix: "Keep your hands comfortably forward and your pole tips low, behind you, and clear of people and banks, without dragging or swinging them" },
     ],
     drills: [
-      "Narrow corridor drill: on an open groomed run, pick two imaginary parallel lines 3 meters apart and ski between them — simulates cat track width",
-      "Small turn practice: use gentle checking turns on any flat section to get comfortable with tiny radius direction changes",
-      "Skating practice: use cat track transitions as dedicated skating practice — flat sections are the perfect place to build skating confidence",
+      "Corridor drill: on a gentle, quiet groomed slope, imagine a corridor wide enough for familiar stops and turns, keeping real escape space around you",
+      "Speed-control practice: rehearse familiar stops and gentle speed adjustments on a wide, quiet slope before trying a suitable narrow connection; follow local positioning signs and slow before blind bends",
+      "Poling and skating practice: learn these separately on an open flat away from traffic, with enough clearance for your skis and poles",
     ],
     prerequisites: ["wedge-turns", "speed-control"],
     nextSteps: ["traverse-technique", "sideslipping"],
     youtubeVideos: [
       {
         videoId: "OaAkYoDGyjs",
-        channel: "Ski School App",
-        channelUrl: "https://www.youtube.com/@SkiSchoolApp",
-        title: "Skiing Narrow Trails Cat Tracks",
+        channel: "Jasonleftwrightleft",
+        channelUrl: "https://www.youtube.com/@jasonleftwrightleft",
+        title: "Skiing on narrow trails/cat tracks #learntoski #skilessons #ski #skilesson #skiingtips",
         isPrimary: true,
-        teachingStyle: "Practical narrow-terrain navigation with positioning and speed tips",
+        teachingStyle: "Teaching style not yet reviewed",
       },
       {
         videoId: "T1BsQPFdt7w",
-        channel: "Snowboard Addiction",
-        channelUrl: "https://www.youtube.com/@snowboardaddiction",
-        title: "Beginners Lesson 3.0 Snowplow Wedge Turns",
+        channel: "Dropinsnow",
+        channelUrl: "https://www.youtube.com/@dropinsnow",
+        title: "SKIING FOR BEGINNERS, LESSON 3.0 - Snowplow, wedge or snowplough turns",
         isPrimary: false,
-        teachingStyle: "High-energy, beginner-friendly breakdown",
+        teachingStyle: "Teaching style not yet reviewed",
       },
     ],
   },
