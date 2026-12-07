@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06T20:33:08.451Z",
+  "updated": "2026-12-07T12:00:48.827Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
-    "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "resorts": [
     {
@@ -35,27 +35,16 @@
       "region": "Colorado",
       "elevationM": 3005,
       "daily": [
-        0.4,
+        0,
         0,
         0
       ],
-      "next3": 0.4
+      "next3": 0
     },
     {
       "name": "Breckenridge",
       "region": "Colorado",
       "elevationM": 3291,
-      "daily": [
-        0.6,
-        0,
-        0
-      ],
-      "next3": 0.6
-    },
-    {
-      "name": "Jackson Hole",
-      "region": "Wyoming",
-      "elevationM": 2384,
       "daily": [
         0,
         0,
@@ -64,15 +53,26 @@
       "next3": 0
     },
     {
+      "name": "Jackson Hole",
+      "region": "Wyoming",
+      "elevationM": 2384,
+      "daily": [
+        0,
+        0.1,
+        0.7
+      ],
+      "next3": 0.7
+    },
+    {
       "name": "Big Sky",
       "region": "Montana",
       "elevationM": 2819,
       "daily": [
         0,
-        0,
-        0.1
+        0.1,
+        0.6
       ],
-      "next3": 0.1
+      "next3": 0.7
     },
     {
       "name": "Palisades Tahoe",
