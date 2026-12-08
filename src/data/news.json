@@ -1,13 +1,205 @@
 {
-  "lastScanned": "2026-12-07T12:00:48.682Z",
+  "lastScanned": "2026-12-08T02:01:40.241Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
     "SnowBrains": 15,
     "Unofficial Networks": 15,
-    "Storm Skiing Journal": 14
+    "Storm Skiing Journal": 13
   },
   "items": [
+    {
+      "title": "Monarch Mountain, CO, Report: Super Start to the Season",
+      "url": "https://snowbrains.com/monarch-mountain-co-report-super-start-to-the-season-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-08T01:33:04.000Z"
+    },
+    {
+      "title": "10 North American Ski Areas With the Most Snow So Far This Season",
+      "url": "https://unofficialnetworks.com/10-north-american-ski-areas-with-the-most-snow-so-far-this-season/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T23:33:50.000Z"
+    },
+    {
+      "title": "Colorado Skier Triggers Backcountry Avalanche, Stays On Feet & Skis To Safety",
+      "url": "https://unofficialnetworks.com/colorado-backcountry-avalanche-cinnamon-mountain/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T22:58:45.000Z"
+    },
+    {
+      "title": "Atlantic Canada Ski Resorts Announce New Partnership",
+      "url": "https://unofficialnetworks.com/poley-mountain-canada-acquired/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T22:02:16.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Europe’s Alpine Storm Could Bring Up to 74 cm to Wengen by Saturday",
+      "url": "https://snowbrains.com/snowbrains-forecast-europes-alpine-storm-could-bring-up-to-74-cm-to-wengen-by-saturday/",
+      "source": "SnowBrains",
+      "published": "2026-12-07T20:04:34.000Z"
+    },
+    {
+      "title": "The Proven Advantages of BOA Ski Boots",
+      "url": "https://www.skimag.com/gear/ski-boot-reviews/the-proven-advantages-of-boa-ski-boots/",
+      "source": "SKI Magazine",
+      "published": "2026-12-07T19:50:02.000Z"
+    },
+    {
+      "title": "Alterra Announces Ikon Pass Sales Are Better Than Expected This Season; CEO Outlines Goals",
+      "url": "https://snowbrains.com/alterra-announces-ikon-pass-sales-are-better-than-expected-this-season-ceo-outlines-goals/",
+      "source": "SnowBrains",
+      "published": "2026-12-07T19:48:46.000Z"
+    },
+    {
+      "title": "Backcountry Skier Caught in Avalanche in South Fork of Mineral Creek, CO",
+      "url": "https://snowbrains.com/a-backcountry-skier-was-caught-in-avalanche-in-south-fork-of-mineral-creek-co/",
+      "source": "SnowBrains",
+      "published": "2026-12-07T19:34:48.000Z"
+    },
+    {
+      "title": "The Killington World Cup Foundation Awards Over $250,000 in Grants",
+      "url": "https://snowbrains.com/the-killington-world-cup-foundation-awards-over-250000-in-grants/",
+      "source": "SnowBrains",
+      "published": "2026-12-07T19:29:17.000Z"
+    },
+    {
+      "title": "7 Things Skiers and Snowboarders Should Never Leave in Their Car During Winter",
+      "url": "https://snowbrains.com/things-skiers-should-not-leave-in-car-freezing-weather/",
+      "source": "SnowBrains",
+      "published": "2026-12-07T19:21:33.000Z"
+    },
+    {
+      "title": "Speedrider Valentin Delluc Takes Over Mammoth Mountain",
+      "url": "https://unofficialnetworks.com/speed-riding-takes-over-mammoth-mountain/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T19:19:17.000Z"
+    },
+    {
+      "title": "$15k of Avalanche Safety Equipment Stolen In Vancouver",
+      "url": "https://www.powder.com/news/15k-avalanche-safety-equipment-stolen-sar-vancouver",
+      "source": "POWDER",
+      "published": "2026-12-07T19:14:01.000Z"
+    },
+    {
+      "title": "Eileen Gu to Miss First FIS World Cup Halfpipe Event of the Season Due to Shoulder Injury",
+      "url": "https://www.powder.com/news/eileen-gu-to-miss-fis-halfpipe-shoulder-injury",
+      "source": "POWDER",
+      "published": "2026-12-07T19:12:08.000Z"
+    },
+    {
+      "title": "Lone Skier Survives Backcountry Avalanche Outside Alta and Brighton Ski Areas",
+      "url": "https://www.powder.com/news/lone-skier-survives-avalanche-outside-alta-brighton",
+      "source": "POWDER",
+      "published": "2026-12-07T19:10:11.000Z"
+    },
+    {
+      "title": "New Chairlift Opening Ahead of Schedule at Las Vegas Ski Area",
+      "url": "https://www.powder.com/news/lee-canyons-newest-ski-lift-ahead-schedule",
+      "source": "POWDER",
+      "published": "2026-12-07T19:09:11.000Z"
+    },
+    {
+      "title": "Innovative Adaptive Skis Could Help More People Get On the Slopes",
+      "url": "https://unofficialnetworks.com/adaptive-skis-help-people-get-on-slopes/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T18:51:50.000Z"
+    },
+    {
+      "title": "Skier Nearly Buried Alive in Utah Avalanche Manages to Call 911 From Beneath the Snow",
+      "url": "https://unofficialnetworks.com/sunset-peak-avalanche-utah-skier-calls-911/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T18:21:36.000Z"
+    },
+    {
+      "title": "When Is the Best Time to Ski? A Region-by-Region Guide to Peak Snow in North America",
+      "url": "https://snowbrains.com/best-time-to-ski-north-america-region-by-region/",
+      "source": "SnowBrains",
+      "published": "2026-12-07T18:13:33.000Z"
+    },
+    {
+      "title": "Skiers Celebrates Cannon Mountain’s Opening Day By Blasting A Cannon",
+      "url": "https://unofficialnetworks.com/cannon-mountain-cannon-blasting/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T18:01:28.000Z"
+    },
+    {
+      "title": "From Kegs to Dogs, Skiers Share the Most Ridiculous Things They’ve Seen on a Chairlift",
+      "url": "https://unofficialnetworks.com/ridiculous-things-on-ski-chairlifts/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T17:47:56.000Z"
+    },
+    {
+      "title": "The Most Googled Ski Resorts in the United States Might Surprise You",
+      "url": "https://www.powder.com/news/most-googled-ski-resorts",
+      "source": "POWDER",
+      "published": "2026-12-07T17:45:31.000Z"
+    },
+    {
+      "title": "A Magical Weekend of Skiing Just When I Needed it the Most",
+      "url": "https://www.powder.com/news/lake-tahoe-ski-conditions-report-december-2026",
+      "source": "POWDER",
+      "published": "2026-12-07T17:11:49.000Z"
+    },
+    {
+      "title": "Why Snow Gets Squeakier The Colder It Gets",
+      "url": "https://unofficialnetworks.com/why-snow-squeaks-when-cold/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T17:05:16.000Z"
+    },
+    {
+      "title": "A Look Inside Utah’s Controversial Plan to Build a Gondola to Alta and Snowbird",
+      "url": "https://unofficialnetworks.com/utah-gondola-plan-peakrankings/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T17:04:54.000Z"
+    },
+    {
+      "title": "Freestyle Training Park Coming to Abandoned Vermont Ski Area",
+      "url": "https://unofficialnetworks.com/timber-ridge-training-park/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T16:57:26.000Z"
+    },
+    {
+      "title": "This Utah Resort Now Has 3 Times More Snow Than This Time Last Year",
+      "url": "https://unofficialnetworks.com/brian-head-resort-snowfall-this-year/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T16:38:35.000Z"
+    },
+    {
+      "title": "“Prison-Grade Food” and Lifts As Slow As Grandpa: The 16 Sassiest Reader Comments From This Year’s Survey",
+      "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/funniest-reader-comments-2027/",
+      "source": "SKI Magazine",
+      "published": "2026-12-07T16:35:31.000Z"
+    },
+    {
+      "title": "Stiff Faction Skis, 3000-Lumen Headlamps, and Burly Gore-Tex: Gear Dispatch Dec. 7",
+      "url": "https://www.powder.com/gear/weekly-gear-dispatch-dec-7",
+      "source": "POWDER",
+      "published": "2026-12-07T15:53:36.000Z"
+    },
+    {
+      "title": "The Average American Skier Is Getting Older",
+      "url": "https://unofficialnetworks.com/average-american-skier-getting-older/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T15:42:49.000Z"
+    },
+    {
+      "title": "Beneath One of America’s Largest Ski Resorts Lies an Extraordinary 1,200 Mile Network of Abandoned Mining Tunnels",
+      "url": "https://unofficialnetworks.com/park-city-mining-tunnels/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T15:26:02.000Z"
+    },
+    {
+      "title": "Vancouver Police Search For $15,000 In Stolen Avalanche Equipment",
+      "url": "https://unofficialnetworks.com/vancouver-police-stolen-avalanche-equipment/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-07T15:12:35.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Pacific Northwest Storms Could Bring Up to 40 Inches to Whistler",
+      "url": "https://snowbrains.com/snowbrains-forecast-pacific-northwest-storms-could-bring-up-to-40-inches-to-whistler/",
+      "source": "SnowBrains",
+      "published": "2026-12-07T14:04:44.000Z"
+    },
     {
       "title": "Solo Skier Survives Avalanche Burial on Utah’s Sunset Peak",
       "url": "https://snowbrains.com/solo-skier-survives-avalanche-burial-on-utahs-sunset-peak/",
@@ -51,52 +243,10 @@
       "published": "2026-12-07T02:03:42.000Z"
     },
     {
-      "title": "Lake Tahoe, CA, Report: One 3,600 Vertical Foot Run Down the Most Alpine Region in Tahoe",
-      "url": "https://snowbrains.com/lake-tahoe-basin-report-dec-5-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-06T23:43:36.000Z"
-    },
-    {
-      "title": "Brian Head, UT, Reports Triple the Snow Depth of Last Year as 55 Trails Open",
-      "url": "https://snowbrains.com/brian-head-ut-reports-triple-the-snow-depth-of-last-year-as-55-trails-open/",
-      "source": "SnowBrains",
-      "published": "2026-12-06T23:19:58.000Z"
-    },
-    {
-      "title": "Where’s the Snow? North America’s 7-Day Powder Finder Forecast",
-      "url": "https://snowbrains.com/wheres-the-snow-north-americas-7-day-powder-finder-forecast-dec-6-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-06T21:46:23.000Z"
-    },
-    {
-      "title": "This Small Alaskan Ski Area Is Home to America’s Oldest Operating Chairlift",
-      "url": "https://unofficialnetworks.com/2026/12/06/mt-eyak-single-chairlift-alaska/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-06T18:30:50.000Z"
-    },
-    {
-      "title": "Montana Ski Area’s Chairlift Won’t Operate This Winter Due To Wildfire Damage",
-      "url": "https://unofficialnetworks.com/2026/12/06/maverick-mountain-2026-27-update/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-06T17:19:15.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: The Week Ahead in Western North America Brings the Most Snow to British Columbia and the Cascades",
-      "url": "https://snowbrains.com/snowbrains-forecast-the-week-ahead-in-western-north-america-brings-the-most-snow-to-british-columbia-and-the-cascades/",
-      "source": "SnowBrains",
-      "published": "2026-12-06T16:04:13.000Z"
-    },
-    {
       "title": "Examining Indy Pass in Germany; Slovenia; Carinthia & Vorarlberg, Austria",
       "url": "https://www.stormskiing.com/p/examining-indy-pass-in-germany-slovenia",
       "source": "Storm Skiing Journal",
       "published": "2026-12-06T14:57:53.000Z"
-    },
-    {
-      "title": "Two Backcountry Skiers Swept Away by Avalanche in Gargellen, Austria, Leaving One Dead",
-      "url": "https://snowbrains.com/gargellen-avalanche-ski-tourer-killed-austria/",
-      "source": "SnowBrains",
-      "published": "2026-12-06T11:44:54.000Z"
     },
     {
       "title": "Ikon Hits 48 European Ski Areas with Galtür, Kappl, See Joining Ischgl/Samnaun",
@@ -117,18 +267,6 @@
       "published": "2026-12-06T10:45:00.000Z"
     },
     {
-      "title": "Lake Tahoe, CA, Backcountry Report: Caves, Crashes, Cold Mist, & Hooky Powder",
-      "url": "https://snowbrains.com/lake-tahoe-backcountry-report-dec-4-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-06T03:38:06.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Japan’s Midweek Storm Could Bring Up to 33 cm to Kiroro",
-      "url": "https://snowbrains.com/snowbrains-forecast-japans-midweek-storm-could-bring-up-to-33-cm-to-kiroro/",
-      "source": "SnowBrains",
-      "published": "2026-12-06T02:03:09.000Z"
-    },
-    {
       "title": "Epic Pass Drops Consecutive-Days Requirement for Austria’s Alpin Card Resorts",
       "url": "https://www.stormskiing.com/p/epic-pass-drops-consecutive-days",
       "source": "Storm Skiing Journal",
@@ -139,12 +277,6 @@
       "url": "https://www.stormskiing.com/p/ikon-indy-drive-us-ski-pass-expansion",
       "source": "Storm Skiing Journal",
       "published": "2026-12-05T19:01:03.000Z"
-    },
-    {
-      "title": "Colorado College Acquires Defunct Ski Area to Train the Next Generation of Chairlift Mechanics",
-      "url": "https://unofficialnetworks.com/2026/12/05/colorado-mountain-college-dutch-henry-hill-ski-area-lift-mechanics/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-05T18:03:52.000Z"
     },
     {
       "title": "Indy’s Tyrol Network Grows to 19 as U.S. Ski Passes Race to Claim Austria",
@@ -159,30 +291,6 @@
       "published": "2026-12-05T16:00:00.000Z"
     },
     {
-      "title": "Mount Bohemia, MI, $99 Season Pass Sale Ends at Midnight Tonight",
-      "url": "https://snowbrains.com/mount-bohemia-season-pass-sale-ends-tonight/",
-      "source": "SnowBrains",
-      "published": "2026-12-05T15:38:05.000Z"
-    },
-    {
-      "title": "How To Properly Layer For A Day Of Skiing",
-      "url": "https://unofficialnetworks.com/2026/12/05/how-to-properly-layer-for-a-day-of-skiing/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-05T13:03:00.000Z"
-    },
-    {
-      "title": "America’s Longest Continuous Ski Run, Top to Bottom Without Stopping",
-      "url": "https://unofficialnetworks.com/longest-continuous-ski-run-in-america/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-05T13:00:00.000Z"
-    },
-    {
-      "title": "Mount Bohemia’s $99 Season Pass Gets You Access to 45 Ski Areas Across Four Countries",
-      "url": "https://unofficialnetworks.com/2026/12/05/mount-bohemia-season-pass-partner-ski-areas/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-05T11:48:00.000Z"
-    },
-    {
       "title": "An Accident Changed His Life, but Not His Love for Skiing",
       "url": "https://www.powder.com/skiers/skier-recovery-love-for-skiing",
       "source": "POWDER",
@@ -195,22 +303,10 @@
       "published": "2026-12-05T10:35:00.000Z"
     },
     {
-      "title": "Revived New Hampshire Ski Resort Details Improvements For 2026-27 Season",
-      "url": "https://unofficialnetworks.com/2026/12/04/tenney-mountain-2026-improvements/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T22:48:26.000Z"
-    },
-    {
       "title": "7 Stylish Bags Big Enough for Ski Gear",
       "url": "https://www.skimag.com/gear/travel-bags/stylish-ski-gear-bags/",
       "source": "SKI Magazine",
       "published": "2026-12-04T22:47:22.000Z"
-    },
-    {
-      "title": "3 Interesting Ways Ski Resorts Build Up Their Snowpack",
-      "url": "https://unofficialnetworks.com/2026/12/04/ski-resort-snowpack-strategies/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T22:43:19.000Z"
     },
     {
       "title": "If You Get the Chance to Ski First Tracks, Take It. Warren Miller Explains Why.",
@@ -237,46 +333,16 @@
       "published": "2026-12-04T20:35:03.000Z"
     },
     {
-      "title": "Aspen Replaces Two Historic Chairlifts With a Single High-Speed Quad Offering 2,656 Feet of Vertical",
-      "url": "https://unofficialnetworks.com/2026/12/04/aspen-mountain-nell-bell-chairlift/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T19:59:28.000Z"
-    },
-    {
-      "title": "Why Motionless UFO-Shaped Clouds Frequently Appear Above America’s Mountains",
-      "url": "https://unofficialnetworks.com/2026/12/04/lenticular-clouds-ufo-shaped-mountains/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T19:29:34.000Z"
-    },
-    {
-      "title": "This Vermont Ski Area Still Operating a Rope Tow Built With Model A Ford Parts",
-      "url": "https://unofficialnetworks.com/2026/12/04/northeast-slopes-vermont-rope-tow-model-a-ford/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T19:19:08.000Z"
-    },
-    {
       "title": "More Than a Foot of Snow Refreshes California Ski Resorts",
       "url": "https://www.powder.com/news/more-than-foot-snow-refreshes-california-ski-resorts",
       "source": "POWDER",
       "published": "2026-12-04T19:18:34.000Z"
     },
     {
-      "title": "J.Crew Launches Second Ski Collection With U.S. Ski & Snowboard",
-      "url": "https://unofficialnetworks.com/2026/12/04/jcrew-ski-collection-us-ski-snowboard/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T18:52:54.000Z"
-    },
-    {
       "title": "After Fire, Montana Ski Area To Reopen Next Winter, Build New Chairlift",
       "url": "https://www.powder.com/news/wildfire-affected-maverick-mountain-to-reopen-next-winter-with-a-new-chairlift",
       "source": "POWDER",
       "published": "2026-12-04T18:10:32.000Z"
-    },
-    {
-      "title": "Skiers Reveal Their Most Expensive Mistakes on the Slopes",
-      "url": "https://unofficialnetworks.com/2026/12/04/most-expensive-ski-mistakes/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T18:02:05.000Z"
     },
     {
       "title": "Vail Expands Epic Pass Access to all 5 Zillertal Resorts in Austria",
@@ -291,82 +357,16 @@
       "published": "2026-12-04T16:49:35.000Z"
     },
     {
-      "title": "Major Snowstorm Targets Western Ski Resorts With Feet of Snow Through Mid-December",
-      "url": "https://unofficialnetworks.com/2026/12/04/major-snowstorm-targets-western-ski-resorts-with-feet-of-snow-through-mid-december/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T16:28:36.000Z"
-    },
-    {
       "title": "Why the Kingdom of Breck Rules Winter",
       "url": "https://www.skimag.com/ski-resort-life/why-the-kingdom-of-breck-rules-winter/",
       "source": "SKI Magazine",
       "published": "2026-12-04T16:04:53.000Z"
     },
     {
-      "title": "Cow Steals The Show During Alpine Ski Training In Italy",
-      "url": "https://unofficialnetworks.com/2026/12/04/cow-on-ski-trail-italy/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-04T15:47:00.000Z"
-    },
-    {
       "title": "The Best Skis for Ice and Hardpack, According to SKI Test Scores",
       "url": "https://www.skimag.com/gear/ski-reviews/best-skis-for-ice/",
       "source": "SKI Magazine",
       "published": "2026-12-04T14:28:48.000Z"
-    },
-    {
-      "title": "J.Crew Goes Vintage With Charming Retro Skiwear Collection",
-      "url": "https://www.powder.com/gear/j-crew-goes-vintage-charming-retro-skiwear-collection",
-      "source": "POWDER",
-      "published": "2026-12-04T14:00:00.000Z"
-    },
-    {
-      "title": "Storm News 12/3/2026: Loon GM Norton on Expansion, Traffic, & Boyne’s Relentless Growth",
-      "url": "https://www.stormskiing.com/p/storm-news-1232026-loon-gm-norton",
-      "source": "Storm Skiing Journal",
-      "published": "2026-12-04T02:45:33.000Z"
-    },
-    {
-      "title": "Jackson Hole Sets Opening Date for Iconic Aerial Tram, Lift Tickets Are Discounted",
-      "url": "https://www.powder.com/news/jackson-hole-aerial-tram-opening-date",
-      "source": "POWDER",
-      "published": "2026-12-03T21:17:15.000Z"
-    },
-    {
-      "title": "Candide Thovex's New Video Proves He's Still The Best Skier In The World",
-      "url": "https://www.powder.com/news/candide-thovex-new-video-la-clusaz",
-      "source": "POWDER",
-      "published": "2026-12-03T20:19:05.000Z"
-    },
-    {
-      "title": "I Tested Freeride Champion Marcus Goguen’s Ski-Training App. Then a Physical Therapist Weighed In.",
-      "url": "https://www.skimag.com/performance/fitness/adrenaline-performance-app-expert-review/",
-      "source": "SKI Magazine",
-      "published": "2026-12-03T19:46:08.000Z"
-    },
-    {
-      "title": "Mikaela Shiffrin, Breezy Johnson, and a Stacked U.S. Team Head to Beaver Creek",
-      "url": "https://www.skimag.com/performance/competitions-and-events/racing/birds-of-prey-2026-who-to-watch/",
-      "source": "SKI Magazine",
-      "published": "2026-12-03T12:00:52.000Z"
-    },
-    {
-      "title": "We Can All Agree That Last Winter Sucked—Except In Banff, It Didn't",
-      "url": "https://www.powder.com/ski-resorts/meanwhile-up-north",
-      "source": "POWDER",
-      "published": "2026-12-03T11:38:00.000Z"
-    },
-    {
-      "title": "California Peak Closed for Months, Violators Face Fines and Imprisonment",
-      "url": "https://www.powder.com/news/mt-baldy-closed-months-fines-imprisonment",
-      "source": "POWDER",
-      "published": "2026-12-03T11:00:00.000Z"
-    },
-    {
-      "title": "Storm Skiing 12/2/2026: Snowbird Prez Fields on Lift Upgrades, LLC Gondola, & Search for NSAA’s Next Leader",
-      "url": "https://www.stormskiing.com/p/storm-skiing-1222026-snowbird-prez",
-      "source": "Storm Skiing Journal",
-      "published": "2026-12-03T01:47:59.000Z"
     }
   ]
 }
