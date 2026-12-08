@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:00:51.809Z",
+  "updated": "2026-12-08T23:34:54.423Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -47,32 +47,32 @@
       "elevationM": 3291,
       "daily": [
         0,
-        0.4,
+        0.2,
         0
       ],
-      "next3": 0.4
+      "next3": 0.2
     },
     {
       "name": "Jackson Hole",
       "region": "Wyoming",
       "elevationM": 2384,
       "daily": [
-        0.1,
-        0.3,
-        0
+        0.2,
+        0.6,
+        0.1
       ],
-      "next3": 0.3
+      "next3": 0.9
     },
     {
       "name": "Big Sky",
       "region": "Montana",
       "elevationM": 2819,
       "daily": [
-        0,
         0.2,
-        0.1
+        0,
+        0
       ],
-      "next3": 0.3
+      "next3": 0.2
     },
     {
       "name": "Palisades Tahoe",
