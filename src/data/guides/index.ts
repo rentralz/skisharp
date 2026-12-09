@@ -45,6 +45,7 @@ import steepTerrain from "./steep-terrain";
 import switchSkiing from "./switch-skiing";
 import traverseTechnique from "./traverse-technique";
 import treeSkiing from "./tree-skiing";
+import wedgeChristie from "./wedge-christie";
 import wedgeTurns from "./wedge-turns";
 
 const GUIDES: TechniqueGuide[] = [
@@ -93,6 +94,7 @@ const GUIDES: TechniqueGuide[] = [
   switchSkiing,
   traverseTechnique,
   treeSkiing,
+  wedgeChristie,
   wedgeTurns,
 ];
 
