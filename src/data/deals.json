@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-10T03:03:53.779Z",
-  "totalDeals": 55,
+  "lastScanned": "2026-12-10T12:00:48.927Z",
+  "totalDeals": 52,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 159,
+    "slickdeals": 150,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "NSSIW OTG Snowboard Snow Goggles with Anti Fog and UV Protection Over Glasses 2 Pack Starting at $23.99 AC",
+      "url": "https://slickdeals.net/f/20507916-nssiw-otg-snowboard-snow-goggles-with-anti-fog-and-uv-protection-over-glasses-2-pack-starting-at-23-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "goggles",
+      "posted": "2026-12-10T04:00:55.000Z"
+    },
     {
       "title": "Sireck Windproof Fleece Balaclava Ski Mask (Black) $8.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20500098-sireck-windproof-fleece-balaclava-ski-mask-black-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -168,14 +176,6 @@
       "posted": "2026-12-03T23:11:46.000Z"
     },
     {
-      "title": "SURGOAL 7.4V Rechargeable Heated Ski Mittens w/ 3 Heat Levels & Touchscreen Zones (Orange) $29.99 + Free Shipping w/ Prime or on $35+ $29.98",
-      "url": "https://slickdeals.net/f/20468787-surgoal-7-4v-rechargeable-heated-ski-mittens-w-3-heat-levels-touchscreen-zones-orange-29-99-free-shipping-w-prime-or-on-35-29-98?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-12-03T17:50:46.000Z"
-    },
-    {
       "title": "Ski/Snowboard Goggles with Push-Open Ventilation with Anti-fog UV400 Protection - $17.49 AC",
       "url": "https://slickdeals.net/f/20468067-ski-snowboard-goggles-with-push-open-ventilation-with-anti-fog-uv400-protection-17-49-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -224,28 +224,12 @@
       "posted": "2026-12-01T19:40:10.000Z"
     },
     {
-      "title": "Smartwool Women's Classic Thermal Merino Mock Neck Base Layer Top (2 Colors) $62.99",
-      "url": "https://slickdeals.net/f/20455986-smartwool-women-s-classic-thermal-merino-mock-neck-base-layer-top-2-colors-62-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "baselayers",
-      "posted": "2026-12-01T19:04:36.000Z"
-    },
-    {
       "title": "SKIWARRIOR Ski/Snowboard Goggles with Push-Open Ventilation - $24.99 AC",
       "url": "https://slickdeals.net/f/20427906-skiwarrior-ski-snowboard-goggles-with-push-open-ventilation-24-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
       "sourceIcon": "💰",
       "category": "goggles",
       "posted": "2026-11-28T15:19:41.000Z"
-    },
-    {
-      "title": "GXCROR Waterproof Ski Gloves for Men Women $7.49 - Winter Warm Touchscreen Gloves for Cold Weather, Windproof for Snowboarding, Cycling & Outdoor Work",
-      "url": "https://slickdeals.net/f/20426760-gxcror-waterproof-ski-gloves-for-men-women-7-49-winter-warm-touchscreen-gloves-for-cold-weather-windproof-for-snowboarding-cycling-outdoor-work?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-11-28T12:13:17.000Z"
     },
     {
       "title": "GXCROR Men's/Women's Windproof Polar Fleece Ski Mask Balaclava $4.93 + Free Shipping w/ Prime or on 35+",
@@ -278,14 +262,6 @@
       "sourceIcon": "💰",
       "category": "goggles",
       "posted": "2026-11-25T14:38:21.000Z"
-    },
-    {
-      "title": "Odoland Photochromic Ski Goggles, Anti-Fog Snow Goggles for Adults & Youth $24.99",
-      "url": "https://slickdeals.net/f/20394585-odoland-photochromic-ski-goggles-anti-fog-snow-goggles-for-adults-youth-24-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "goggles",
-      "posted": "2026-11-25T14:32:11.000Z"
     },
     {
       "title": "MEALNET Men's or Women's Thermal Sherpa Zipper Balaclava Ski Mask (Various) $6.99 + Free Shipping w/ Prime or on $35+",
@@ -357,7 +333,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -366,7 +342,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -375,7 +351,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -384,7 +360,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -393,7 +369,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -402,7 +378,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -411,7 +387,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -420,7 +396,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -429,7 +405,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -438,7 +414,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -447,7 +423,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     },
     {
@@ -456,7 +432,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-10T03:03:53.776Z",
+      "posted": "2026-12-10T12:00:48.924Z",
       "isAmazonSearch": true
     }
   ]

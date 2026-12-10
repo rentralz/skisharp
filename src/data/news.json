@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-10T03:03:54.545Z",
+  "lastScanned": "2026-12-10T12:00:49.818Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,54 @@
     "Storm Skiing Journal": 15
   },
   "items": [
+    {
+      "title": "Quiz: How Well Do You Know Crystal Mountain, Washington?",
+      "url": "https://www.powder.com/ski-resorts/quiz-crystal-mountain-ski-resort",
+      "source": "POWDER",
+      "published": "2026-12-10T11:32:00.000Z"
+    },
+    {
+      "title": "17 Ski Areas Already Reporting More Than 30 Inches of Snow Base Depth",
+      "url": "https://www.powder.com/news/17-ski-areas-already-reporting-more-than-30-inches-of-snow-base-depth",
+      "source": "POWDER",
+      "published": "2026-12-10T10:52:00.000Z"
+    },
+    {
+      "title": "Avalanche Danger Rises to Level 4 in Western Tyrol, Austria, After Heavy Snowfall",
+      "url": "https://snowbrains.com/avalanche-danger-tyrol-level-4-december-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-10T10:42:20.000Z"
+    },
+    {
+      "title": "December 10 Is the Last Day to Buy a 2026-27 Ikon Pass as Snow Piles Up Across the West",
+      "url": "https://snowbrains.com/last-day-to-buy-ikon-pass-december-10-2026-27/",
+      "source": "SnowBrains",
+      "published": "2026-12-10T08:41:11.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Utah Cold Front Brings Up to 10 Inches to Solitude by Saturday Night",
+      "url": "https://snowbrains.com/snowbrains-forecast-utah-cold-front-brings-up-to-10-inches-to-solitude-by-saturday-night/",
+      "source": "SnowBrains",
+      "published": "2026-12-10T08:04:10.000Z"
+    },
+    {
+      "title": "Lake Tahoe, CA, Backcountry Report: Good Snow, Bad Snow, a Rock Slide, & the Weasel Winter Olympics",
+      "url": "https://snowbrains.com/lake-tahoe-ca-backcountry-report-good-snow-bad-snow-a-rock-slide-the-weasel-winter-olympics/",
+      "source": "SnowBrains",
+      "published": "2026-12-10T05:32:06.000Z"
+    },
+    {
+      "title": "[VIDEO] Tahoe Skier Tim Humphreys Triggers a Wind Slab Avalanche Near Truckee, CA",
+      "url": "https://snowbrains.com/tim-humphreys-tahoe-avalanche/",
+      "source": "SnowBrains",
+      "published": "2026-12-10T03:33:07.000Z"
+    },
+    {
+      "title": "How Permanent Daylight Savings Time is Affecting British Columbia’s Ski Season",
+      "url": "https://snowbrains.com/british-columbia-permanent-daylight-saving-time-ski-resorts/",
+      "source": "SnowBrains",
+      "published": "2026-12-10T03:19:36.000Z"
+    },
     {
       "title": "SnowBrains Forecast: Japan’s Furano Could See Up to 18 cm by Saturday Night",
       "url": "https://snowbrains.com/snowbrains-forecast-japans-furano-could-see-up-to-18-cm-by-saturday-night/",
@@ -243,42 +291,6 @@
       "published": "2026-12-09T09:26:54.000Z"
     },
     {
-      "title": "Tennessee’s Only Ski Resort’s Secret Weapon: 14 All-Weather Snowmaking Machines",
-      "url": "https://snowbrains.com/tennessees-only-ski-resorts-secret-weapon-14-all-weather-snowmaking-machines/",
-      "source": "SnowBrains",
-      "published": "2026-12-09T08:34:33.000Z"
-    },
-    {
-      "title": "Injured Solo Skier Rescued From Perfect Trees on Monarch Pass, CO",
-      "url": "https://snowbrains.com/perfect-trees-rescue/",
-      "source": "SnowBrains",
-      "published": "2026-12-09T06:33:31.000Z"
-    },
-    {
-      "title": "History With SnowBrains: The Tragic Origin of the Blue Lines on Ski Racing Courses",
-      "url": "https://snowbrains.com/origin-of-the-blue-lines-on-ski-racing-courses/",
-      "source": "SnowBrains",
-      "published": "2026-12-09T06:13:56.000Z"
-    },
-    {
-      "title": "How Vail Resorts Is Using AI to Manage Its 50,000 Employees",
-      "url": "https://snowbrains.com/how-vail-resorts-is-using-ai-to-manage-its-50000-employees/",
-      "source": "SnowBrains",
-      "published": "2026-12-09T03:14:24.000Z"
-    },
-    {
-      "title": "Burlington, VT, Will Set New Record for Latest Recorded First Measurable Snowfall",
-      "url": "https://snowbrains.com/burlington-vt-will-set-new-record-for-latest-recorded-first-measurable-snowfall/",
-      "source": "SnowBrains",
-      "published": "2026-12-09T03:08:43.000Z"
-    },
-    {
-      "title": "The 9 Most Expensive Ski Holidays in the World This New Year’s",
-      "url": "https://snowbrains.com/most-expensive-ski-holidays-new-years-2026-27/",
-      "source": "SnowBrains",
-      "published": "2026-12-09T02:42:21.000Z"
-    },
-    {
       "title": "How Did the American Men Fare at Birds of Prey? Here’s What You Missed.",
       "url": "https://www.skimag.com/performance/competitions-and-events/racing/birds-of-prey-mens-recap-2026/",
       "source": "SKI Magazine",
@@ -313,18 +325,6 @@
       "url": "https://www.powder.com/news/forest-service-reverses-closure-mt-baldy-california",
       "source": "POWDER",
       "published": "2026-12-08T17:37:51.000Z"
-    },
-    {
-      "title": "5 Ski Areas That Have Already Recorded 100 Inches of Snow This Season",
-      "url": "https://www.powder.com/news/ski-areas-with-100-inches-of-snow-already",
-      "source": "POWDER",
-      "published": "2026-12-08T17:04:18.000Z"
-    },
-    {
-      "title": "Tree Falls on Killington's Superstar Lift With Skiers On Board",
-      "url": "https://www.powder.com/news/tree-falls-on-killingtons-superstar-lift-with-skiers-on-board",
-      "source": "POWDER",
-      "published": "2026-12-08T15:52:20.000Z"
     },
     {
       "title": "J.Crew’s Second U.S. Ski & Snowboard Collection Is Officially Shoppable",
