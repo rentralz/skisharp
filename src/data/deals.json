@@ -1,9 +1,9 @@
 {
-  "lastScanned": "2026-12-11T05:53:36.654Z",
+  "lastScanned": "2026-12-11T12:00:42.006Z",
   "totalDeals": 49,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 151,
+    "slickdeals": 153,
     "amazon": 12
   },
   "deals": [
@@ -309,7 +309,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -318,7 +318,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -327,7 +327,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -336,7 +336,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -345,7 +345,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -354,7 +354,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -363,7 +363,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -372,7 +372,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -381,7 +381,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -390,7 +390,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -399,7 +399,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     },
     {
@@ -408,7 +408,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-11T05:53:36.652Z",
+      "posted": "2026-12-11T12:00:42.003Z",
       "isAmazonSearch": true
     }
   ]
