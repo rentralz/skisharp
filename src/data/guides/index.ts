@@ -42,6 +42,7 @@ import snowplowToParallel from "./snowplow-to-parallel";
 import speedControl from "./speed-control";
 import springCornSnow from "./spring-corn-snow";
 import steepTerrain from "./steep-terrain";
+import stemChristie from "./stem-christie";
 import switchSkiing from "./switch-skiing";
 import traverseTechnique from "./traverse-technique";
 import treeSkiing from "./tree-skiing";
@@ -91,6 +92,7 @@ const GUIDES: TechniqueGuide[] = [
   speedControl,
   springCornSnow,
   steepTerrain,
+  stemChristie,
   switchSkiing,
   traverseTechnique,
   treeSkiing,
