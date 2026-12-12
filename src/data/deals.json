@@ -1,9 +1,9 @@
 {
-  "lastScanned": "2026-12-12T05:53:25.274Z",
-  "totalDeals": 57,
+  "lastScanned": "2026-12-12T12:00:52.178Z",
+  "totalDeals": 55,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 173,
+    "slickdeals": 172,
     "amazon": 12
   },
   "deals": [
@@ -280,14 +280,6 @@
       "posted": "2026-12-03T15:54:51.000Z"
     },
     {
-      "title": "Odtmger Ski Gloves,Snow Gloves Waterproof Winter Warm Cold Weather Touchscreen Gloves for Parent& Child Kids Skiing,Snowboarding $8.49",
-      "url": "https://slickdeals.net/f/20464983-odtmger-ski-gloves-snow-gloves-waterproof-winter-warm-cold-weather-touchscreen-gloves-for-parent-child-kids-skiing-snowboarding-8-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-12-03T03:03:44.000Z"
-    },
-    {
       "title": "[Prime] Freela Kid's Snowboarding Anti Fog Ski Goggles $11.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20462646-prime-freela-kid-s-snowboarding-anti-fog-ski-goggles-11-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -310,14 +302,6 @@
       "sourceIcon": "💰",
       "category": "jackets",
       "posted": "2026-12-01T19:40:10.000Z"
-    },
-    {
-      "title": "SKIWARRIOR Ski/Snowboard Goggles with Push-Open Ventilation - $24.99 AC",
-      "url": "https://slickdeals.net/f/20427906-skiwarrior-ski-snowboard-goggles-with-push-open-ventilation-24-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "goggles",
-      "posted": "2026-11-28T15:19:41.000Z"
     },
     {
       "title": "GXCROR Men's/Women's Windproof Polar Fleece Ski Mask Balaclava $4.93 + Free Shipping w/ Prime or on 35+",
@@ -373,7 +357,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -382,7 +366,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -391,7 +375,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -400,7 +384,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -409,7 +393,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -418,7 +402,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -427,7 +411,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -436,7 +420,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -445,7 +429,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -454,7 +438,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -463,7 +447,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     },
     {
@@ -472,7 +456,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-12T05:53:25.271Z",
+      "posted": "2026-12-12T12:00:52.175Z",
       "isAmazonSearch": true
     }
   ]
