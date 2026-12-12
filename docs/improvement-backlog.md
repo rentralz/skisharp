@@ -42,7 +42,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] snowplow-to-parallel: 2026-12-06
 - [x] cat-track-skiing: 2026-12-07
 - [x] wedge-christie: 2026-12-09
-- [ ] stem-christie
+- [x] stem-christie: 2026-12-12
 - [ ] fall-line-awareness
 - [ ] edge-control-basics
 - [ ] snowboard-garlands
