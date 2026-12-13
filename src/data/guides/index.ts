@@ -8,6 +8,7 @@ import chairliftBasics from "./chairlift-basics";
 import chairliftUnloading from "./chairlift-unloading";
 import counterRotation from "./counter-rotation";
 import emergencyStop from "./emergency-stop";
+import fallLineAwareness from "./fall-line-awareness";
 import fallingLeaf from "./falling-leaf";
 import garlandExercise from "./garland-exercise";
 import gettingUp from "./getting-up";
@@ -58,6 +59,7 @@ const GUIDES: TechniqueGuide[] = [
   chairliftUnloading,
   counterRotation,
   emergencyStop,
+  fallLineAwareness,
   fallingLeaf,
   garlandExercise,
   gettingUp,

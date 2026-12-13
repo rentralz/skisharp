@@ -43,7 +43,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] cat-track-skiing: 2026-12-07
 - [x] wedge-christie: 2026-12-09
 - [x] stem-christie: 2026-12-12
-- [ ] fall-line-awareness
+- [x] fall-line-awareness: 2026-12-13
 - [ ] edge-control-basics
 - [ ] snowboard-garlands
 - [ ] long-radius-turns
