@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-12T12:00:52.178Z",
-  "totalDeals": 55,
+  "lastScanned": "2026-12-13T04:28:25.067Z",
+  "totalDeals": 56,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 172,
+    "slickdeals": 169,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Odoland Ski Helmet and Goggles Set for Adults & Youth, Snowboard Helmet with Goggles $29.99",
+      "url": "https://slickdeals.net/f/20521542-odoland-ski-helmet-and-goggles-set-for-adults-youth-snowboard-helmet-with-goggles-29-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "goggles",
+      "posted": "2026-12-12T16:22:10.000Z"
+    },
     {
       "title": "WASOTO Rechargeable Waterproof Heated Snow Ski Gloves for Men and Women $42.99 AC",
       "url": "https://slickdeals.net/f/20518998-wasoto-rechargeable-waterproof-heated-snow-ski-gloves-for-men-and-women-42-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -357,7 +365,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -366,7 +374,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -375,7 +383,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -384,7 +392,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -393,7 +401,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -402,7 +410,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -411,7 +419,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -420,7 +428,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -429,7 +437,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -438,7 +446,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -447,7 +455,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     },
     {
@@ -456,7 +464,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-12T12:00:52.175Z",
+      "posted": "2026-12-13T04:28:25.064Z",
       "isAmazonSearch": true
     }
   ]
