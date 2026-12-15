@@ -7,6 +7,7 @@ import catTrackSkiing from "./cat-track-skiing";
 import chairliftBasics from "./chairlift-basics";
 import chairliftUnloading from "./chairlift-unloading";
 import counterRotation from "./counter-rotation";
+import edgeControlBasics from "./edge-control-basics";
 import emergencyStop from "./emergency-stop";
 import fallLineAwareness from "./fall-line-awareness";
 import fallingLeaf from "./falling-leaf";
@@ -58,6 +59,7 @@ const GUIDES: TechniqueGuide[] = [
   chairliftBasics,
   chairliftUnloading,
   counterRotation,
+  edgeControlBasics,
   emergencyStop,
   fallLineAwareness,
   fallingLeaf,
