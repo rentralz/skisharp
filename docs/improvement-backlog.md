@@ -45,7 +45,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] stem-christie: 2026-12-12
 - [x] fall-line-awareness: 2026-12-13
 - [x] edge-control-basics: 2026-12-15
-- [ ] snowboard-garlands
+- [x] snowboard-garlands: 2026-12-16
 - [ ] long-radius-turns
 - [ ] fore-aft-balance
 - [ ] weight-transfer

@@ -32,6 +32,7 @@ import snowboardAthleticStance from "./snowboard-athletic-stance";
 import snowboardChairliftBasics from "./snowboard-chairlift-basics";
 import snowboardFallingLeaf from "./snowboard-falling-leaf";
 import snowboardFlatBaseAwareness from "./snowboard-flat-base-awareness";
+import snowboardGarlands from "./snowboard-garlands";
 import snowboardHeelsideTurns from "./snowboard-heelside-turns";
 import snowboardLinkedTurns from "./snowboard-linked-turns";
 import snowboardOneFootRiding from "./snowboard-one-foot-riding";
@@ -84,6 +85,7 @@ const GUIDES: TechniqueGuide[] = [
   snowboardChairliftBasics,
   snowboardFallingLeaf,
   snowboardFlatBaseAwareness,
+  snowboardGarlands,
   snowboardHeelsideTurns,
   snowboardLinkedTurns,
   snowboardOneFootRiding,
