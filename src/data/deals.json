@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-16T12:00:41.519Z",
-  "totalDeals": 55,
+  "lastScanned": "2026-12-16T21:05:22.028Z",
+  "totalDeals": 56,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 149,
+    "slickdeals": 151,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Winter Windproof Hat, Unisex Children Heavyweight Balaclava – $9.99 (26% Off w/ Promo Code)",
+      "url": "https://slickdeals.net/f/20543265-winter-windproof-hat-unisex-children-heavyweight-balaclava-9-99-26-off-w-promo-code?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "accessories",
+      "posted": "2026-12-16T16:23:18.000Z"
+    },
     {
       "title": "GXCROR Windproof Polar Fleece Thermal Balaclava Ski Mask $4.49 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20536725-gxcror-windproof-polar-fleece-thermal-balaclava-ski-mask-4-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -357,7 +365,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -366,7 +374,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -375,7 +383,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -384,7 +392,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -393,7 +401,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -402,7 +410,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -411,7 +419,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -420,7 +428,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -429,7 +437,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -438,7 +446,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -447,7 +455,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     },
     {
@@ -456,7 +464,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-16T12:00:41.517Z",
+      "posted": "2026-12-16T21:05:22.026Z",
       "isAmazonSearch": true
     }
   ]
