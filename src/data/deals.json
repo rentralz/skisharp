@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-15T12:00:40.863Z",
+  "lastScanned": "2026-12-16T05:57:55.469Z",
   "totalDeals": 57,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 158,
+    "slickdeals": 152,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "GXCROR Windproof Polar Fleece Thermal Balaclava Ski Mask $4.49 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20536725-gxcror-windproof-polar-fleece-thermal-balaclava-ski-mask-4-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-12-15T16:06:32.000Z"
+    },
     {
       "title": "Odoland 170cm Rolling Padded Snowboard Ski Bag $46.15 + Free Shipping",
       "url": "https://slickdeals.net/f/20532234-odoland-170cm-rolling-padded-snowboard-ski-bag-46-15-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -344,14 +352,6 @@
       "posted": "2026-11-25T19:38:20.000Z"
     },
     {
-      "title": "MEALNET Men's or Women's Thermal Sherpa Zipper Balaclava Ski Mask (Various) $6.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20388501-mealnet-men-s-or-women-s-thermal-sherpa-zipper-balaclava-ski-mask-various-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "baselayers",
-      "posted": "2026-11-24T18:25:39.000Z"
-    },
-    {
       "title": "Barbie Careers Snowboarder Doll w/ 10+ Accessories & Color-Change Snowboard $10 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20374464-barbie-careers-snowboarder-doll-w-10-accessories-color-change-snowboard-10-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -373,7 +373,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -382,7 +382,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -391,7 +391,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -400,7 +400,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -409,7 +409,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -418,7 +418,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -427,7 +427,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -436,7 +436,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -445,7 +445,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -454,7 +454,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -463,7 +463,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     },
     {
@@ -472,7 +472,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-15T12:00:40.861Z",
+      "posted": "2026-12-16T05:57:55.465Z",
       "isAmazonSearch": true
     }
   ]
