@@ -3816,7 +3816,7 @@ export const techniques: Technique[] = [
     description:
       "Starting and shaping the top half of repeated turns on one edge so you can isolate pressure, steering, and confidence without committing to full direction changes.",
     promise:
-      "You'll get a cleaner feel for how a turn starts, which makes full linked turns and carving progress much easier to build on purpose.",
+      "Practicing garlands can help you recognize how you release and steer at turn initiation, giving you a focused movement to revisit in linked turns and later carving practice.",
     timestamps: [
       { time: "0:22", label: "Start the arc, then return", detail: "Let the board begin the turn, then guide it back before it crosses the fall line fully." },
       { time: "1:18", label: "Repeat on one edge", detail: "Build confidence in the top half of the turn before asking for full turn completion." },
@@ -3830,12 +3830,12 @@ export const techniques: Technique[] = [
     mistakes: [
       { mistake: "Turning the exercise into full turns too soon", fix: "Come back before the board finishes the whole arc so the drill stays specific." },
       { mistake: "Rushing each repetition", fix: "Pause briefly between garlands so each start feels deliberate." },
-      { mistake: "Using the upper body to yank the board downhill", fix: "Initiate with edge pressure and board movement first." },
+      { mistake: "Using the upper body to yank the board downhill", fix: "Gently reduce your uphill edge angle without flattening across the slope, then use your feet and legs to guide the nose slightly downhill." },
     ],
     drills: [
-      "Five-garland sets: make five clean garlands on one edge before switching to the other edge.",
+      "Start with one shallow garland and a stop, connect more only while space and speed remain controlled, then stop and restart separately to practice your other edge.",
       "Same-start challenge: try to make the first third of every garland feel identical in timing and pressure.",
-      "Garland-to-turn combo: after several repetitions, turn the last one into a complete turn and compare the feeling.",
+      "Once you can control shallow garlands and stop on both edges, stop and reset before practicing your familiar linked turns separately and comparing their initiation.",
     ],
     prerequisites: ["snowboard-side-slipping", "snowboard-linked-turns"] as string[],
     nextSteps: ["snowboard-basic-carving", "snowboard-variable-snow-basics"] as string[],
@@ -3846,7 +3846,7 @@ export const techniques: Technique[] = [
         channelUrl: "https://www.youtube.com/@malcolmmoore",
         title: "Snowboard Turn Exercises (RANKED WORST TO BEST)",
         isPrimary: true,
-        teachingStyle: "Drill-ranking format that clarifies which turn exercises actually transfer",
+        teachingStyle: "Ranked overview of snowboard turn exercises",
       },
     ],
     updatedAt: "2026-04"
