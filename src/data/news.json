@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-16T05:57:56.065Z",
+  "lastScanned": "2026-12-16T12:00:42.330Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,42 @@
     "Storm Skiing Journal": 15
   },
   "items": [
+    {
+      "title": "Climate Scientist Explains California's Mid El Niño Dry Spell",
+      "url": "https://www.powder.com/news/climate-scientist-explains-california-el-nino-dry-spell",
+      "source": "POWDER",
+      "published": "2026-12-16T11:00:00.000Z"
+    },
+    {
+      "title": "Utah Ski Resort Reveals New Trail Map for 1,000 Acre Expansion With Expert Terrain",
+      "url": "https://www.powder.com/news/powder-mountain-new-trail-map-dmi",
+      "source": "POWDER",
+      "published": "2026-12-16T11:00:00.000Z"
+    },
+    {
+      "title": "Zermatt, Switzerland, Closes Wildlife Protection Zones to Skiers and Hikers for the Season",
+      "url": "https://snowbrains.com/zermatt-switzerland-closes-wildlife-protection-zones-for-season/",
+      "source": "SnowBrains",
+      "published": "2026-12-16T08:12:02.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Two Waves of Snow for Europe’s Alps, Heaviest on Sunday",
+      "url": "https://snowbrains.com/snowbrains-forecast-two-waves-of-snow-for-europes-alps-heaviest-on-sunday/",
+      "source": "SnowBrains",
+      "published": "2026-12-16T08:04:25.000Z"
+    },
+    {
+      "title": "Mont Édouard, QC, to Begin Seven-Day Operations This Week",
+      "url": "https://snowbrains.com/mont-edouard-seven-day-operations-dec-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-16T07:23:03.000Z"
+    },
+    {
+      "title": "Police Open Negligent Homicide Investigation Into Fatal Avalanche in Samnaun, Switzerland",
+      "url": "https://snowbrains.com/police-fatal-avalanche-in-samnaun-switzerland/",
+      "source": "SnowBrains",
+      "published": "2026-12-16T07:06:07.000Z"
+    },
     {
       "title": "Lake Louise, AB, to Open Larch Express Quad, Adding More Backside Terrain",
       "url": "https://snowbrains.com/lake-louise-ab-to-open-larch-express-quad/",
@@ -213,22 +249,10 @@
       "published": "2026-12-15T14:07:43.000Z"
     },
     {
-      "title": "SnowBrains Forecast: Northern Rockies (MT/WY/ID) Expect 5-7 in Across the Tetons by Wednesday",
-      "url": "https://snowbrains.com/snowbrains-forecast-northern-rockies-mt-wy-id-expect-5-7-in-across-the-tetons-by-wednesday/",
-      "source": "SnowBrains",
-      "published": "2026-12-15T14:03:39.000Z"
-    },
-    {
       "title": "These Are the Warmest Jackets We Tested for Skiers Who Are Always Cold",
       "url": "https://www.skimag.com/gear/ski-apparel/jackets/warmest-ski-jackets/",
       "source": "SKI Magazine",
       "published": "2026-12-15T14:00:44.000Z"
-    },
-    {
-      "title": "9 North American Ski Resorts Top 100 Inches of Snow, and 1 Is Already Past 200",
-      "url": "https://snowbrains.com/north-american-resorts-100-inches-of-snow-2026-27/",
-      "source": "SnowBrains",
-      "published": "2026-12-15T13:39:08.000Z"
     },
     {
       "title": "Mt. Bachelor Kicks Off Season With Blue Skies & Blower Pow",
@@ -249,22 +273,10 @@
       "published": "2026-12-15T11:00:00.000Z"
     },
     {
-      "title": "From Muddy Golf Balls to 200 Magazine Covers With Australian Surf and Ski Photography Veteran Tony “Harro” Harrington",
-      "url": "https://snowbrains.com/from-muddy-golf-balls-to-200-magazine-covers-with-australian-surf-and-ski-photography-veteran-tony-harro-harrington/",
-      "source": "SnowBrains",
-      "published": "2026-12-15T03:55:29.000Z"
-    },
-    {
       "title": "Storm News 12/14/2026: Big Sky COO Nedved Reflects on Decade of Rapid Change",
       "url": "https://www.stormskiing.com/p/storm-news-12142026-big-sky-coo-nedved",
       "source": "Storm Skiing Journal",
       "published": "2026-12-15T01:58:27.000Z"
-    },
-    {
-      "title": "American AJ Hurt Goes From 50th to Fourth as Goggia Wins World Cup SG; Shiffrin Lands 10th",
-      "url": "https://snowbrains.com/american-aj-hurt-goes-from-50th-to-fourth-as-goggia-wins-world-cup-sg-shiffrin-lands-10th/",
-      "source": "SnowBrains",
-      "published": "2026-12-14T22:29:33.000Z"
     },
     {
       "title": "What Does It Actually Take to Get Banned From a Ski Resort?",
@@ -309,22 +321,10 @@
       "published": "2026-12-14T18:03:07.000Z"
     },
     {
-      "title": "PNW Ski Season Gets Underway With Feet of Snow in the Christmas Forecast",
-      "url": "https://www.powder.com/news/pnw-ski-season-underway-feet-snow-christmas-forecast",
-      "source": "POWDER",
-      "published": "2026-12-14T17:45:48.000Z"
-    },
-    {
       "title": "Ski Norway, Sweden, Finland, Scotland on Your Indy Pass",
       "url": "https://www.stormskiing.com/p/ski-norway-sweden-finland-scotland",
       "source": "Storm Skiing Journal",
       "published": "2026-12-14T15:33:55.000Z"
-    },
-    {
-      "title": "New 360 Camera, ZipFit Liners, and A Steezy New Mountain Hardwear Kit | Gear Dispatch: Dec 14",
-      "url": "https://www.powder.com/gear/weekly-gear-dispatch-dec-14",
-      "source": "POWDER",
-      "published": "2026-12-14T13:59:00.000Z"
     },
     {
       "title": "Best Ski Accessories: The Gear That Earned MVP Status at SKI Test",
