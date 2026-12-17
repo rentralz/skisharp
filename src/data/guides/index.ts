@@ -19,6 +19,7 @@ import iceTechnique from "./ice-technique";
 import jTurn from "./j-turn";
 import kickTurn from "./kick-turn";
 import linkedTurns from "./linked-turns";
+import longRadiusTurns from "./long-radius-turns";
 import mogulAbsorption from "./mogul-absorption";
 import parallelTurns from "./parallel-turns";
 import pizzaToFrenchFries from "./pizza-to-french-fries";
@@ -72,6 +73,7 @@ const GUIDES: TechniqueGuide[] = [
   jTurn,
   kickTurn,
   linkedTurns,
+  longRadiusTurns,
   mogulAbsorption,
   parallelTurns,
   pizzaToFrenchFries,
