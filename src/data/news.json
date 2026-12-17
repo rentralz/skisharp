@@ -1,24 +1,42 @@
 {
-  "lastScanned": "2026-12-16T21:05:23.037Z",
+  "lastScanned": "2026-12-17T12:00:59.399Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
-    "SnowBrains": 15,
+    "SnowBrains": 0,
     "Unofficial Networks": 15,
     "Storm Skiing Journal": 15
   },
   "items": [
     {
-      "title": "Winter Park, CO, Opens Mary Jane on December 19, Three Weeks Earlier Than Last Season",
-      "url": "https://snowbrains.com/mary-jane-opening-winter-park-2026-27/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T20:18:04.000Z"
+      "title": "Celebrities To Race Against Olympic Skiers in Deer Valley Fundraising Event",
+      "url": "https://www.powder.com/news/celebrities-race-olympians-deer-valley",
+      "source": "POWDER",
+      "published": "2026-12-17T10:16:00.000Z"
     },
     {
-      "title": "SnowBrains Forecast: Up to 12 Inches Tonight in the Northeast’s White Mountains",
-      "url": "https://snowbrains.com/snowbrains-forecast-up-to-12-inches-tonight-in-the-northeasts-white-mountains/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T20:17:08.000Z"
+      "title": "The 10 Best Lines From the Freeride World Tour 2026 Knocked Our Ski Socks Off",
+      "url": "https://www.powder.com/news/10-best-lines-freeride-world-tour-2026",
+      "source": "POWDER",
+      "published": "2026-12-17T10:15:00.000Z"
+    },
+    {
+      "title": "Watch: Wild Graphics Aren't the Only Thing That Makes Völkl's New Ski Stand Out",
+      "url": "https://www.powder.com/gear/video-review-volkl-revolt-112",
+      "source": "POWDER",
+      "published": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "title": "10 of the World’s Largest Cities Where You Can Go Skiing Without Leaving City Limits",
+      "url": "https://unofficialnetworks.com/cities-where-you-can-ski-within-city-limits/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-16T23:32:53.000Z"
+    },
+    {
+      "title": "California Mountain Resort Company Intends To Solve Lift Ticket Price Gouging",
+      "url": "https://unofficialnetworks.com/california-ski-resort-lift-tickets/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-16T21:36:57.000Z"
     },
     {
       "title": "What to Wear Skiing This Season, According to Gen Z",
@@ -43,12 +61,6 @@
       "url": "https://www.powder.com/news/matchstick-productions-full-length-film-archive-youtube",
       "source": "POWDER",
       "published": "2026-12-16T19:06:36.000Z"
-    },
-    {
-      "title": "A New Era in Action Sports: The X Games League",
-      "url": "https://snowbrains.com/a-new-era-in-action-sports-the-x-games-league/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T19:02:27.000Z"
     },
     {
       "title": "Fundraising Exceeds $600,000 for Montana Ski Area Scorched by Fire",
@@ -129,40 +141,10 @@
       "published": "2026-12-16T15:49:13.000Z"
     },
     {
-      "title": "St. Moritz, Switzerland, Report: Sunny + Cold = Hard and Fast Snow",
-      "url": "https://snowbrains.com/st-moritz-switzerland-report-december-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T15:27:54.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: BC/Alberta Storm Favors Revelstoke for Saturday Powder",
-      "url": "https://snowbrains.com/snowbrains-forecast-bc-alberta-storm-favors-revelstoke-for-saturday-powder/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T14:03:44.000Z"
-    },
-    {
-      "title": "Killington, VT, $3 Billion Ski Village Stalls as State Questions Town’s Bookkeeping",
-      "url": "https://snowbrains.com/killington-village-tif-vermont-withhold/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T13:25:17.000Z"
-    },
-    {
       "title": "Utah Ski Town Raises Illegal Parking Fines From $150 to as Much as $1,000",
       "url": "https://unofficialnetworks.com/brighton-utah-illegal-parking-fines-1000/",
       "source": "Unofficial Networks",
       "published": "2026-12-16T13:24:57.000Z"
-    },
-    {
-      "title": "Powder Mountain, UT, Hit With 2 Delays Over Private Club and Public Ski Access",
-      "url": "https://snowbrains.com/powder-mountain-private-club-huntsville-rezone/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T13:18:58.000Z"
-    },
-    {
-      "title": "Whiteface, Gore and Belleayre, NY, Reopen After Rain and Near-Record Warmth Shut Down New York Skiing",
-      "url": "https://snowbrains.com/new-york-ski-resorts-close-rain-record-warmth/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T12:59:46.000Z"
     },
     {
       "title": "Climate Scientist Explains California's Mid El Niño Dry Spell",
@@ -183,52 +165,10 @@
       "published": "2026-12-16T11:00:00.000Z"
     },
     {
-      "title": "Zermatt, Switzerland, Closes Wildlife Protection Zones to Skiers and Hikers for the Season",
-      "url": "https://snowbrains.com/zermatt-switzerland-closes-wildlife-protection-zones-for-season/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T08:12:02.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Two Waves of Snow for Europe’s Alps, Heaviest on Sunday",
-      "url": "https://snowbrains.com/snowbrains-forecast-two-waves-of-snow-for-europes-alps-heaviest-on-sunday/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T08:04:25.000Z"
-    },
-    {
-      "title": "Mont Édouard, QC, to Begin Seven-Day Operations This Week",
-      "url": "https://snowbrains.com/mont-edouard-seven-day-operations-dec-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T07:23:03.000Z"
-    },
-    {
-      "title": "Police Open Negligent Homicide Investigation Into Fatal Avalanche in Samnaun, Switzerland",
-      "url": "https://snowbrains.com/police-fatal-avalanche-in-samnaun-switzerland/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T07:06:07.000Z"
-    },
-    {
-      "title": "Lake Louise, AB, to Open Larch Express Quad, Adding More Backside Terrain",
-      "url": "https://snowbrains.com/lake-louise-ab-to-open-larch-express-quad/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T05:52:44.000Z"
-    },
-    {
-      "title": "Jackson Hole, WY, Report: 4 Runs of Afternoon Delight in Leaf Blower-to-the-Face Conditions",
-      "url": "https://snowbrains.com/jackson-hole-conditions-dec-15-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T05:35:56.000Z"
-    },
-    {
       "title": "Storm Skiing 12/15/2026: Ticket Theft & Tyrol Basin",
       "url": "https://www.stormskiing.com/p/storm-skiing-12152026-ticket-theft",
       "source": "Storm Skiing Journal",
       "published": "2026-12-16T02:13:30.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Hokkaido Gets Japan’s First Powder Turns Friday, Honshu Follows Sunday",
-      "url": "https://snowbrains.com/snowbrains-forecast-hokkaido-gets-japans-first-powder-turns-friday-honshu-follows-sunday/",
-      "source": "SnowBrains",
-      "published": "2026-12-16T02:06:35.000Z"
     },
     {
       "title": "The \"Teton Trickle\" Is In Full Effect",
@@ -255,21 +195,9 @@
       "published": "2026-12-15T19:59:46.000Z"
     },
     {
-      "title": "Ski Goggles vs. Sunglasses: What Should You Wear While Skiing?",
-      "url": "https://unofficialnetworks.com/ski-goggles-vs-sunglasses/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-15T19:23:26.000Z"
-    },
-    {
       "title": "Utah Ski Town Makes Parking Fines More Than Double the Cost of a Lift Ticket",
       "url": "https://www.powder.com/news/brighton-town-parking-fine-increase",
       "source": "POWDER",
-      "published": "2026-12-15T18:48:41.000Z"
-    },
-    {
-      "title": "Maine Ski Area Doubles Down On Snowmaking As Warm Winter Awaits",
-      "url": "https://unofficialnetworks.com/big-moose-snowmaking-upgrades/",
-      "source": "Unofficial Networks",
       "published": "2026-12-15T18:48:41.000Z"
     },
     {
@@ -277,12 +205,6 @@
       "url": "https://www.skimag.com/performance/competitions-and-events/racing/birds-of-prey-women-world-cup-recap-2026/",
       "source": "SKI Magazine",
       "published": "2026-12-15T17:57:41.000Z"
-    },
-    {
-      "title": "New Weather App for Skiers Promises More Detailed Powder Forecasts",
-      "url": "https://www.powder.com/news/weather-app-skiers-powder-forecasts",
-      "source": "POWDER",
-      "published": "2026-12-15T17:27:48.000Z"
     },
     {
       "title": "I Found a New U.S. Ski Area – That’s Been Open for 14 Years",
@@ -295,18 +217,6 @@
       "url": "https://www.skimag.com/gear/ski-apparel/jackets/warmest-ski-jackets/",
       "source": "SKI Magazine",
       "published": "2026-12-15T14:00:44.000Z"
-    },
-    {
-      "title": "Mt. Bachelor Kicks Off Season With Blue Skies & Blower Pow",
-      "url": "https://www.powder.com/news/mt-bachelor-season-opening-2026",
-      "source": "POWDER",
-      "published": "2026-12-15T11:05:00.000Z"
-    },
-    {
-      "title": "Utah Ski Legend Junior Bounous, Who Helped Grow the Sport, Dies at 101",
-      "url": "https://www.powder.com/news/junoir-bounous-life-age-101",
-      "source": "POWDER",
-      "published": "2026-12-15T11:00:00.000Z"
     },
     {
       "title": "Storm News 12/14/2026: Big Sky COO Nedved Reflects on Decade of Rapid Change",
@@ -367,6 +277,66 @@
       "url": "https://www.skimag.com/gear/ski-boot-reviews/best-ski-boots-narrow-feet-2/",
       "source": "SKI Magazine",
       "published": "2026-12-11T14:00:18.000Z"
+    },
+    {
+      "title": "Storm News 12/10/2026: A-Basin COO Henceroth on Ikon Pass, 80 Years, & I-70’s Impact",
+      "url": "https://www.stormskiing.com/p/storm-news-12102026-a-basin-coo-henceroth",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-11T01:30:41.000Z"
+    },
+    {
+      "title": "How France, Switzerland, & Indy Pass Broke My Brain",
+      "url": "https://www.stormskiing.com/p/how-france-switzerland-and-indy-pass",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-10T13:43:21.000Z"
+    },
+    {
+      "title": "Storm News 12/9/2026: Boyne Mountain’s Future with GM/President Jason Perl",
+      "url": "https://www.stormskiing.com/p/storm-news-1292026-boyne-mountains",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-10T01:05:56.000Z"
+    },
+    {
+      "title": "Vail Resorts’ Epic Plunge: 3rd Straight Annual Pass Units Decline, 1st-Ever Sales Dollars Drop",
+      "url": "https://www.stormskiing.com/p/vail-resorts-epic-plunge-3rd-straight",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-09T22:52:15.000Z"
+    },
+    {
+      "title": "All We Want for Christmas Is a Little More Warren Miller",
+      "url": "https://www.skimag.com/culture/warren-miller-christmas-essays/",
+      "source": "SKI Magazine",
+      "published": "2026-12-09T21:31:29.000Z"
+    },
+    {
+      "title": "Indy Pass Expands Across Switzerland, Where the Local Bump Clocks 6,000 Feet of Vert",
+      "url": "https://www.stormskiing.com/p/indy-pass-expands-across-switzerland",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-09T17:36:03.000Z"
+    },
+    {
+      "title": "Storm Skiing 12/7/2026: Is This the Last Winter for Bald Mountain, Idaho?",
+      "url": "https://www.stormskiing.com/p/storm-skiing-1272026-is-this-the",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-08T02:21:28.000Z"
+    },
+    {
+      "title": "Examining Indy Pass in Germany; Slovenia; Carinthia & Vorarlberg, Austria",
+      "url": "https://www.stormskiing.com/p/examining-indy-pass-in-germany-slovenia",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-06T14:57:53.000Z"
+    },
+    {
+      "title": "Ikon Hits 48 European Ski Areas with Galtür, Kappl, See Joining Ischgl/Samnaun",
+      "url": "https://www.stormskiing.com/p/ikon-hits-48-european-ski-areas-with",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-06T11:39:01.000Z"
+    },
+    {
+      "title": "Epic Pass Drops Consecutive-Days Requirement for Austria’s Alpin Card Resorts",
+      "url": "https://www.stormskiing.com/p/epic-pass-drops-consecutive-days",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-05T20:53:54.000Z"
     }
   ]
 }
