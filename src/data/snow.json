@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T17:56:01.938Z",
+  "updated": "2026-12-18T17:43:30.432Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
-    "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "resorts": [
     {
@@ -57,22 +57,22 @@
       "region": "Wyoming",
       "elevationM": 2384,
       "daily": [
-        0,
-        0.6,
-        1.3
+        0.3,
+        1.8,
+        0.3
       ],
-      "next3": 1.9
+      "next3": 2.4
     },
     {
       "name": "Big Sky",
       "region": "Montana",
       "elevationM": 2819,
       "daily": [
-        0.4,
         0,
-        0.1
+        0.7,
+        0.3
       ],
-      "next3": 0.5
+      "next3": 1
     },
     {
       "name": "Palisades Tahoe",
@@ -81,9 +81,9 @@
       "daily": [
         0,
         0,
-        0
+        6.9
       ],
-      "next3": 0
+      "next3": 6.9
     },
     {
       "name": "Mammoth Mountain",
@@ -92,20 +92,20 @@
       "daily": [
         0,
         0,
-        0
+        5.2
       ],
-      "next3": 0
+      "next3": 5.2
     },
     {
       "name": "Killington",
       "region": "Vermont",
       "elevationM": 792,
       "daily": [
-        0.1,
         0,
-        0
+        0,
+        0.3
       ],
-      "next3": 0.1
+      "next3": 0.3
     }
   ]
 }

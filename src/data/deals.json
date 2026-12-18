@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-18T12:00:47.653Z",
+  "lastScanned": "2026-12-18T17:43:29.636Z",
   "totalDeals": 55,
   "sourceStats": {
     "reddit": 0,
@@ -7,6 +7,14 @@
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "YANIKY Balaclava Thermal Windproof Fleece Ski Face Mask for Men $6.62 AC",
+      "url": "https://slickdeals.net/f/20554863-yaniky-balaclava-thermal-windproof-fleece-ski-face-mask-for-men-6-62-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-12-18T15:22:49.000Z"
+    },
     {
       "title": "Reebok Men's & Big Men's Systems Ski Jacket, Sizes S-3XL $29.98",
       "url": "https://slickdeals.net/f/20551932-reebok-men-s-big-men-s-systems-ski-jacket-sizes-s-3xl-29-98?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -272,14 +280,6 @@
       "posted": "2026-12-07T15:59:08.000Z"
     },
     {
-      "title": "MoKo Kids Skiing Mittens (B-Rosy Pink) $5.59",
-      "url": "https://slickdeals.net/f/20486109-moko-kids-skiing-mittens-b-rosy-pink-5-59?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-12-06T11:00:36.000Z"
-    },
-    {
       "title": "JOYPICKS Men's & Women's Windproof Fleece-Lined Balaclava Ski Mask (Various Colors) $6.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20482023-joypicks-men-s-women-s-windproof-fleece-lined-balaclava-ski-mask-various-colors-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -352,48 +352,12 @@
       "posted": "2026-11-19T01:09:53.000Z"
     },
     {
-      "title": "🔍 All-Mountain Skis on Sale",
-      "url": "https://www.amazon.com/s?k=all+mountain+skis+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "skis",
-      "posted": "2026-12-18T12:00:47.651Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Snowboards on Sale",
-      "url": "https://www.amazon.com/s?k=snowboard+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "snowboards",
-      "posted": "2026-12-18T12:00:47.651Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Snowboard Boot Sales",
-      "url": "https://www.amazon.com/s?k=snowboard+boots+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "boots",
-      "posted": "2026-12-18T12:00:47.651Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Snowboard Bindings on Sale",
-      "url": "https://www.amazon.com/s?k=snowboard+bindings+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "bindings",
-      "posted": "2026-12-18T12:00:47.651Z",
-      "isAmazonSearch": true
-    },
-    {
       "title": "🔍 Ski Jackets on Sale",
       "url": "https://www.amazon.com/s?k=ski+jacket+deal&tag=turnlab-20",
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-18T12:00:47.650Z",
+      "posted": "2026-12-18T17:43:29.634Z",
       "isAmazonSearch": true
     },
     {
@@ -402,7 +366,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-18T12:00:47.650Z",
+      "posted": "2026-12-18T17:43:29.634Z",
       "isAmazonSearch": true
     },
     {
@@ -411,7 +375,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-18T12:00:47.650Z",
+      "posted": "2026-12-18T17:43:29.634Z",
       "isAmazonSearch": true
     },
     {
@@ -420,7 +384,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-18T12:00:47.650Z",
+      "posted": "2026-12-18T17:43:29.634Z",
       "isAmazonSearch": true
     },
     {
@@ -429,7 +393,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-18T12:00:47.650Z",
+      "posted": "2026-12-18T17:43:29.634Z",
       "isAmazonSearch": true
     },
     {
@@ -438,7 +402,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-18T12:00:47.650Z",
+      "posted": "2026-12-18T17:43:29.634Z",
       "isAmazonSearch": true
     },
     {
@@ -447,7 +411,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-18T12:00:47.650Z",
+      "posted": "2026-12-18T17:43:29.634Z",
       "isAmazonSearch": true
     },
     {
@@ -456,7 +420,43 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-18T12:00:47.650Z",
+      "posted": "2026-12-18T17:43:29.634Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 All-Mountain Skis on Sale",
+      "url": "https://www.amazon.com/s?k=all+mountain+skis+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "skis",
+      "posted": "2026-12-18T17:43:29.634Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboards on Sale",
+      "url": "https://www.amazon.com/s?k=snowboard+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "snowboards",
+      "posted": "2026-12-18T17:43:29.634Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboard Boot Sales",
+      "url": "https://www.amazon.com/s?k=snowboard+boots+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "boots",
+      "posted": "2026-12-18T17:43:29.634Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboard Bindings on Sale",
+      "url": "https://www.amazon.com/s?k=snowboard+bindings+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "bindings",
+      "posted": "2026-12-18T17:43:29.634Z",
       "isAmazonSearch": true
     }
   ]
