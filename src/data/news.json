@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-18T17:43:30.324Z",
+  "lastScanned": "2026-12-19T12:00:48.766Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,120 @@
     "Storm Skiing Journal": 15
   },
   "items": [
+    {
+      "title": "'Ripple', a New Ski Film Made by Lake Tahoe Locals Is Now Free To Watch on YouTube",
+      "url": "https://www.powder.com/news/ripple-ski-movie-watch",
+      "source": "POWDER",
+      "published": "2026-12-19T11:45:00.000Z"
+    },
+    {
+      "title": "New Ski Video Games Are Everywhere Now. These 4 Are Worth Playing.",
+      "url": "https://www.powder.com/news/best-new-ski-video-games",
+      "source": "POWDER",
+      "published": "2026-12-19T11:23:00.000Z"
+    },
+    {
+      "title": "Oasis Wins Vail Resorts Board Seat as Former Disney CEO Robert Chapek Prevails in Shareholder Election",
+      "url": "https://snowbrains.com/oasis-wins-vail-resorts-board-seat-as-former-disney-ceo-robert-chapek-prevails-in-shareholder-election/",
+      "source": "SnowBrains",
+      "published": "2026-12-19T06:18:37.000Z"
+    },
+    {
+      "title": "Michigan Ski Areas Mount Bohemia and Mont Ripley Target December 26 Opening",
+      "url": "https://snowbrains.com/michigan-mount-bohemia-mont-ripley-opening-december-26/",
+      "source": "SnowBrains",
+      "published": "2026-12-19T05:06:13.000Z"
+    },
+    {
+      "title": "New Interviews Reveal Wider Safety Failures Behind Fatal Mt. Hood Skibowl Lift Accident",
+      "url": "https://snowbrains.com/mt-hood-skibowl-fatal-lift-accident-new-osha-findings/",
+      "source": "SnowBrains",
+      "published": "2026-12-19T04:47:57.000Z"
+    },
+    {
+      "title": "The Duffey, BC, Report: Alpine Apocrypha",
+      "url": "https://snowbrains.com/the-duffey-bc-report-alpine-apocrypha/",
+      "source": "SnowBrains",
+      "published": "2026-12-19T02:24:12.000Z"
+    },
+    {
+      "title": "Storm Skiing 12/18/2026: Japan, Where $26,000 Buys A 5-Room Ski House",
+      "url": "https://www.stormskiing.com/p/storm-skiing-12182026-japan-where",
+      "source": "Storm Skiing Journal",
+      "published": "2026-12-19T00:47:41.000Z"
+    },
+    {
+      "title": "From Counterfeit Gold to a Kicking Horse: The Unexpected Origins of 6 of North America’s Most Famous Ski Resort Names",
+      "url": "https://unofficialnetworks.com/ski-resort-name-origins/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-19T00:02:58.000Z"
+    },
+    {
+      "title": "Park City and Deer Valley, Utah: Early-Season Laps, a Return to Skiing, and Elevated Hospitality",
+      "url": "https://snowbrains.com/park-city-deer-valley-utah-ski-trip/",
+      "source": "SnowBrains",
+      "published": "2026-12-18T23:39:46.000Z"
+    },
+    {
+      "title": "Welcome to Holiday Valley",
+      "url": "https://www.skimag.com/ski-resort-life/family/welcome-to-holiday-valley/",
+      "source": "SKI Magazine",
+      "published": "2026-12-18T22:27:59.000Z"
+    },
+    {
+      "title": "8 Colleges Where You Can Study to Become a Ski Industry Professional",
+      "url": "https://unofficialnetworks.com/colleges-ski-industry-careers/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-18T22:18:06.000Z"
+    },
+    {
+      "title": "Lauren Macuga Tops Super-G Podium After Year-Long Recovery",
+      "url": "https://www.powder.com/news/lauren-macuga-super-g-win",
+      "source": "POWDER",
+      "published": "2026-12-18T20:13:40.000Z"
+    },
+    {
+      "title": "Can You Wear Headphones While Skiing Without Being A Safety Risk?",
+      "url": "https://unofficialnetworks.com/is-skiing-in-headphones-safe/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-18T19:05:22.000Z"
+    },
+    {
+      "title": "Arc’teryx Opens Snow Hub Pop-Up in Niseko, Japan, Letting Skiers Test Gear on the Mountain",
+      "url": "https://snowbrains.com/arcteryx-snow-hub-niseko-pop-up/",
+      "source": "SnowBrains",
+      "published": "2026-12-18T18:54:00.000Z"
+    },
+    {
+      "title": "Dress Like Santa Claus, and You Can Score $65 Lift Tickets at a Colorado Ski Resort This Weekend",
+      "url": "https://www.powder.com/news/colorado-ski-resort-ticket-discount-holiday-catch",
+      "source": "POWDER",
+      "published": "2026-12-18T18:49:54.000Z"
+    },
+    {
+      "title": "Your Biggest Carving Mistake, Fixed",
+      "url": "https://www.skimag.com/performance/instruction/your-biggest-carving-mistake-fixed/",
+      "source": "SKI Magazine",
+      "published": "2026-12-18T18:32:35.000Z"
+    },
+    {
+      "title": "Winter Storm Warnings: Up to Three Feet of Snow, 45 MPH Wind Gusts This Weekend",
+      "url": "https://www.powder.com/news/pacific-northwest-winter-storm-warnings",
+      "source": "POWDER",
+      "published": "2026-12-18T18:24:01.000Z"
+    },
+    {
+      "title": "Top 9 North American Ski Resorts With the Deepest Snow Right Now",
+      "url": "https://snowbrains.com/north-america-deepest-snow-ski-resorts-december-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-18T18:07:07.000Z"
+    },
+    {
+      "title": "Park City Mountain Resort To Host Santa Event Despite Cancellation Threats By Prince",
+      "url": "https://unofficialnetworks.com/park-city-santa-prince-change/",
+      "source": "Unofficial Networks",
+      "published": "2026-12-18T18:02:37.000Z"
+    },
     {
       "title": "World’s First Rotating Ski Tunnel Installs Massive 41-Foot-Tall Steel Ring Ahead of 2027 Opening",
       "url": "https://unofficialnetworks.com/worlds-first-rotating-ski-tunnel-steel-ring-2027/",
@@ -99,7 +213,7 @@
       "published": "2026-12-18T08:04:20.000Z"
     },
     {
-      "title": "“If You Build It, They Will Come”: North Carolina Skier Builds Backyard Double Black Diamond Run with Snowmaking",
+      "title": "“If You Build It, They Will Come:” North Carolina Skier Builds Backyard Double Black Diamond Run with Snowmaking",
       "url": "https://snowbrains.com/north-carolina-skier-builds-double-black-diamond-ski-run-backyard/",
       "source": "SnowBrains",
       "published": "2026-12-18T05:59:22.000Z"
@@ -165,58 +279,10 @@
       "published": "2026-12-17T18:36:20.000Z"
     },
     {
-      "title": "Snowbird Announces First-Ever Women’s Ski Week For March 2027",
-      "url": "https://unofficialnetworks.com/snowbird-host-womens-ski-week/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-17T18:18:38.000Z"
-    },
-    {
       "title": "US Ski Team Reveals Freeride Coach, and He Has 17 Years of Competitive Experience",
       "url": "https://www.powder.com/news/us-ski-team-reveals-freeride-coach",
       "source": "POWDER",
       "published": "2026-12-17T17:49:35.000Z"
-    },
-    {
-      "title": "18 Celebrities Who Are Surprisingly Good At Skiing",
-      "url": "https://unofficialnetworks.com/celebrities-who-ski/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-17T17:13:13.000Z"
-    },
-    {
-      "title": "Colorado Skiers Get Visit From Deputies After Building Unauthorized Ski Jump On Private Property",
-      "url": "https://unofficialnetworks.com/skiers-build-unauthorized-ski-jump/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-17T16:51:14.000Z"
-    },
-    {
-      "title": "Two Iowa Ski Resorts Are Preparing to Open This Weekend",
-      "url": "https://unofficialnetworks.com/iowa-ski-resorts-opening-this-weekend/",
-      "source": "Unofficial Networks",
-      "published": "2026-12-17T16:35:45.000Z"
-    },
-    {
-      "title": "FIS Freestyle World Cup Returns to Waterville Valley, NH",
-      "url": "https://snowbrains.com/fis-freestyle-world-cup-returns-to-waterville-valley-nh/",
-      "source": "SnowBrains",
-      "published": "2026-12-17T16:24:39.000Z"
-    },
-    {
-      "title": "Where You’ll Still Be Skiing in 2050: North America’s 10 Most Climate-Resilient Ski Resorts",
-      "url": "https://snowbrains.com/most-climate-resilient-ski-resorts-north-america/",
-      "source": "SnowBrains",
-      "published": "2026-12-17T15:59:44.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: 2-3 Feet of Snow by Sunday in the Pacific Northwest Cascades",
-      "url": "https://snowbrains.com/snowbrains-forecast-2-3-feet-of-snow-by-sunday-in-the-pacific-northwest-cascades/",
-      "source": "SnowBrains",
-      "published": "2026-12-17T14:09:57.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Sunday Powder Favors Northern Idaho in the Northern Rockies",
-      "url": "https://snowbrains.com/snowbrains-forecast-sunday-powder-favors-northern-idaho-in-the-northern-rockies/",
-      "source": "SnowBrains",
-      "published": "2026-12-17T14:05:32.000Z"
     },
     {
       "title": "Looking for the Old Whistler? You’ll Find It in Creekside.",
@@ -249,58 +315,10 @@
       "published": "2026-12-17T10:00:00.000Z"
     },
     {
-      "title": "Top 7 European Ski Resorts With the Deepest Snow Right Now — Week 3, 2026-27 Season",
-      "url": "https://snowbrains.com/europe-deepest-ski-resorts-week-3-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-17T08:36:52.000Z"
-    },
-    {
-      "title": "Mount Baker, WA, Will Finally Open This Weekend After a Warm Start to Winter",
-      "url": "https://snowbrains.com/mtbaker-wa-opens-dec19-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-17T07:57:21.000Z"
-    },
-    {
-      "title": "Sun Valley, ID, Opens New Lookout Express Chairlift on Bald Mountain",
-      "url": "https://snowbrains.com/sun-valley-opens-new-lookout-express/",
-      "source": "SnowBrains",
-      "published": "2026-12-17T07:32:40.000Z"
-    },
-    {
       "title": "What to Wear Skiing This Season, According to Gen Z",
       "url": "https://www.skimag.com/gear/ski-apparel/gen-z-ski-fashion-trends/",
       "source": "SKI Magazine",
       "published": "2026-12-16T20:01:44.000Z"
-    },
-    {
-      "title": "Matchstick Productions Releases Full Archival Ski Movie for Free on YouTube",
-      "url": "https://www.powder.com/news/matchstick-productions-full-length-film-archive-youtube",
-      "source": "POWDER",
-      "published": "2026-12-16T19:06:36.000Z"
-    },
-    {
-      "title": "Fundraising Exceeds $600,000 for Montana Ski Area Scorched by Fire",
-      "url": "https://www.powder.com/news/fundraising-exceeds-600k-maverick-mountain-fire",
-      "source": "POWDER",
-      "published": "2026-12-16T18:38:08.000Z"
-    },
-    {
-      "title": "Satisfying Mogul Smoothing Videos Are ASMR for Skiers (Watch)",
-      "url": "https://www.powder.com/news/snowcat-videos-skiers-asmr",
-      "source": "POWDER",
-      "published": "2026-12-16T17:55:55.000Z"
-    },
-    {
-      "title": "After Slow Start, Washington's Snowiest Ski Area Confirms 26/27 Opening Day",
-      "url": "https://www.powder.com/news/mt-baker-26-opening-day",
-      "source": "POWDER",
-      "published": "2026-12-16T17:54:11.000Z"
-    },
-    {
-      "title": "Oasis Claims Shareholders Elected Former Disney CEO To Vail Resorts Board",
-      "url": "https://www.powder.com/news/oasis-claims-bob-chapek-elected-vail-board",
-      "source": "POWDER",
-      "published": "2026-12-16T16:28:04.000Z"
     },
     {
       "title": "Storm Skiing 12/15/2026: Ticket Theft & Tyrol Basin",
@@ -349,24 +367,6 @@
       "url": "https://www.stormskiing.com/p/ski-norway-sweden-finland-scotland",
       "source": "Storm Skiing Journal",
       "published": "2026-12-14T15:33:55.000Z"
-    },
-    {
-      "title": "Best Ski Accessories: The Gear That Earned MVP Status at SKI Test",
-      "url": "https://www.skimag.com/gear/best-ski-accessories-ski-test/",
-      "source": "SKI Magazine",
-      "published": "2026-12-12T13:00:17.000Z"
-    },
-    {
-      "title": "Your Input Requested for a Very Special Episode",
-      "url": "https://www.stormskiing.com/p/your-input-requested-for-a-very-special",
-      "source": "Storm Skiing Journal",
-      "published": "2026-12-12T12:23:12.000Z"
-    },
-    {
-      "title": "What Type of Workout is Downhill Skiing?",
-      "url": "https://www.skimag.com/performance/fitness/what-type-of-workout-is-downhill-skiing/",
-      "source": "SKI Magazine",
-      "published": "2026-12-11T18:39:27.000Z"
     }
   ]
 }
