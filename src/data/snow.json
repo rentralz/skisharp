@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:00:49.196Z",
+  "updated": "2026-12-19T17:07:08.685Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -57,22 +57,22 @@
       "region": "Wyoming",
       "elevationM": 2384,
       "daily": [
-        3.6,
+        3.4,
         0.3,
         3.3
       ],
-      "next3": 7.2
+      "next3": 7
     },
     {
       "name": "Big Sky",
       "region": "Montana",
       "elevationM": 2819,
       "daily": [
-        1.5,
+        1.4,
         0.5,
         4.4
       ],
-      "next3": 6.4
+      "next3": 6.2
     },
     {
       "name": "Palisades Tahoe",
