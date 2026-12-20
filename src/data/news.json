@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-19T17:07:08.527Z",
+  "lastScanned": "2026-12-20T12:00:45.098Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,60 @@
     "Storm Skiing Journal": 15
   },
   "items": [
+    {
+      "title": "The 5 Best Places in the World to Heli-Ski",
+      "url": "https://snowbrains.com/the-5-best-places-in-the-world-to-heli-ski/",
+      "source": "SnowBrains",
+      "published": "2026-12-20T11:45:46.000Z"
+    },
+    {
+      "title": "The 5 Best New Lifts and Terrain Expansions for Expert Skiers This Winter",
+      "url": "https://www.powder.com/news/best-new-lifts-terrain-expansions-expert-skiers",
+      "source": "POWDER",
+      "published": "2026-12-20T11:16:00.000Z"
+    },
+    {
+      "title": "A Look Underground: Behind the Scenes of ‘Dweller’, Sam Kuch’s Directorial Debut",
+      "url": "https://www.powder.com/news/sam-kuch-dweller-ski-movie",
+      "source": "POWDER",
+      "published": "2026-12-20T10:14:00.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Up to 17 cm in Europe’s French Alps Through Tuesday",
+      "url": "https://snowbrains.com/snowbrains-forecast-up-to-17-cm-in-europes-french-alps-through-tuesday/",
+      "source": "SnowBrains",
+      "published": "2026-12-20T08:04:13.000Z"
+    },
+    {
+      "title": "U.S. Snowboarder Alessandro Barbieri Wins Halfpipe World Cup at Copper Mountain, CO, Ending 7-Year Drought for Team USA",
+      "url": "https://snowbrains.com/u-s-snowboarder-alessandro-barbieri-wins-halfpipe-world-cup-at-copper-mountain-co-ending-7-year-drought-for-team-usa/",
+      "source": "SnowBrains",
+      "published": "2026-12-20T07:29:39.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Utah’s Cottonwoods Could See 12-17 Inches Monday through Wednesday",
+      "url": "https://snowbrains.com/snowbrains-forecast-utahs-cottonwoods-could-see-12-17-inches-monday-through-wednesday/",
+      "source": "SnowBrains",
+      "published": "2026-12-20T02:07:41.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Monday Powder in Hakuba, Japan, Before Snow Shifts to Hokkaido",
+      "url": "https://snowbrains.com/snowbrains-forecast-monday-powder-in-hakuba-japan-before-snow-shifts-to-hokkaido/",
+      "source": "SnowBrains",
+      "published": "2026-12-20T02:03:35.000Z"
+    },
+    {
+      "title": "Hunter Mountain in New York Opens for the 2026-27 Season",
+      "url": "https://snowbrains.com/hunter-mountain-in-new-york-opens-for-the-2026-27-season/",
+      "source": "SnowBrains",
+      "published": "2026-12-19T20:19:56.000Z"
+    },
+    {
+      "title": "Camelback Mountain Announces It Will Be the First Ski Resort to Open in Pennsylvania",
+      "url": "https://snowbrains.com/camelback-mountain-announces-it-will-be-the-first-ski-resort-to-open-in-pennsylvania/",
+      "source": "SnowBrains",
+      "published": "2026-12-19T20:14:41.000Z"
+    },
     {
       "title": "Former Disney CEO Officially Wins Seat on Vail Resorts’ Board Following Controversial Shareholder Battle",
       "url": "https://unofficialnetworks.com/bob-chapek-vail-resorts-board-seat/",
@@ -81,12 +135,6 @@
       "published": "2026-12-19T04:47:57.000Z"
     },
     {
-      "title": "The Duffey, BC, Report: Alpine Apocrypha",
-      "url": "https://snowbrains.com/the-duffey-bc-report-alpine-apocrypha/",
-      "source": "SnowBrains",
-      "published": "2026-12-19T02:24:12.000Z"
-    },
-    {
       "title": "Storm Skiing 12/18/2026: Japan, Where $26,000 Buys A 5-Room Ski House",
       "url": "https://www.stormskiing.com/p/storm-skiing-12182026-japan-where",
       "source": "Storm Skiing Journal",
@@ -97,12 +145,6 @@
       "url": "https://unofficialnetworks.com/ski-resort-name-origins/",
       "source": "Unofficial Networks",
       "published": "2026-12-19T00:02:58.000Z"
-    },
-    {
-      "title": "Park City and Deer Valley, Utah: Early-Season Laps, a Return to Skiing, and Elevated Hospitality",
-      "url": "https://snowbrains.com/park-city-deer-valley-utah-ski-trip/",
-      "source": "SnowBrains",
-      "published": "2026-12-18T23:39:46.000Z"
     },
     {
       "title": "Welcome to Holiday Valley",
@@ -129,12 +171,6 @@
       "published": "2026-12-18T19:05:22.000Z"
     },
     {
-      "title": "Arc’teryx Opens Snow Hub Pop-Up in Niseko, Japan, Letting Skiers Test Gear on the Mountain",
-      "url": "https://snowbrains.com/arcteryx-snow-hub-niseko-pop-up/",
-      "source": "SnowBrains",
-      "published": "2026-12-18T18:54:00.000Z"
-    },
-    {
       "title": "Dress Like Santa Claus, and You Can Score $65 Lift Tickets at a Colorado Ski Resort This Weekend",
       "url": "https://www.powder.com/news/colorado-ski-resort-ticket-discount-holiday-catch",
       "source": "POWDER",
@@ -151,12 +187,6 @@
       "url": "https://www.powder.com/news/pacific-northwest-winter-storm-warnings",
       "source": "POWDER",
       "published": "2026-12-18T18:24:01.000Z"
-    },
-    {
-      "title": "Top 9 North American Ski Resorts With the Deepest Snow Right Now",
-      "url": "https://snowbrains.com/north-america-deepest-snow-ski-resorts-december-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-18T18:07:07.000Z"
     },
     {
       "title": "Park City Mountain Resort To Host Santa Event Despite Cancellation Threats By Prince",
@@ -177,12 +207,6 @@
       "published": "2026-12-18T17:34:46.000Z"
     },
     {
-      "title": "Fatal Titlis, Switzerland, Gondola Crash Came After Over 2 Hours Under Wind Alarm, Report Finds",
-      "url": "https://snowbrains.com/titlis-gondola-crash-sust-report-wind-alarm/",
-      "source": "SnowBrains",
-      "published": "2026-12-18T17:21:18.000Z"
-    },
-    {
       "title": "Think Cat Skiing Is Too Expensive? These 5 Resorts Will Surprise You.",
       "url": "https://www.skimag.com/adventure/cat-skiing/affordable-cat-skiing-north-america/",
       "source": "SKI Magazine",
@@ -195,22 +219,10 @@
       "published": "2026-12-18T17:05:09.000Z"
     },
     {
-      "title": "Vail Resorts Restarts Cloud Seeding in Colorado for First Time Since 2020",
-      "url": "https://snowbrains.com/vail-cloud-seeding-returns-2026-27/",
-      "source": "SnowBrains",
-      "published": "2026-12-18T17:01:43.000Z"
-    },
-    {
       "title": "Boston Skiers Can Get Their Skis Tuned Without Leaving Home Thanks To This Mobile Tune Shop",
       "url": "https://unofficialnetworks.com/mobile-ski-tune-shop-boston/",
       "source": "Unofficial Networks",
       "published": "2026-12-18T16:42:30.000Z"
-    },
-    {
-      "title": "USA’s Lauren Macuga Dominates Super-G at St. Moritz, Switzerland, as Snow and Fog Disrupt Race",
-      "url": "https://snowbrains.com/usas-lauren-macuga-dominates-super-g-at-st-moritz-switzerland-as-snow-and-fog-disrupt-race/",
-      "source": "SnowBrains",
-      "published": "2026-12-18T16:38:21.000Z"
     },
     {
       "title": "NOAA Outlook Favors Wetter Conditions Across Parts of the West for January Through March",
@@ -301,18 +313,6 @@
       "url": "https://www.powder.com/news/celebrities-race-olympians-deer-valley",
       "source": "POWDER",
       "published": "2026-12-17T10:16:00.000Z"
-    },
-    {
-      "title": "The 10 Best Lines From the Freeride World Tour 2026 Knocked Our Ski Socks Off",
-      "url": "https://www.powder.com/news/10-best-lines-freeride-world-tour-2026",
-      "source": "POWDER",
-      "published": "2026-12-17T10:15:00.000Z"
-    },
-    {
-      "title": "Watch: Wild Graphics Aren't the Only Thing That Makes Völkl's New Ski Stand Out",
-      "url": "https://www.powder.com/gear/video-review-volkl-revolt-112",
-      "source": "POWDER",
-      "published": "2026-12-17T10:00:00.000Z"
     },
     {
       "title": "What to Wear Skiing This Season, According to Gen Z",
