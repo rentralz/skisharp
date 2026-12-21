@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-21T12:00:50.675Z",
-  "totalDeals": 49,
+  "lastScanned": "2026-12-21T21:04:30.931Z",
+  "totalDeals": 50,
   "sourceStats": {
     "reddit": 0,
     "slickdeals": 151,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "MEALNET Women's Fleece Balaclava Ski Mask w/ Neck Warmer (Various) from $4.49 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20568825-mealnet-women-s-fleece-balaclava-ski-mask-w-neck-warmer-various-from-4-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "accessories",
+      "posted": "2026-12-21T18:22:14.000Z"
+    },
     {
       "title": "Cethrio 3-in-1 Double-Layer Fleece Winter Hood & Windproof Balaclava (Pink) $5.00 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20557695-cethrio-3-in-1-double-layer-fleece-winter-hood-windproof-balaclava-pink-5-00-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -309,7 +317,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -318,7 +326,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -327,7 +335,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -336,7 +344,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -345,7 +353,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -354,7 +362,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -363,7 +371,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -372,7 +380,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -381,7 +389,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -390,7 +398,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -399,7 +407,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     },
     {
@@ -408,7 +416,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-21T12:00:50.672Z",
+      "posted": "2026-12-21T21:04:30.928Z",
       "isAmazonSearch": true
     }
   ]
