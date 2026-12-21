@@ -47,7 +47,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] edge-control-basics: 2026-12-15
 - [x] snowboard-garlands: 2026-12-16
 - [x] long-radius-turns: 2026-12-17
-- [ ] fore-aft-balance
+- [x] fore-aft-balance: 2026-12-21
 - [ ] weight-transfer
 - [ ] flat-light-skiing
 - [ ] night-skiing

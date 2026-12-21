@@ -11,6 +11,7 @@ import edgeControlBasics from "./edge-control-basics";
 import emergencyStop from "./emergency-stop";
 import fallLineAwareness from "./fall-line-awareness";
 import fallingLeaf from "./falling-leaf";
+import foreAftBalance from "./fore-aft-balance";
 import garlandExercise from "./garland-exercise";
 import gettingUp from "./getting-up";
 import herringbone from "./herringbone";
@@ -65,6 +66,7 @@ const GUIDES: TechniqueGuide[] = [
   emergencyStop,
   fallLineAwareness,
   fallingLeaf,
+  foreAftBalance,
   garlandExercise,
   gettingUp,
   herringbone,
