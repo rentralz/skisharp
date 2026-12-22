@@ -53,6 +53,7 @@ import traverseTechnique from "./traverse-technique";
 import treeSkiing from "./tree-skiing";
 import wedgeChristie from "./wedge-christie";
 import wedgeTurns from "./wedge-turns";
+import weightTransfer from "./weight-transfer";
 
 const GUIDES: TechniqueGuide[] = [
   athleticStance,
@@ -108,6 +109,7 @@ const GUIDES: TechniqueGuide[] = [
   treeSkiing,
   wedgeChristie,
   wedgeTurns,
+  weightTransfer,
 ];
 
 const guidesBySlug = new Map<string, TechniqueGuide>();
