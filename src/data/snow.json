@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T21:04:31.721Z",
+  "updated": "2026-12-22T12:00:46.583Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
-    "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "resorts": [
     {
@@ -13,99 +13,99 @@
       "region": "Utah",
       "elevationM": 2987,
       "daily": [
-        4.7,
-        3.8,
-        0.1
+        6.1,
+        0.1,
+        0
       ],
-      "next3": 8.6
+      "next3": 6.2
     },
     {
       "name": "Park City",
       "region": "Utah",
       "elevationM": 2743,
       "daily": [
-        2.4,
-        2.3,
+        4.3,
+        0,
         0
       ],
-      "next3": 4.7
+      "next3": 4.3
     },
     {
       "name": "Vail",
       "region": "Colorado",
       "elevationM": 3005,
       "daily": [
-        2.5,
-        3.8,
-        0.2
+        3.3,
+        0.4,
+        0
       ],
-      "next3": 6.5
+      "next3": 3.7
     },
     {
       "name": "Breckenridge",
       "region": "Colorado",
       "elevationM": 3291,
       "daily": [
-        1.1,
-        4.2,
-        0.1
+        4.4,
+        0.5,
+        0
       ],
-      "next3": 5.4
+      "next3": 4.8
     },
     {
       "name": "Jackson Hole",
       "region": "Wyoming",
       "elevationM": 2384,
       "daily": [
-        1.9,
-        1.9,
-        0
+        1.5,
+        0,
+        0.5
       ],
-      "next3": 3.8
+      "next3": 1.9
     },
     {
       "name": "Big Sky",
       "region": "Montana",
       "elevationM": 2819,
       "daily": [
-        0.5,
-        0.4,
-        0
+        0.9,
+        0,
+        0.2
       ],
-      "next3": 0.9
+      "next3": 1.1
     },
     {
       "name": "Palisades Tahoe",
       "region": "California",
       "elevationM": 2251,
       "daily": [
-        1.5,
         0,
-        0
+        0,
+        2.1
       ],
-      "next3": 1.5
+      "next3": 2.1
     },
     {
       "name": "Mammoth Mountain",
       "region": "California",
       "elevationM": 3009,
       "daily": [
-        2.4,
         0,
-        0
+        0,
+        0.2
       ],
-      "next3": 2.4
+      "next3": 0.2
     },
     {
       "name": "Killington",
       "region": "Vermont",
       "elevationM": 792,
       "daily": [
-        0.3,
+        0,
         0,
         0
       ],
-      "next3": 0.3
+      "next3": 0
     }
   ]
 }

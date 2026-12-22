@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2026-12-21T21:04:30.931Z",
-  "totalDeals": 50,
+  "lastScanned": "2026-12-22T12:00:45.522Z",
+  "totalDeals": 49,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 151,
+    "slickdeals": 154,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Ozark Trail Girls Outdoor Snow Ski Gloves $3.99",
+      "url": "https://slickdeals.net/f/20572500-ozark-trail-girls-outdoor-snow-ski-gloves-3-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-12-22T09:44:46.000Z"
+    },
+    {
+      "title": "Ski/Snowboard Goggles with Push-Open Ventilation for Men, Women & Youth $19.99",
+      "url": "https://slickdeals.net/f/20572116-ski-snowboard-goggles-with-push-open-ventilation-for-men-women-youth-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "goggles",
+      "posted": "2026-12-22T07:09:55.000Z"
+    },
     {
       "title": "MEALNET Women's Fleece Balaclava Ski Mask w/ Neck Warmer (Various) from $4.49 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20568825-mealnet-women-s-fleece-balaclava-ski-mask-w-neck-warmer-various-from-4-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -22,14 +38,6 @@
       "sourceIcon": "💰",
       "category": "accessories",
       "posted": "2026-12-19T01:10:27.000Z"
-    },
-    {
-      "title": "Ski/Snowboard Goggles with Push-Open Ventilation for Men, Women & Youth |$19.99",
-      "url": "https://slickdeals.net/f/20556516-ski-snowboard-goggles-with-push-open-ventilation-for-men-women-youth-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "goggles",
-      "posted": "2026-12-18T20:38:34.000Z"
     },
     {
       "title": "YANIKY Balaclava Thermal Windproof Fleece Ski Face Mask for Men $6.62 AC",
@@ -256,14 +264,6 @@
       "posted": "2026-12-07T16:17:59.000Z"
     },
     {
-      "title": "LOMON Balaclava Thermal Sherpa Hood Fleece Winter Face Ski Mask with Adjustable Drawstring, Black $9.99 AC",
-      "url": "https://slickdeals.net/f/20491920-lomon-balaclava-thermal-sherpa-hood-fleece-winter-face-ski-mask-with-adjustable-drawstring-black-9-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "baselayers",
-      "posted": "2026-12-07T15:59:08.000Z"
-    },
-    {
       "title": "JOYPICKS Men's & Women's Windproof Fleece-Lined Balaclava Ski Mask (Various Colors) $6.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20482023-joypicks-men-s-women-s-windproof-fleece-lined-balaclava-ski-mask-various-colors-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -288,14 +288,6 @@
       "posted": "2026-12-03T23:11:46.000Z"
     },
     {
-      "title": "Obermeyer Men's A.M.F. Insulated Ski Jacket (2 Colors) $199.49 + Free Shipping w/ REI Membership or on $100+",
-      "url": "https://slickdeals.net/f/20456820-obermeyer-men-s-a-m-f-insulated-ski-jacket-2-colors-199-49-free-shipping-w-rei-membership-or-on-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "jackets",
-      "posted": "2026-12-01T21:40:44.000Z"
-    },
-    {
       "title": "3-Pairs Coclothy Merino Wool Blend Ski Socks (Men's 8–11 / Women's 9.5–12, Various Colors) $8.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20397309-3-pairs-coclothy-merino-wool-blend-ski-socks-men-s-8-11-women-s-9-5-12-various-colors-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -317,7 +309,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -326,7 +318,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -335,7 +327,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -344,7 +336,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -353,7 +345,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -362,7 +354,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -371,7 +363,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -380,7 +372,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -389,7 +381,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -398,7 +390,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -407,7 +399,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     },
     {
@@ -416,7 +408,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-21T21:04:30.928Z",
+      "posted": "2026-12-22T12:00:45.519Z",
       "isAmazonSearch": true
     }
   ]
