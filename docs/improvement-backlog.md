@@ -49,7 +49,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] long-radius-turns: 2026-12-17
 - [x] fore-aft-balance: 2026-12-21
 - [x] weight-transfer: 2026-12-22
-- [ ] flat-light-skiing
+- [x] flat-light-skiing: 2026-12-23
 - [ ] night-skiing
 - [ ] outside-ski-pressure
 - [ ] short-turns
