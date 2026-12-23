@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-22T19:21:07.641Z",
+  "lastScanned": "2026-12-23T12:00:52.063Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,72 @@
     "Storm Skiing Journal": 15
   },
   "items": [
+    {
+      "title": "The POWDER Staff Debates: Is A Bigger Ski Quiver Actually Better?",
+      "url": "https://www.powder.com/news/powder-staff-debates-ski-quivers",
+      "source": "POWDER",
+      "published": "2026-12-23T11:39:00.000Z"
+    },
+    {
+      "title": "The Biggest Cliff Ever Hit By a Skier Is Actually 70 Feet Taller Than Originally Thought",
+      "url": "https://www.powder.com/news/julian-carr-biggest-cliff-ski-jump-ever",
+      "source": "POWDER",
+      "published": "2026-12-23T11:28:00.000Z"
+    },
+    {
+      "title": "Missing 61-Year-Old Snowboarder Found Deceased Out-of-Bounds at Mount Baker Ski Area, WA",
+      "url": "https://snowbrains.com/missing-61-year-old-snowboarder-found-deceased-out-of-bounds-at-mount-baker-ski-area-wa/",
+      "source": "SnowBrains",
+      "published": "2026-12-23T11:17:21.000Z"
+    },
+    {
+      "title": "Rain or Shine: Bend's Urban Skiing \"Variety Show\" Kicks Off With Big Crowds",
+      "url": "https://www.powder.com/news/the-variety-show-urban-freeski-bend",
+      "source": "POWDER",
+      "published": "2026-12-23T10:51:00.000Z"
+    },
+    {
+      "title": "Congress Passes Snowpack Monitoring Bill Backed by Ski Areas, Sending It to the President",
+      "url": "https://snowbrains.com/snowpack-monitoring-bill-passes-congress/",
+      "source": "SnowBrains",
+      "published": "2026-12-23T09:45:16.000Z"
+    },
+    {
+      "title": "Big White, BC, Opens Gem Lake Express as Base Tops 1 Meter and Holiday Occupancy Hits 97%",
+      "url": "https://snowbrains.com/big-white-gem-lake-express-opens-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-23T08:51:07.000Z"
+    },
+    {
+      "title": "Dreaming of a European Ski Trip? Here’s How to Choose Your Resort",
+      "url": "https://snowbrains.com/dreaming-of-a-european-ski-trip-heres-how-to-choose-your-resort/",
+      "source": "SnowBrains",
+      "published": "2026-12-23T08:13:36.000Z"
+    },
+    {
+      "title": "Jackson Hole, WY, Report: 7 Degrees, White Noses, a Mandatory Air, & 2-Turn Face Shots",
+      "url": "https://snowbrains.com/jackson-hole-face-shots-dec-22-2026/",
+      "source": "SnowBrains",
+      "published": "2026-12-23T05:15:24.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Christmas Powder in Idaho Leads the Northern Rockies (MT/WY/ID)",
+      "url": "https://snowbrains.com/snowbrains-forecast-christmas-powder-in-idaho-leads-the-northern-rockies-mt-wy-id/",
+      "source": "SnowBrains",
+      "published": "2026-12-23T02:05:09.000Z"
+    },
+    {
+      "title": "Bogus Basin – Seeing How the Largest Non-Profit Ski Area Works with GM Brad Wilson | SnowBrains Podcast Ep. 117",
+      "url": "https://snowbrains.com/snowbrains-podcast-bogus-basin/",
+      "source": "SnowBrains",
+      "published": "2026-12-22T23:00:38.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Christmas Eve Powder Favors Interior British Columbia Over Alberta",
+      "url": "https://snowbrains.com/snowbrains-forecast-christmas-eve-powder-favors-interior-british-columbia-over-alberta/",
+      "source": "SnowBrains",
+      "published": "2026-12-22T20:04:23.000Z"
+    },
     {
       "title": "Utah Ski Resort Announces Opening Date For New High-Speed Chairlift",
       "url": "https://unofficialnetworks.com/sundance-new-chairlift-premiere/",
@@ -177,42 +243,6 @@
       "published": "2026-12-22T10:54:00.000Z"
     },
     {
-      "title": "North America’s Snowiest Ski Resorts So Far This Season, Ranked",
-      "url": "https://snowbrains.com/north-america-snowiest-ski-resorts-december-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-22T10:19:15.000Z"
-    },
-    {
-      "title": "A New Era in Action Sports: The X Games League",
-      "url": "https://snowbrains.com/a-new-era-in-action-sports-the-x-games-league/",
-      "source": "SnowBrains",
-      "published": "2026-12-22T09:30:27.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Christmas Powder for Europe’s Alps With 35-52 cm in Austria’s Ötztal",
-      "url": "https://snowbrains.com/snowbrains-forecast-christmas-powder-for-europes-alps-with-35-52-cm-in-austrias-otztal/",
-      "source": "SnowBrains",
-      "published": "2026-12-22T08:03:21.000Z"
-    },
-    {
-      "title": "Jackson Hole, WY, Report: Blower Powder, 50mph Winds, & Pronghorns on the Darkest Day of the Year",
-      "url": "https://snowbrains.com/jackson-hole-blower-powder-dec-21-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-22T05:48:20.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: A Foot of Snow in Northwest Wisconsin by Christmas Eve as a Storm Sweeps the Midwest",
-      "url": "https://snowbrains.com/snowbrains-forecast-a-foot-of-snow-in-northwest-wisconsin-by-christmas-eve-as-a-storm-sweeps-the-midwest/",
-      "source": "SnowBrains",
-      "published": "2026-12-22T02:07:46.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Japan’s Christmas Weekend Powder Favors Hokkaido and Myoko",
-      "url": "https://snowbrains.com/snowbrains-forecast-japans-christmas-weekend-powder-favors-hokkaido-and-myoko/",
-      "source": "SnowBrains",
-      "published": "2026-12-22T02:03:38.000Z"
-    },
-    {
       "title": "This Montana Ski Resort Currently Has The Most Open Terrain In North America",
       "url": "https://unofficialnetworks.com/big-sky-most-open-terrain/",
       "source": "Unofficial Networks",
@@ -267,12 +297,6 @@
       "published": "2026-12-21T17:55:10.000Z"
     },
     {
-      "title": "More Than 300 Gather in French Alps for Torchlight Memorial to Freeride Skier Juliette Willmann",
-      "url": "https://snowbrains.com/pra-loup-memorial-juliette-willmann/",
-      "source": "SnowBrains",
-      "published": "2026-12-21T17:11:07.000Z"
-    },
-    {
       "title": "Pat McAfee Goes Skiing at Quaint Ski Resort Founded by Robert Redford",
       "url": "https://www.powder.com/news/pat-mcafee-skiing-utah-sundance",
       "source": "POWDER",
@@ -283,12 +307,6 @@
       "url": "https://www.powder.com/news/avalanche-kills-snowmobiler-in-canada",
       "source": "POWDER",
       "published": "2026-12-21T14:20:10.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Pacific Northwest Cascades Get Up to 51 Inches by Christmas",
-      "url": "https://snowbrains.com/snowbrains-forecast-pacific-northwest-cascades-get-up-to-51-inches-by-christmas/",
-      "source": "SnowBrains",
-      "published": "2026-12-21T14:05:31.000Z"
     },
     {
       "title": "Where To Ski and What To Do at Grand Targhee",
@@ -319,24 +337,6 @@
       "url": "https://www.powder.com/news/best-new-lifts-terrain-expansions-expert-skiers",
       "source": "POWDER",
       "published": "2026-12-20T11:16:00.000Z"
-    },
-    {
-      "title": "A Look Underground: Behind the Scenes of ‘Dweller’, Sam Kuch’s Directorial Debut",
-      "url": "https://www.powder.com/news/sam-kuch-dweller-ski-movie",
-      "source": "POWDER",
-      "published": "2026-12-20T10:14:00.000Z"
-    },
-    {
-      "title": "'Ripple', a New Ski Film Made by Lake Tahoe Locals Is Now Free To Watch on YouTube",
-      "url": "https://www.powder.com/news/ripple-ski-movie-watch",
-      "source": "POWDER",
-      "published": "2026-12-19T11:45:00.000Z"
-    },
-    {
-      "title": "New Ski Video Games Are Everywhere Now. These 4 Are Worth Playing.",
-      "url": "https://www.powder.com/news/best-new-ski-video-games",
-      "source": "POWDER",
-      "published": "2026-12-19T11:23:00.000Z"
     },
     {
       "title": "Storm Skiing 12/18/2026: Japan, Where $26,000 Buys A 5-Room Ski House",
