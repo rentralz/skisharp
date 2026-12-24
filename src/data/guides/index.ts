@@ -23,6 +23,7 @@ import kickTurn from "./kick-turn";
 import linkedTurns from "./linked-turns";
 import longRadiusTurns from "./long-radius-turns";
 import mogulAbsorption from "./mogul-absorption";
+import nightSkiing from "./night-skiing";
 import parallelTurns from "./parallel-turns";
 import pizzaToFrenchFries from "./pizza-to-french-fries";
 import polePlanting from "./pole-planting";
@@ -80,6 +81,7 @@ const GUIDES: TechniqueGuide[] = [
   linkedTurns,
   longRadiusTurns,
   mogulAbsorption,
+  nightSkiing,
   parallelTurns,
   pizzaToFrenchFries,
   polePlanting,

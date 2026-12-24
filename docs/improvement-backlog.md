@@ -50,7 +50,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] fore-aft-balance: 2026-12-21
 - [x] weight-transfer: 2026-12-22
 - [x] flat-light-skiing: 2026-12-23
-- [ ] night-skiing
+- [x] night-skiing: 2026-12-24
 - [ ] outside-ski-pressure
 - [ ] short-turns
 - [ ] snowboard-basic-carving
