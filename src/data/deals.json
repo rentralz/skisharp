@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2026-12-23T19:00:50.805Z",
-  "totalDeals": 50,
+  "lastScanned": "2026-12-24T12:00:48.453Z",
+  "totalDeals": 52,
   "sourceStats": {
     "reddit": 0,
     "slickdeals": 156,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "$6 Walmart Ozark Trail Girls Technical Ski Gloves, Sizes S-XL in Pink or Pale Green",
+      "url": "https://slickdeals.net/f/20581368-6-walmart-ozark-trail-girls-technical-ski-gloves-sizes-s-xl-in-pink-or-pale-green?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-12-24T02:00:37.000Z"
+    },
+    {
+      "title": "PISIQI Womens Long Johns Set Base Layer Fleece Lined Thermal Underwear $15.99 AC",
+      "url": "https://slickdeals.net/f/20580501-pisiqi-womens-long-johns-set-base-layer-fleece-lined-thermal-underwear-15-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-12-23T21:30:24.000Z"
+    },
     {
       "title": "Ymomode Kids' Waterproof Snow Ski Gloves (Various) $5.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20575869-ymomode-kids-waterproof-snow-ski-gloves-various-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -317,7 +333,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -326,7 +342,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -335,7 +351,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -344,7 +360,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -353,7 +369,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -362,7 +378,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -371,7 +387,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -380,7 +396,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -389,7 +405,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -398,7 +414,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -407,7 +423,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     },
     {
@@ -416,7 +432,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-23T19:00:50.802Z",
+      "posted": "2026-12-24T12:00:48.449Z",
       "isAmazonSearch": true
     }
   ]
