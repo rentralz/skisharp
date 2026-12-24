@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-24T12:00:48.453Z",
-  "totalDeals": 52,
+  "lastScanned": "2026-12-24T18:45:49.253Z",
+  "totalDeals": 53,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 156,
+    "slickdeals": 159,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Thermal Underwear for Men - Fleece Lined Base Layer Long Johns Set w/ Promo Code $12.99 w/ Prime",
+      "url": "https://slickdeals.net/f/20583930-thermal-underwear-for-men-fleece-lined-base-layer-long-johns-set-w-promo-code-12-99-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-12-24T16:20:32.000Z"
+    },
     {
       "title": "$6 Walmart Ozark Trail Girls Technical Ski Gloves, Sizes S-XL in Pink or Pale Green",
       "url": "https://slickdeals.net/f/20581368-6-walmart-ozark-trail-girls-technical-ski-gloves-sizes-s-xl-in-pink-or-pale-green?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -333,7 +341,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -342,7 +350,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -351,7 +359,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -360,7 +368,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -369,7 +377,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -378,7 +386,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -387,7 +395,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -396,7 +404,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -405,7 +413,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -414,7 +422,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -423,7 +431,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     },
     {
@@ -432,7 +440,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-24T12:00:48.449Z",
+      "posted": "2026-12-24T18:45:49.250Z",
       "isAmazonSearch": true
     }
   ]
