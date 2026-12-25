@@ -1,12 +1,36 @@
 {
-  "lastScanned": "2026-12-24T18:45:49.253Z",
-  "totalDeals": 53,
+  "lastScanned": "2026-12-25T12:00:48.860Z",
+  "totalDeals": 56,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 159,
+    "slickdeals": 161,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "CAMEL CROWN Men's Mountain Waterproof Ski Jacket w/ Detachable Hood (3 Colors, L-XXL) from $21.99 + Free Shipping w/ Prime or $35+",
+      "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "jackets",
+      "posted": "2026-12-24T21:31:35.000Z"
+    },
+    {
+      "title": "RIKUAOU Men's Thermal Long Sleeve Crew Neck Base Layer Shirt (Various) $12.98 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20584944-rikuaou-men-s-thermal-long-sleeve-crew-neck-base-layer-shirt-various-12-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-12-24T20:16:01.000Z"
+    },
+    {
+      "title": "GXCROR Waterproof Touchscreen Ski Gloves w/ Fleece Lining (Black) $4.99 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20584713-gxcror-waterproof-touchscreen-ski-gloves-w-fleece-lining-black-4-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-12-24T19:43:11.000Z"
+    },
     {
       "title": "Thermal Underwear for Men - Fleece Lined Base Layer Long Johns Set w/ Promo Code $12.99 w/ Prime",
       "url": "https://slickdeals.net/f/20583930-thermal-underwear-for-men-fleece-lined-base-layer-long-johns-set-w-promo-code-12-99-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -341,7 +365,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -350,7 +374,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -359,7 +383,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -368,7 +392,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -377,7 +401,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -386,7 +410,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -395,7 +419,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -404,7 +428,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -413,7 +437,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -422,7 +446,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -431,7 +455,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     },
     {
@@ -440,7 +464,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-24T18:45:49.250Z",
+      "posted": "2026-12-25T12:00:48.856Z",
       "isAmazonSearch": true
     }
   ]
