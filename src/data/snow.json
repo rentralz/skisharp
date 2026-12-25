@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:00:49.796Z",
+  "updated": "2026-12-25T18:44:11.943Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -35,11 +35,11 @@
       "region": "Colorado",
       "elevationM": 3005,
       "daily": [
-        0.6,
-        0.9,
-        2.5
+        0.5,
+        0.8,
+        0.4
       ],
-      "next3": 4
+      "next3": 1.7
     },
     {
       "name": "Breckenridge",
@@ -57,11 +57,11 @@
       "region": "Wyoming",
       "elevationM": 2384,
       "daily": [
-        3.4,
+        2.2,
         1,
         2.9
       ],
-      "next3": 7.3
+      "next3": 6.1
     },
     {
       "name": "Big Sky",
@@ -101,11 +101,11 @@
       "region": "Vermont",
       "elevationM": 792,
       "daily": [
-        1.6,
+        1.1,
         0,
-        0.1
+        0
       ],
-      "next3": 1.7
+      "next3": 1.1
     }
   ]
 }
