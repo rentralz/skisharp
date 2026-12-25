@@ -51,7 +51,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] weight-transfer: 2026-12-22
 - [x] flat-light-skiing: 2026-12-23
 - [x] night-skiing: 2026-12-24
-- [ ] outside-ski-pressure
+- [x] outside-ski-pressure: 2026-12-25
 - [ ] short-turns
 - [ ] snowboard-basic-carving
 - [ ] pole-plant-timing
