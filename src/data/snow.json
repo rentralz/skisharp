@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:00:49.222Z",
+  "updated": "2026-12-26T17:41:30.001Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -68,11 +68,11 @@
       "region": "Montana",
       "elevationM": 2819,
       "daily": [
-        0.3,
-        2.1,
+        0.5,
+        3,
         0
       ],
-      "next3": 2.4
+      "next3": 3.5
     },
     {
       "name": "Palisades Tahoe",
