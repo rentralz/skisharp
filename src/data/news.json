@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-25T18:44:11.819Z",
+  "lastScanned": "2026-12-26T12:00:49.095Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -8,6 +8,42 @@
     "Storm Skiing Journal": 15
   },
   "items": [
+    {
+      "title": "How Jackson Hole's Corbet's Couloir Competition Has Changed Skiing for the Better",
+      "url": "https://www.powder.com/news/kings-queens-corbets-jackson-hole-feature",
+      "source": "POWDER",
+      "published": "2026-12-26T11:23:00.000Z"
+    },
+    {
+      "title": "Chinese Brand Swaps Out Eileen Gu Ads as Boycott Grows Over Her Response to NYC Chef’s Death",
+      "url": "https://snowbrains.com/eileen-gu-boycott-china-bosideng/",
+      "source": "SnowBrains",
+      "published": "2026-12-26T08:24:25.000Z"
+    },
+    {
+      "title": "North Korean Leader Kim Jong Un Opens New Mount Pukphothae Ski Resort on Christmas Eve",
+      "url": "https://snowbrains.com/kim-jong-un-opens-new-mount-phothae-ski-resort/",
+      "source": "SnowBrains",
+      "published": "2026-12-26T07:52:30.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Japan’s Best Powder Shifts From Kiroro Monday to Hakuba Tuesday",
+      "url": "https://snowbrains.com/snowbrains-forecast-japans-best-powder-shifts-from-kiroro-monday-to-hakuba-tuesday/",
+      "source": "SnowBrains",
+      "published": "2026-12-26T02:02:49.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Up to 19 Inches for California’s Tahoe Region by Sunday",
+      "url": "https://snowbrains.com/snowbrains-forecast-up-to-19-inches-for-californias-tahoe-region-by-sunday/",
+      "source": "SnowBrains",
+      "published": "2026-12-25T20:03:38.000Z"
+    },
+    {
+      "title": "Mammoth Local Legend ‘Pineapple’ Is Turning Pineapple Waste Into Fuzzy Bucket Hats That Fund Wildlife",
+      "url": "https://snowbrains.com/pineapple-bucket-hat-mammoth/",
+      "source": "SnowBrains",
+      "published": "2026-12-25T19:28:59.000Z"
+    },
     {
       "title": "SnowBrains App Puts Ski News and Snow Forecasts for 800+ Ski Areas on Your Phone for Free",
       "url": "https://snowbrains.com/snowbrains-app-ski-news-snow-forecasts/",
@@ -123,18 +159,6 @@
       "published": "2026-12-24T18:05:27.000Z"
     },
     {
-      "title": "Mount Bohemia, MI, Delays Opening Day Until After January 3 as Christmas Storm Falls Short",
-      "url": "https://snowbrains.com/mount-bohemia-opening-day-delayed-january-3/",
-      "source": "SnowBrains",
-      "published": "2026-12-24T17:56:28.000Z"
-    },
-    {
-      "title": "Vail, CO, Opens First Back Bowls Terrain on Christmas Eve, Six Weeks Earlier Than Last Season",
-      "url": "https://snowbrains.com/vail-back-bowls-opening-christmas-eve-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-24T17:51:44.000Z"
-    },
-    {
       "title": "Powerful Christmas Eve Storm Forces Closure of 16 Northeast Ski Resorts",
       "url": "https://unofficialnetworks.com/northeast-ski-resorts-closed-christmas-eve/",
       "source": "Unofficial Networks",
@@ -147,34 +171,16 @@
       "published": "2026-12-24T16:00:53.000Z"
     },
     {
-      "title": "U.S. Ski and Snowboard Names First-Ever Freeride Coaches",
-      "url": "https://snowbrains.com/u-s-ski-and-snowboard-names-first-ever-freeride-coaches/",
-      "source": "SnowBrains",
-      "published": "2026-12-24T15:16:03.000Z"
-    },
-    {
       "title": "New Ski Pole Device Helps Backcountry Skiers Identify Potential Avalanche Terrain",
       "url": "https://unofficialnetworks.com/ski-pole-avalanche-terrain-device/",
       "source": "Unofficial Networks",
       "published": "2026-12-24T13:46:00.000Z"
     },
     {
-      "title": "How Walt Disney Helped Create the Ski Area Trail Sign System in North America",
-      "url": "https://snowbrains.com/how-walt-disney-helped-create-the-ski-area-trail-sign-system-in-north-america/",
-      "source": "SnowBrains",
-      "published": "2026-12-24T13:35:34.000Z"
-    },
-    {
       "title": "The Funniest Moms in Freeride Are Back with \"Here, Hold My Kid—The Austrian Job\"",
       "url": "https://www.powder.com/news/here-hold-my-kid-the-austrian-job-online-free",
       "source": "POWDER",
       "published": "2026-12-24T13:28:00.000Z"
-    },
-    {
-      "title": "Top 7 European Ski Resorts With the Deepest Snow Right Now — Week 4, 2026-27 Season",
-      "url": "https://snowbrains.com/top-7-european-ski-resorts-with-the-deepest-snow-right-now-week-4-2026-27-season/",
-      "source": "SnowBrains",
-      "published": "2026-12-24T12:32:35.000Z"
     },
     {
       "title": "The Highest Altitude Building In Europe Comes With Ski Descents and Jaw-Dropping Views",
@@ -331,12 +337,6 @@
       "url": "https://www.powder.com/news/ortovox-issues-safety-recall-for-specific-avabag-litric-avalanche-airbags",
       "source": "POWDER",
       "published": "2026-12-21T18:56:46.000Z"
-    },
-    {
-      "title": "US Freeski Team Dominates U.S. Grand Prix Halfpipe at Copper Mountain",
-      "url": "https://www.powder.com/news/us-freeski-team-dominates-u-s-grand-prix-halfpipe-at-copper-mountain",
-      "source": "POWDER",
-      "published": "2026-12-21T18:38:02.000Z"
     },
     {
       "title": "The 10 Best Skis for Experts in 2027, Tested by Instructors and Ex-Racers",
