@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-27T12:00:46.730Z",
-  "totalDeals": 55,
+  "lastScanned": "2026-12-27T18:04:49.196Z",
+  "totalDeals": 56,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 146,
+    "slickdeals": 147,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Dakine Pipe Lightweight Snowboard Travel Bag (Black) $44.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20594931-dakine-pipe-lightweight-snowboard-travel-bag-black-44-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "packs",
+      "posted": "2026-12-27T13:42:39.000Z"
+    },
     {
       "title": "CAMEL CROWN Men's Mountain Waterproof Ski Jacket w/ Detachable Hood (3 Colors, L-XXL) from $21.99 + Free Shipping w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -352,93 +360,12 @@
       "posted": "2026-12-03T23:11:46.000Z"
     },
     {
-      "title": "🔍 Ski Jackets on Sale",
-      "url": "https://www.amazon.com/s?k=ski+jacket+deal&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "jackets",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Ski Pants Clearance",
-      "url": "https://www.amazon.com/s?k=ski+pants+clearance&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "pants",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Ski Goggles Deals",
-      "url": "https://www.amazon.com/s?k=ski+goggles+deal&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "goggles",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Ski Helmet Deals",
-      "url": "https://www.amazon.com/s?k=ski+helmet+deal&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "helmets",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Ski Gloves on Sale",
-      "url": "https://www.amazon.com/s?k=ski+gloves+deal&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "gloves",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Merino Ski Socks Deals",
-      "url": "https://www.amazon.com/s?k=merino+wool+ski+socks+deal&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "socks",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Base Layer Deals",
-      "url": "https://www.amazon.com/s?k=ski+base+layer+deal&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "baselayers",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Ski Boot Sales",
-      "url": "https://www.amazon.com/s?k=ski+boot+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "boots",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 All-Mountain Skis on Sale",
-      "url": "https://www.amazon.com/s?k=all+mountain+skis+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "skis",
-      "posted": "2026-12-27T12:00:46.726Z",
-      "isAmazonSearch": true
-    },
-    {
       "title": "🔍 Snowboards on Sale",
       "url": "https://www.amazon.com/s?k=snowboard+sale&tag=turnlab-20",
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-27T12:00:46.726Z",
+      "posted": "2026-12-27T18:04:49.194Z",
       "isAmazonSearch": true
     },
     {
@@ -447,7 +374,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-27T12:00:46.726Z",
+      "posted": "2026-12-27T18:04:49.194Z",
       "isAmazonSearch": true
     },
     {
@@ -456,7 +383,88 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-27T12:00:46.726Z",
+      "posted": "2026-12-27T18:04:49.194Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Ski Jackets on Sale",
+      "url": "https://www.amazon.com/s?k=ski+jacket+deal&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "jackets",
+      "posted": "2026-12-27T18:04:49.193Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Ski Pants Clearance",
+      "url": "https://www.amazon.com/s?k=ski+pants+clearance&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "pants",
+      "posted": "2026-12-27T18:04:49.193Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Ski Goggles Deals",
+      "url": "https://www.amazon.com/s?k=ski+goggles+deal&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "goggles",
+      "posted": "2026-12-27T18:04:49.193Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Ski Helmet Deals",
+      "url": "https://www.amazon.com/s?k=ski+helmet+deal&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "helmets",
+      "posted": "2026-12-27T18:04:49.193Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Ski Gloves on Sale",
+      "url": "https://www.amazon.com/s?k=ski+gloves+deal&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "gloves",
+      "posted": "2026-12-27T18:04:49.193Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Merino Ski Socks Deals",
+      "url": "https://www.amazon.com/s?k=merino+wool+ski+socks+deal&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "socks",
+      "posted": "2026-12-27T18:04:49.193Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Base Layer Deals",
+      "url": "https://www.amazon.com/s?k=ski+base+layer+deal&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "baselayers",
+      "posted": "2026-12-27T18:04:49.193Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Ski Boot Sales",
+      "url": "https://www.amazon.com/s?k=ski+boot+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "boots",
+      "posted": "2026-12-27T18:04:49.193Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 All-Mountain Skis on Sale",
+      "url": "https://www.amazon.com/s?k=all+mountain+skis+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "skis",
+      "posted": "2026-12-27T18:04:49.193Z",
       "isAmazonSearch": true
     }
   ]
