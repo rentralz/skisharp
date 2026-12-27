@@ -1,9 +1,9 @@
 {
-  "lastScanned": "2026-12-26T17:41:29.140Z",
-  "totalDeals": 56,
+  "lastScanned": "2026-12-27T12:00:46.730Z",
+  "totalDeals": 55,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 152,
+    "slickdeals": 146,
     "amazon": 12
   },
   "deals": [
@@ -336,14 +336,6 @@
       "posted": "2026-12-07T16:17:59.000Z"
     },
     {
-      "title": "JOYPICKS Men's & Women's Windproof Fleece-Lined Balaclava Ski Mask (Various Colors) $6.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20482023-joypicks-men-s-women-s-windproof-fleece-lined-balaclava-ski-mask-various-colors-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "accessories",
-      "posted": "2026-12-05T18:00:37.000Z"
-    },
-    {
       "title": "Roxy Women's Jetty 3-in-1 Ski Jacket (Sea, Large) $96.50 w/ Coupon",
       "url": "https://slickdeals.net/f/20474718-roxy-women-s-jetty-3-in-1-ski-jacket-sea-large-96-50-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -365,7 +357,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -374,7 +366,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -383,7 +375,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -392,7 +384,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -401,7 +393,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -410,7 +402,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -419,7 +411,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -428,7 +420,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -437,7 +429,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -446,7 +438,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -455,7 +447,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     },
     {
@@ -464,7 +456,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-26T17:41:29.137Z",
+      "posted": "2026-12-27T12:00:46.726Z",
       "isAmazonSearch": true
     }
   ]
