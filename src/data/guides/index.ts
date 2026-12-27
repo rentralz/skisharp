@@ -29,6 +29,7 @@ import parallelTurns from "./parallel-turns";
 import pizzaToFrenchFries from "./pizza-to-french-fries";
 import polePlanting from "./pole-planting";
 import powderFloating from "./powder-floating";
+import shortTurns from "./short-turns";
 import sideStepping from "./side-stepping";
 import sideslipping from "./sideslipping";
 import skatingOnSkis from "./skating-on-skis";
@@ -88,6 +89,7 @@ const GUIDES: TechniqueGuide[] = [
   pizzaToFrenchFries,
   polePlanting,
   powderFloating,
+  shortTurns,
   sideStepping,
   sideslipping,
   skatingOnSkis,

@@ -52,7 +52,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] flat-light-skiing: 2026-12-23
 - [x] night-skiing: 2026-12-24
 - [x] outside-ski-pressure: 2026-12-25
-- [ ] short-turns
+- [x] short-turns: 2026-12-27
 - [ ] snowboard-basic-carving
 - [ ] pole-plant-timing
 - [ ] snowboard-switch-basics
