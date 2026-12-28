@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-27T18:04:49.196Z",
-  "totalDeals": 56,
+  "lastScanned": "2026-12-28T12:00:46.086Z",
+  "totalDeals": 58,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 147,
+    "slickdeals": 156,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "KastKing Mountain Mist Winter Balaclava Face Mask (Various Colors) $9.49",
+      "url": "https://slickdeals.net/f/20598405-kastking-mountain-mist-winter-balaclava-face-mask-various-colors-9-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "accessories",
+      "posted": "2026-12-28T09:54:38.000Z"
+    },
     {
       "title": "Dakine Pipe Lightweight Snowboard Travel Bag (Black) $44.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20594931-dakine-pipe-lightweight-snowboard-travel-bag-black-44-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -14,6 +22,14 @@
       "sourceIcon": "💰",
       "category": "packs",
       "posted": "2026-12-27T13:42:39.000Z"
+    },
+    {
+      "title": "Arctix Women Insulated Snow Pants $15",
+      "url": "https://slickdeals.net/f/20591190-arctix-women-insulated-snow-pants-15?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "pants",
+      "posted": "2026-12-26T14:06:38.000Z"
     },
     {
       "title": "CAMEL CROWN Men's Mountain Waterproof Ski Jacket w/ Detachable Hood (3 Colors, L-XXL) from $21.99 + Free Shipping w/ Prime or $35+",
@@ -360,39 +376,12 @@
       "posted": "2026-12-03T23:11:46.000Z"
     },
     {
-      "title": "🔍 Snowboards on Sale",
-      "url": "https://www.amazon.com/s?k=snowboard+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "snowboards",
-      "posted": "2026-12-27T18:04:49.194Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Snowboard Boot Sales",
-      "url": "https://www.amazon.com/s?k=snowboard+boots+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "boots",
-      "posted": "2026-12-27T18:04:49.194Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Snowboard Bindings on Sale",
-      "url": "https://www.amazon.com/s?k=snowboard+bindings+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "bindings",
-      "posted": "2026-12-27T18:04:49.194Z",
-      "isAmazonSearch": true
-    },
-    {
       "title": "🔍 Ski Jackets on Sale",
       "url": "https://www.amazon.com/s?k=ski+jacket+deal&tag=turnlab-20",
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     },
     {
@@ -401,7 +390,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     },
     {
@@ -410,7 +399,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     },
     {
@@ -419,7 +408,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     },
     {
@@ -428,7 +417,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     },
     {
@@ -437,7 +426,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     },
     {
@@ -446,7 +435,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     },
     {
@@ -455,7 +444,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     },
     {
@@ -464,7 +453,34 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-27T18:04:49.193Z",
+      "posted": "2026-12-28T12:00:46.084Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboards on Sale",
+      "url": "https://www.amazon.com/s?k=snowboard+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "snowboards",
+      "posted": "2026-12-28T12:00:46.084Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboard Boot Sales",
+      "url": "https://www.amazon.com/s?k=snowboard+boots+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "boots",
+      "posted": "2026-12-28T12:00:46.084Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboard Bindings on Sale",
+      "url": "https://www.amazon.com/s?k=snowboard+bindings+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "bindings",
+      "posted": "2026-12-28T12:00:46.084Z",
       "isAmazonSearch": true
     }
   ]
