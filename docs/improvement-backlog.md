@@ -53,7 +53,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] night-skiing: 2026-12-24
 - [x] outside-ski-pressure: 2026-12-25
 - [x] short-turns: 2026-12-27
-- [ ] snowboard-basic-carving
+- [x] snowboard-basic-carving: 2026-12-28
 - [ ] pole-plant-timing
 - [ ] snowboard-switch-basics
 - [ ] terrain-park-basics

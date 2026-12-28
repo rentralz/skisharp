@@ -35,6 +35,7 @@ import sideslipping from "./sideslipping";
 import skatingOnSkis from "./skating-on-skis";
 import skiingInRain from "./skiing-in-rain";
 import snowboardAthleticStance from "./snowboard-athletic-stance";
+import snowboardBasicCarving from "./snowboard-basic-carving";
 import snowboardChairliftBasics from "./snowboard-chairlift-basics";
 import snowboardFallingLeaf from "./snowboard-falling-leaf";
 import snowboardFlatBaseAwareness from "./snowboard-flat-base-awareness";
@@ -95,6 +96,7 @@ const GUIDES: TechniqueGuide[] = [
   skatingOnSkis,
   skiingInRain,
   snowboardAthleticStance,
+  snowboardBasicCarving,
   snowboardChairliftBasics,
   snowboardFallingLeaf,
   snowboardFlatBaseAwareness,

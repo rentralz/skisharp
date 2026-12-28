@@ -3818,14 +3818,10 @@ export const techniques: Technique[] = [
     rating: "blue" as DifficultyRating,
     terrain: ["Groomed"] as string[],
     description:
-      "Progressing from skidded control into cleaner arcs where the edge does more of the turning and less of the braking.",
+      "You can explore cleaner edge-led arcs after you can manage your speed and stop reliably with controlled skidded turns.",
     promise:
-      "You'll feel the board slice a cleaner path through the snow and start understanding the difference between carving and simply surviving a turn.",
-    timestamps: [
-      { time: "0:28", label: "Skidded vs gripped vs carved", detail: "Learn the difference so you know what to chase and what to let go of." },
-      { time: "1:22", label: "Build edge angle progressively", detail: "Let the board earn more grip through the turn instead of jamming it onto edge instantly." },
-      { time: "2:26", label: "Match line to skill", detail: "Use the right pitch and turn size so carving practice stays clean instead of defensive." },
-    ],
+      "With controlled practice on suitable terrain, you should be able to recognize cleaner edge-led arcs and distinguish them from turns with more sideways sliding.",
+    timestamps: [],
     feels: [
       "Like the board is drawing the turn instead of just scraping through it",
       "More grip with less frantic correction",
