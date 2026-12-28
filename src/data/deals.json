@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-28T12:00:46.086Z",
-  "totalDeals": 58,
+  "lastScanned": "2026-12-28T22:29:51.905Z",
+  "totalDeals": 59,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 156,
+    "slickdeals": 159,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Odoland Toric Ski Goggles RIDGE, OTG Interchangeable UV400 Quick Swap Snowboard Goggles STARTING at $21.99 AC + FS",
+      "url": "https://slickdeals.net/f/20600877-odoland-toric-ski-goggles-ridge-otg-interchangeable-uv400-quick-swap-snowboard-goggles-starting-at-21-99-ac-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "goggles",
+      "posted": "2026-12-28T21:30:53.000Z"
+    },
     {
       "title": "KastKing Mountain Mist Winter Balaclava Face Mask (Various Colors) $9.49",
       "url": "https://slickdeals.net/f/20598405-kastking-mountain-mist-winter-balaclava-face-mask-various-colors-9-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -381,7 +389,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -390,7 +398,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -399,7 +407,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -408,7 +416,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -417,7 +425,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -426,7 +434,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -435,7 +443,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -444,7 +452,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -453,7 +461,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -462,7 +470,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -471,7 +479,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     },
     {
@@ -480,7 +488,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-28T12:00:46.084Z",
+      "posted": "2026-12-28T22:29:51.903Z",
       "isAmazonSearch": true
     }
   ]
