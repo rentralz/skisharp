@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:00:43.871Z",
+  "updated": "2026-12-29T19:59:19.788Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
@@ -14,10 +14,10 @@
       "elevationM": 2987,
       "daily": [
         0,
-        3.3,
-        9.4
+        2.5,
+        14.8
       ],
-      "next3": 12.7
+      "next3": 17.2
     },
     {
       "name": "Park City",
@@ -25,8 +25,8 @@
       "elevationM": 2743,
       "daily": [
         0,
-        2.8,
-        7.5
+        1.9,
+        8.4
       ],
       "next3": 10.3
     },
@@ -58,10 +58,10 @@
       "elevationM": 2384,
       "daily": [
         0,
-        9.1,
-        9.7
+        7,
+        6.5
       ],
-      "next3": 18.8
+      "next3": 13.5
     },
     {
       "name": "Big Sky",
@@ -69,43 +69,43 @@
       "elevationM": 2819,
       "daily": [
         0,
-        0.3,
-        0.6
+        0.8,
+        1.7
       ],
-      "next3": 0.9
+      "next3": 2.5
     },
     {
       "name": "Palisades Tahoe",
       "region": "California",
       "elevationM": 2251,
       "daily": [
-        10.3,
-        41.7,
-        17
+        12.1,
+        31.3,
+        10.8
       ],
-      "next3": 69
+      "next3": 54.2
     },
     {
       "name": "Mammoth Mountain",
       "region": "California",
       "elevationM": 3009,
       "daily": [
-        4.5,
-        52.8,
-        23.6
+        5.9,
+        36.8,
+        17.2
       ],
-      "next3": 80.9
+      "next3": 59.8
     },
     {
       "name": "Killington",
       "region": "Vermont",
       "elevationM": 792,
       "daily": [
-        2,
-        3.8,
+        0.2,
+        1.4,
         0
       ],
-      "next3": 5.9
+      "next3": 1.6
     }
   ]
 }
