@@ -54,7 +54,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] outside-ski-pressure: 2026-12-25
 - [x] short-turns: 2026-12-27
 - [x] snowboard-basic-carving: 2026-12-28
-- [ ] pole-plant-timing
+- [x] pole-plant-timing: 2026-12-29
 - [ ] snowboard-switch-basics
 - [ ] terrain-park-basics
 - [ ] hip-angulation

@@ -27,6 +27,7 @@ import nightSkiing from "./night-skiing";
 import outsideSkiPressure from "./outside-ski-pressure";
 import parallelTurns from "./parallel-turns";
 import pizzaToFrenchFries from "./pizza-to-french-fries";
+import polePlantTiming from "./pole-plant-timing";
 import polePlanting from "./pole-planting";
 import powderFloating from "./powder-floating";
 import shortTurns from "./short-turns";
@@ -88,6 +89,7 @@ const GUIDES: TechniqueGuide[] = [
   outsideSkiPressure,
   parallelTurns,
   pizzaToFrenchFries,
+  polePlantTiming,
   polePlanting,
   powderFloating,
   shortTurns,
