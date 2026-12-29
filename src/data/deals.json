@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2026-12-28T22:29:51.905Z",
-  "totalDeals": 59,
+  "lastScanned": "2026-12-29T12:00:43.165Z",
+  "totalDeals": 57,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 159,
+    "slickdeals": 152,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Carhartt Men's Force Midweight Micro-Grid Base Layer Crewneck (Various Sizes & Colors) $26.50",
+      "url": "https://slickdeals.net/f/20603022-carhartt-men-s-force-midweight-micro-grid-base-layer-crewneck-various-sizes-colors-26-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "baselayers",
+      "posted": "2026-12-29T10:22:29.000Z"
+    },
+    {
+      "title": "Heated Ski Gloves with 7.4V Rechargeable Battery – $39.99",
+      "url": "https://slickdeals.net/f/20601816-heated-ski-gloves-with-7-4v-rechargeable-battery-39-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2026-12-29T02:46:54.000Z"
+    },
     {
       "title": "Odoland Toric Ski Goggles RIDGE, OTG Interchangeable UV400 Quick Swap Snowboard Goggles STARTING at $21.99 AC + FS",
       "url": "https://slickdeals.net/f/20600877-odoland-toric-ski-goggles-ridge-otg-interchangeable-uv400-quick-swap-snowboard-goggles-starting-at-21-99-ac-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -328,44 +344,12 @@
       "posted": "2026-12-10T04:00:55.000Z"
     },
     {
-      "title": "Sireck Windproof Fleece Balaclava Ski Mask (Black) $8.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20500098-sireck-windproof-fleece-balaclava-ski-mask-black-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "accessories",
-      "posted": "2026-12-08T20:16:10.000Z"
-    },
-    {
       "title": "GXCROR Fleece Balaclava Ski Mask $5 @ Amazon",
       "url": "https://slickdeals.net/f/20499144-gxcror-fleece-balaclava-ski-mask-5-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
       "sourceIcon": "💰",
       "category": "accessories",
       "posted": "2026-12-08T17:48:59.000Z"
-    },
-    {
-      "title": "SWISSWELL Kids Winter Ski Jacket Waterproof Snow Coat - $22.99 AC",
-      "url": "https://slickdeals.net/f/20498769-swisswell-kids-winter-ski-jacket-waterproof-snow-coat-22-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "jackets",
-      "posted": "2026-12-08T16:42:17.000Z"
-    },
-    {
-      "title": "AOPREL Winter Balaclava Ski Mask for Men & Women, Breathable Mesh Face Mask $6.99",
-      "url": "https://slickdeals.net/f/20498667-aoprel-winter-balaclava-ski-mask-for-men-women-breathable-mesh-face-mask-6-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "accessories",
-      "posted": "2026-12-08T16:25:20.000Z"
-    },
-    {
-      "title": "SURGOAL Men's Heated Ski Shell Jacket w/ 7.4V 10000mAh Battery (Black) $39.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20492049-surgoal-men-s-heated-ski-shell-jacket-w-7-4v-10000mah-battery-black-39-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "jackets",
-      "posted": "2026-12-07T16:17:59.000Z"
     },
     {
       "title": "Roxy Women's Jetty 3-in-1 Ski Jacket (Sea, Large) $96.50 w/ Coupon",
@@ -389,7 +373,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -398,7 +382,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -407,7 +391,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -416,7 +400,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -425,7 +409,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -434,7 +418,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -443,7 +427,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -452,7 +436,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -461,7 +445,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -470,7 +454,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -479,7 +463,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     },
     {
@@ -488,7 +472,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-28T22:29:51.903Z",
+      "posted": "2026-12-29T12:00:43.162Z",
       "isAmazonSearch": true
     }
   ]
