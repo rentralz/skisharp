@@ -3858,7 +3858,7 @@ export const techniques: Technique[] = [
     description:
       "Riding in your non-dominant direction with enough posture, edge control, and patience that it becomes a real skill instead of a party trick.",
     promise:
-      "You'll build a usable switch foundation without feeling like you have to go all the way back to day-one panic every run.",
+      "With short, controlled practice on easier terrain, you should be able to develop a switch foundation while building on your familiar riding skills.",
     timestamps: [
       { time: "0:24", label: "Start from familiar movements", detail: "Reuse your regular riding mechanics rather than inventing a completely different posture." },
       { time: "1:18", label: "Make the slope easier", detail: "Use terrain that gives you time to think while the switch pattern is still new." },
@@ -3875,9 +3875,9 @@ export const techniques: Technique[] = [
       { mistake: "Letting the upper body twist back to your normal direction", fix: "Commit to the new lead side and keep the torso organized around it." },
     ],
     drills: [
-      "Five-second switch rule: ride switch only for a few seconds at a time, then return to normal stance and reset.",
-      "Easy-run repetitions: dedicate one mellow run to repeated short switch segments instead of one long messy attempt.",
-      "Mirror-turn drill: make one simple switch heel-side and one simple switch toe-side turn before reverting.",
+      "Brief switch practice: start with short edged traverses and controlled stops, then reset to your usual stance from a stop rather than changing stance on a timer.",
+      "Easy-terrain repetitions: repeat short switch attempts on a mellow groomer, keeping speed controlled and stopping before each reset.",
+      "Mirror-turn drill: once you can stop reliably on both switch edges, practice one rounded switch heel-side and one rounded switch toe-side turn, then stop before resetting your stance.",
     ],
     prerequisites: ["snowboard-linked-turns", "snowboard-basic-carving"] as string[],
     nextSteps: ["snowboard-variable-snow-basics"] as string[],

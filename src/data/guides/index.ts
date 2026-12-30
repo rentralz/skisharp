@@ -47,6 +47,7 @@ import snowboardOneFootRiding from "./snowboard-one-foot-riding";
 import snowboardPowderBasics from "./snowboard-powder-basics";
 import snowboardSideSlipping from "./snowboard-side-slipping";
 import snowboardSpeedControl from "./snowboard-speed-control";
+import snowboardSwitchBasics from "./snowboard-switch-basics";
 import snowboardToesideTurns from "./snowboard-toeside-turns";
 import snowplowStop from "./snowplow-stop";
 import snowplowToParallel from "./snowplow-to-parallel";
@@ -109,6 +110,7 @@ const GUIDES: TechniqueGuide[] = [
   snowboardPowderBasics,
   snowboardSideSlipping,
   snowboardSpeedControl,
+  snowboardSwitchBasics,
   snowboardToesideTurns,
   snowplowStop,
   snowplowToParallel,
