@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29T19:59:19.788Z",
+  "updated": "2026-12-30T12:01:03.231Z",
   "source": "National Weather Service gridded forecast (api.weather.gov)",
   "timeZone": "America/Denver",
   "days": [
-    "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "resorts": [
     {
@@ -13,22 +13,22 @@
       "region": "Utah",
       "elevationM": 2987,
       "daily": [
-        0,
-        2.5,
-        14.8
+        1.9,
+        30.2,
+        5.1
       ],
-      "next3": 17.2
+      "next3": 37.3
     },
     {
       "name": "Park City",
       "region": "Utah",
       "elevationM": 2743,
       "daily": [
-        0,
         1.9,
-        8.4
+        24.1,
+        4.7
       ],
-      "next3": 10.3
+      "next3": 30.6
     },
     {
       "name": "Vail",
@@ -57,55 +57,55 @@
       "region": "Wyoming",
       "elevationM": 2384,
       "daily": [
-        0,
-        7,
-        6.5
+        10.5,
+        8.3,
+        0.4
       ],
-      "next3": 13.5
+      "next3": 19.2
     },
     {
       "name": "Big Sky",
       "region": "Montana",
       "elevationM": 2819,
       "daily": [
-        0,
-        0.8,
-        1.7
+        1.2,
+        3.6,
+        0.2
       ],
-      "next3": 2.5
+      "next3": 5
     },
     {
       "name": "Palisades Tahoe",
       "region": "California",
       "elevationM": 2251,
       "daily": [
-        12.1,
-        31.3,
-        10.8
+        30,
+        16.4,
+        7.2
       ],
-      "next3": 54.2
+      "next3": 53.6
     },
     {
       "name": "Mammoth Mountain",
       "region": "California",
       "elevationM": 3009,
       "daily": [
-        5.9,
-        36.8,
-        17.2
+        33.3,
+        27.6,
+        17.8
       ],
-      "next3": 59.8
+      "next3": 78.7
     },
     {
       "name": "Killington",
       "region": "Vermont",
       "elevationM": 792,
       "daily": [
-        0.2,
-        1.4,
+        1.7,
+        0,
         0
       ],
-      "next3": 1.6
+      "next3": 1.7
     }
   ]
 }
