@@ -1,12 +1,20 @@
 {
-  "lastScanned": "2026-12-30T12:01:02.428Z",
-  "totalDeals": 61,
+  "lastScanned": "2026-12-30T19:34:06.877Z",
+  "totalDeals": 62,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 154,
+    "slickdeals": 156,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "Armada Sarin 2L Insulated Snowboard/Ski Jacket (Unisex) $57.95 + Free Shipping at evo",
+      "url": "https://slickdeals.net/f/20608098-armada-sarin-2l-insulated-snowboard-ski-jacket-unisex-57-95-free-shipping-at-evo?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "jackets",
+      "posted": "2026-12-30T15:05:17.000Z"
+    },
     {
       "title": "MagiFreez® ElfieGram Ski Set $3.23 YMMV at Walmart",
       "url": "https://slickdeals.net/f/20605080-magifreez-elfiegram-ski-set-3-23-ymmv-at-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -405,7 +413,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -414,7 +422,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -423,7 +431,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -432,7 +440,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -441,7 +449,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -450,7 +458,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -459,7 +467,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -468,7 +476,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -477,7 +485,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -486,7 +494,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "snowboards",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -495,7 +503,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     },
     {
@@ -504,7 +512,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "bindings",
-      "posted": "2026-12-30T12:01:02.425Z",
+      "posted": "2026-12-30T19:34:06.875Z",
       "isAmazonSearch": true
     }
   ]
