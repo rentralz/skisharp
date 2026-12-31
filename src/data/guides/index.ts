@@ -56,6 +56,7 @@ import springCornSnow from "./spring-corn-snow";
 import steepTerrain from "./steep-terrain";
 import stemChristie from "./stem-christie";
 import switchSkiing from "./switch-skiing";
+import terrainParkBasics from "./terrain-park-basics";
 import traverseTechnique from "./traverse-technique";
 import treeSkiing from "./tree-skiing";
 import wedgeChristie from "./wedge-christie";
@@ -119,6 +120,7 @@ const GUIDES: TechniqueGuide[] = [
   steepTerrain,
   stemChristie,
   switchSkiing,
+  terrainParkBasics,
   traverseTechnique,
   treeSkiing,
   wedgeChristie,
