@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-31T19:52:26.969Z",
+  "lastScanned": "2027-01-01T12:00:44.394Z",
   "sourceStats": {
     "POWDER": 15,
     "SKI Magazine": 10,
@@ -9,7 +9,79 @@
   },
   "items": [
     {
-      "title": "Natural Selection Tour Releases Snowboard Field for Revelstoke, BC, and it’s Stacked",
+      "title": "Mount Bohemia, MI, Has No Opening Date Yet, but 2023-24 Started With Even Less Snow",
+      "url": "https://snowbrains.com/mount-bohemia-opening-date-2027/",
+      "source": "SnowBrains",
+      "published": "2027-01-01T10:49:27.000Z"
+    },
+    {
+      "title": "The World's Most Famous Snowboarder is Shaking Up Competitive Skiing",
+      "url": "https://www.powder.com/news/the-worlds-most-famous-snowboarder-is-shaking-up-competitive-skiing",
+      "source": "POWDER",
+      "published": "2027-01-01T10:44:00.000Z"
+    },
+    {
+      "title": "The Heart of Freeride Skiing Is in Junior Competitions",
+      "url": "https://www.powder.com/news/heart-of-freeride-juniors",
+      "source": "POWDER",
+      "published": "2027-01-01T10:37:00.000Z"
+    },
+    {
+      "title": "Horoscopes: 2026/27 Ski Season, According to the Stars",
+      "url": "https://www.powder.com/news/horoscopes-2026-27-ski-season-according-to-the-stars",
+      "source": "POWDER",
+      "published": "2027-01-01T09:55:00.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: 8-11 Inches at Taos by Sunday as a Cold Front Sweeps New Mexico",
+      "url": "https://snowbrains.com/snowbrains-forecast-8-11-inches-at-taos-by-sunday-as-a-cold-front-sweeps-new-mexico/",
+      "source": "SnowBrains",
+      "published": "2027-01-01T08:08:49.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Colorado’s Wolf Creek Leads With 13-18 Inches This Weekend",
+      "url": "https://snowbrains.com/snowbrains-forecast-colorados-wolf-creek-leads-with-13-18-inches-this-weekend/",
+      "source": "SnowBrains",
+      "published": "2027-01-01T08:05:32.000Z"
+    },
+    {
+      "title": "Avalanche From Artillery Control Work Damages Chair 4 at Kirkwood, CA; No One Hurt",
+      "url": "https://snowbrains.com/kirkwood-chair-4-avalanche-damage/",
+      "source": "SnowBrains",
+      "published": "2027-01-01T07:36:32.000Z"
+    },
+    {
+      "title": "Downed Trees Shut Mammoth Canyon Express, CA, for an Extended Period After 150 mph Gusts",
+      "url": "https://snowbrains.com/mammoth-canyon-express-downed-trees/",
+      "source": "SnowBrains",
+      "published": "2027-01-01T07:07:14.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Sunday Is the Powder Day in Hakuba, Japan",
+      "url": "https://snowbrains.com/snowbrains-forecast-sunday-is-the-powder-day-in-hakuba-japan/",
+      "source": "SnowBrains",
+      "published": "2027-01-01T02:04:47.000Z"
+    },
+    {
+      "title": "High Winds Close Mountain High, CA, for New Year’s Day, but Big Bear and Snow Valley Plan to Open",
+      "url": "https://snowbrains.com/mountain-high-closed-new-years-day/",
+      "source": "SnowBrains",
+      "published": "2026-12-31T21:15:43.000Z"
+    },
+    {
+      "title": "Vail Police Investigate Skier’s Fall From Riva Bahn Chairlift at Vail, CO",
+      "url": "https://snowbrains.com/vail-chairlift-fall-riva-bahn/",
+      "source": "SnowBrains",
+      "published": "2026-12-31T21:11:38.000Z"
+    },
+    {
+      "title": "SnowBrains Forecast: Mammoth Leads California With 20-25 Inches by Friday Morning",
+      "url": "https://snowbrains.com/snowbrains-forecast-mammoth-leads-california-with-20-25-inches-by-friday-morning/",
+      "source": "SnowBrains",
+      "published": "2026-12-31T20:06:08.000Z"
+    },
+    {
+      "title": "Natural Selection Tour Releases Snowboard Field for Revelstoke, BC, and It’s Stacked",
       "url": "https://snowbrains.com/natural-selection-tour-releases-snowboard-field-for-revelstoke-bc-and-its-stacked/",
       "source": "SnowBrains",
       "published": "2026-12-31T19:25:57.000Z"
@@ -21,7 +93,7 @@
       "published": "2026-12-31T18:47:10.000Z"
     },
     {
-      "title": "Kicking Horse, BC, Backcountry Report: 767 Mile Drive, 1 Secret Panel, & 2 World-Class Runs",
+      "title": "Kicking Horse, BC, Backcountry Report: 767-Mile Drive, 1 Secret Panel, & 2 World-Class Runs",
       "url": "https://snowbrains.com/kicking-horse-backcountry-conditions-dec-30-2026/",
       "source": "SnowBrains",
       "published": "2026-12-31T18:35:01.000Z"
@@ -105,34 +177,10 @@
       "published": "2026-12-31T15:22:25.000Z"
     },
     {
-      "title": "Alpine Opens at Palisades Tahoe, CA, but 6 Other Tahoe Resorts Stay Closed New Year’s Eve",
-      "url": "https://snowbrains.com/tahoe-ski-resorts-closed-thursday-december-31/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T15:18:50.000Z"
-    },
-    {
       "title": "Record Setting 184 MPH Winds Hammer One of California’s Largest Ski Resorts",
       "url": "https://unofficialnetworks.com/palisades-tahoe-184-mph-wind-gust/",
       "source": "Unofficial Networks",
       "published": "2026-12-31T14:54:32.000Z"
-    },
-    {
-      "title": "Kashmir Avalanche Buries Himalayan Village, Killing at Least 31 With 25 Missing",
-      "url": "https://snowbrains.com/kashmir-avalanche-gurez-village-december-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T14:38:46.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: Pacific Northwest Powder Picks Favor Vancouver Island Friday and Oregon Sunday",
-      "url": "https://snowbrains.com/snowbrains-forecast-pacific-northwest-powder-picks-favor-vancouver-island-friday-and-oregon-sunday/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T14:10:38.000Z"
-    },
-    {
-      "title": "SnowBrains Forecast: French Alps Lead Europe With 89-122 cm More Through Sunday",
-      "url": "https://snowbrains.com/snowbrains-forecast-french-alps-lead-europe-with-89-122-cm-more-through-sunday/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T14:05:11.000Z"
     },
     {
       "title": "This Backcountry Ski Competition Is All About the \"Perfect Day\"",
@@ -145,36 +193,6 @@
       "url": "https://www.powder.com/news/skiing-wins-every-time",
       "source": "POWDER",
       "published": "2026-12-31T11:06:00.000Z"
-    },
-    {
-      "title": "3 Skiers Rescued in One Day Outside Baldy Mountain Resort, BC, Making It 9 Lost in Under 2 Years",
-      "url": "https://snowbrains.com/baldy-mountain-resort-rescues-december-2026/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T10:55:32.000Z"
-    },
-    {
-      "title": "Deaf Skier Dropped From Ski Patrol Training in NY Can Sue National Ski Patrol, Judge Rules",
-      "url": "https://snowbrains.com/national-ski-patrol-lawsuit-deaf-skier/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T10:24:40.000Z"
-    },
-    {
-      "title": "Big Bear’s Plan to Link Bear Mountain and Snow Summit, CA, by Lift Has a Signed Forest Service Decision",
-      "url": "https://snowbrains.com/big-bear-connect-lifts-forest-service-decision/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T09:59:26.000Z"
-    },
-    {
-      "title": "After a Record-Low Winter, Colorado’s Snowpack Is Struggling Again Heading Into 2027",
-      "url": "https://snowbrains.com/colorado-snowpack-rough-start-drought/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T09:24:34.000Z"
-    },
-    {
-      "title": "Monarch Mountain, CO, Opens Mirkwood Basin a Week Earlier Than Last Season",
-      "url": "https://snowbrains.com/monarch-mirkwood-basin-opens-2026-27/",
-      "source": "SnowBrains",
-      "published": "2026-12-31T08:34:15.000Z"
     },
     {
       "title": "Skier Airlifted to Hospital After Falling Tree Knocks Chair Off Ski Lift At Canadian Resort",
@@ -301,24 +319,6 @@
       "url": "https://www.powder.com/news/ski-resorts-more-than-150-inches-of-snow",
       "source": "POWDER",
       "published": "2026-12-28T19:36:37.000Z"
-    },
-    {
-      "title": "Tahoe Skiers Score Over a Foot of Fresh Snow as Mega Storm Looms (Photos)",
-      "url": "https://www.powder.com/news/tahoe-skiers-fresh-snow-mega-storm-looms",
-      "source": "POWDER",
-      "published": "2026-12-28T18:59:47.000Z"
-    },
-    {
-      "title": "An Ortovox Beacon That Speaks, Raide’s New UL Backpack & New Hybrid Bindings | Gear Dispatch: Dec 28",
-      "url": "https://www.powder.com/gear/gear-dispatch-dec-28",
-      "source": "POWDER",
-      "published": "2026-12-28T18:55:24.000Z"
-    },
-    {
-      "title": "SAFE AS Avalanche Clinics Coming to Alyeska in January",
-      "url": "https://www.powder.com/news/safe-as-avalanche-clinics-coming-to-alyeska-in-january",
-      "source": "POWDER",
-      "published": "2026-12-28T18:49:50.000Z"
     },
     {
       "title": "16 Après-Ski Drinks Worth Traveling For, and Where to Order Them",
