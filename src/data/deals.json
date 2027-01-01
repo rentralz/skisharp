@@ -1,12 +1,28 @@
 {
-  "lastScanned": "2027-01-01T12:00:43.398Z",
-  "totalDeals": 61,
+  "lastScanned": "2027-01-01T19:53:40.001Z",
+  "totalDeals": 60,
   "sourceStats": {
     "reddit": 0,
-    "slickdeals": 150,
+    "slickdeals": 155,
     "amazon": 12
   },
   "deals": [
+    {
+      "title": "XPREPU Heated Gloves for Men Women, Leather Arthritis Winter Gloves, S | Windproof Warm Thick Ski Gloves Rechargeable Electric Heated $34.99",
+      "url": "https://slickdeals.net/f/20617053-xprepu-heated-gloves-for-men-women-leather-arthritis-winter-gloves-s-windproof-warm-thick-ski-gloves-rechargeable-electric-heated-34-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "gloves",
+      "posted": "2027-01-01T18:57:40.000Z"
+    },
+    {
+      "title": "SNOWER UV400 Anti-Fog HD Lens Helmet-Compatible OTG Ski/Snowboard Goggles Snow Goggles with Adjustable Strap $10.99 AC",
+      "url": "https://slickdeals.net/f/20616258-snower-uv400-anti-fog-hd-lens-helmet-compatible-otg-ski-snowboard-goggles-snow-goggles-with-adjustable-strap-10-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "source": "SlickDeals",
+      "sourceIcon": "💰",
+      "category": "goggles",
+      "posted": "2027-01-01T15:27:24.000Z"
+    },
     {
       "title": "Armada Sarin 2L Insulated Snowboard/Ski Jacket (Unisex) $57.95 + Free Shipping at evo",
       "url": "https://slickdeals.net/f/20608098-armada-sarin-2l-insulated-snowboard-ski-jacket-unisex-57-95-free-shipping-at-evo?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -184,14 +200,6 @@
       "posted": "2026-12-22T12:20:54.000Z"
     },
     {
-      "title": "Girls Ski Gloves Hello Kitty, Super Mario, Snoopy $5.99",
-      "url": "https://slickdeals.net/f/20572935-girls-ski-gloves-hello-kitty-super-mario-snoopy-5-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "gloves",
-      "posted": "2026-12-22T12:15:58.000Z"
-    },
-    {
       "title": "Stitch or Barbie Girls Ski Gloves $5.99",
       "url": "https://slickdeals.net/f/20572929-stitch-or-barbie-girls-ski-gloves-5-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -352,14 +360,6 @@
       "posted": "2026-12-11T17:24:55.000Z"
     },
     {
-      "title": "Women Balaclavas Winter Fleece Lined Beanie Hat Faux Fur Ski Snow Hat Hooded Face Mask $12.62",
-      "url": "https://slickdeals.net/f/20515236-women-balaclavas-winter-fleece-lined-beanie-hat-faux-fur-ski-snow-hat-hooded-face-mask-12-62?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "accessories",
-      "posted": "2026-12-11T13:40:10.000Z"
-    },
-    {
       "title": "Ski Goggles OTG, Snow Goggles for Men, Women & Youth – Magnetic Lens, Frameless, Anti-Fog, 100% UV400 $23.99",
       "url": "https://slickdeals.net/f/20515008-ski-goggles-otg-snow-goggles-for-men-women-youth-magnetic-lens-frameless-anti-fog-100-uv400-23-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "source": "SlickDeals",
@@ -374,14 +374,6 @@
       "sourceIcon": "💰",
       "category": "jackets",
       "posted": "2026-12-10T17:18:54.000Z"
-    },
-    {
-      "title": "NSSIW OTG Snowboard Snow Goggles with Anti Fog and UV Protection Over Glasses 2 Pack Starting at $23.99 AC",
-      "url": "https://slickdeals.net/f/20507916-nssiw-otg-snowboard-snow-goggles-with-anti-fog-and-uv-protection-over-glasses-2-pack-starting-at-23-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "source": "SlickDeals",
-      "sourceIcon": "💰",
-      "category": "goggles",
-      "posted": "2026-12-10T04:00:55.000Z"
     },
     {
       "title": "Roxy Women's Jetty 3-in-1 Ski Jacket (Sea, Large) $96.50 w/ Coupon",
@@ -400,39 +392,12 @@
       "posted": "2026-12-03T23:11:46.000Z"
     },
     {
-      "title": "🔍 Snowboards on Sale",
-      "url": "https://www.amazon.com/s?k=snowboard+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "snowboards",
-      "posted": "2027-01-01T12:00:43.395Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Snowboard Boot Sales",
-      "url": "https://www.amazon.com/s?k=snowboard+boots+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "boots",
-      "posted": "2027-01-01T12:00:43.395Z",
-      "isAmazonSearch": true
-    },
-    {
-      "title": "🔍 Snowboard Bindings on Sale",
-      "url": "https://www.amazon.com/s?k=snowboard+bindings+sale&tag=turnlab-20",
-      "source": "Amazon",
-      "sourceIcon": "📦",
-      "category": "bindings",
-      "posted": "2027-01-01T12:00:43.395Z",
-      "isAmazonSearch": true
-    },
-    {
       "title": "🔍 Ski Jackets on Sale",
       "url": "https://www.amazon.com/s?k=ski+jacket+deal&tag=turnlab-20",
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "jackets",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     },
     {
@@ -441,7 +406,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "pants",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     },
     {
@@ -450,7 +415,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "goggles",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     },
     {
@@ -459,7 +424,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "helmets",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     },
     {
@@ -468,7 +433,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "gloves",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     },
     {
@@ -477,7 +442,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "socks",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     },
     {
@@ -486,7 +451,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "baselayers",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     },
     {
@@ -495,7 +460,7 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "boots",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     },
     {
@@ -504,7 +469,34 @@
       "source": "Amazon",
       "sourceIcon": "📦",
       "category": "skis",
-      "posted": "2027-01-01T12:00:43.394Z",
+      "posted": "2027-01-01T19:53:39.999Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboards on Sale",
+      "url": "https://www.amazon.com/s?k=snowboard+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "snowboards",
+      "posted": "2027-01-01T19:53:39.999Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboard Boot Sales",
+      "url": "https://www.amazon.com/s?k=snowboard+boots+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "boots",
+      "posted": "2027-01-01T19:53:39.999Z",
+      "isAmazonSearch": true
+    },
+    {
+      "title": "🔍 Snowboard Bindings on Sale",
+      "url": "https://www.amazon.com/s?k=snowboard+bindings+sale&tag=turnlab-20",
+      "source": "Amazon",
+      "sourceIcon": "📦",
+      "category": "bindings",
+      "posted": "2027-01-01T19:53:39.999Z",
       "isAmazonSearch": true
     }
   ]
