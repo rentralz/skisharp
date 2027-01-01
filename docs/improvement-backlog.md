@@ -57,7 +57,7 @@ black) and difficulty, with snowboard guides interleaved.
 - [x] pole-plant-timing: 2026-12-29
 - [x] snowboard-switch-basics: 2026-12-30
 - [x] terrain-park-basics: 2026-12-31
-- [ ] hip-angulation
+- [x] hip-angulation: 2027-01-01
 - [ ] upper-lower-separation
 - [ ] skidded-to-carved
 - [ ] turn-shape

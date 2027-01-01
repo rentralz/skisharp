@@ -16,6 +16,7 @@ import foreAftBalance from "./fore-aft-balance";
 import garlandExercise from "./garland-exercise";
 import gettingUp from "./getting-up";
 import herringbone from "./herringbone";
+import hipAngulation from "./hip-angulation";
 import hockeyStop from "./hockey-stop";
 import iceTechnique from "./ice-technique";
 import jTurn from "./j-turn";
@@ -80,6 +81,7 @@ const GUIDES: TechniqueGuide[] = [
   garlandExercise,
   gettingUp,
   herringbone,
+  hipAngulation,
   hockeyStop,
   iceTechnique,
   jTurn,
